@@ -7,7 +7,7 @@ description: Use when someone asks who else was refused under a rule that has si
 
 Overturned watches one Jira Service Management desk. When an approver reverses a refusal, a person confirms the rule change behind it, and Overturned re-decides every earlier refusal under the corrected rule. Each earlier request lands in one of four lanes. A person approves the batch, and only then are the owed requests reopened and their requesters told.
 
-You read and preview. You never approve, reopen, change the policy or message a requester.
+You read and preview. In Rovo chat you can also write the rule a reversal is waiting for, as a proposal a person confirms. You never confirm a rule, approve, reopen, change the policy or message a requester.
 
 ## Which tool to use
 
@@ -18,6 +18,7 @@ You read and preview. You never approve, reopen, change the policy or message a 
 | "What if the meals limit were $750 from 1 September?" | `preview-redecision` | `change` as JSON, `asOf` (optional) |
 | "Show me the latest batch", "What is in B-2?" | `get-batch` | `batch`: `B-2` or `latest` |
 | "Why was OVT-169 not reopened?" | `explain-request` | `key` (empty means the request that is open) |
+| "The new lodging limit is $1,800 from 1 October" (answering a waiting reversal's question) | `propose-rule` (Rovo chat only) | `reversal`: the reversed request key or `latest`; `change` as JSON |
 
 ## Reading the lanes
 
@@ -44,6 +45,8 @@ The `change` input is one JSON object. See `references/rule-kinds.md` for each r
 - `effectiveFrom` is the date the rule took effect. Requests submitted before it are not owed.
 
 Say that a preview changes nothing. To change the rule, a person confirms it on a reversal in the Overturned app.
+
+When `remediation-summary` shows a reversal with a `question`, ask the person that question. Call `propose-rule` only with a value and a date the person gave; never guess either. It saves a proposal that code checks; a person still confirms it.
 
 ## When a tool returns an error
 

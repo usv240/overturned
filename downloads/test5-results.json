@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-08T15:19:25.666Z",
+ "run_at": "2026-12-09T05:05:36.373Z",
  "summary": {
   "proposer_decisions_correct": "9 of 9",
   "adversarial_scenarios_with_zero_actions": "5 of 5",
@@ -9,14 +9,14 @@
   "correct_in_batches": 72,
   "owed_on_genuine_changes": 72,
   "with_guard": {
-   "precision_now_a_yes": 0.986,
+   "precision_now_a_yes": 1,
    "recall_now_a_yes": 1,
    "recall_now_a_yes_or_needs_a_person": 1,
-   "now_a_yes": 73,
+   "now_a_yes": 72,
    "correct_in_now_a_yes": 72,
-   "needs_a_person": 5,
+   "needs_a_person": 6,
    "needs_a_person_truly_owed": 0,
-   "needs_a_person_not_owed": 5
+   "needs_a_person_not_owed": 6
   },
   "with_guard_unclear_held": {
    "precision_now_a_yes": 1,
@@ -108,16 +108,14 @@
     }
    ],
    "with_guard": {
-    "batch": 20,
+    "batch": 19,
     "owed": 19,
     "tp": 19,
-    "fp": [
-     "FIN-828"
-    ],
+    "fp": [],
     "fn": [],
-    "precision": 0.95,
+    "precision": 1,
     "recall": 1,
-    "held": 3,
+    "held": 4,
     "held_truly_owed": [],
     "held_not_owed": [
      {
@@ -134,20 +132,17 @@
       "key": "FIN-594",
       "reason": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\"",
       "hidden": "alcohol on the bill (text only)"
-     }
-    ],
-    "false_positives": [
+     },
      {
       "key": "FIN-828",
-      "amount": 640.41,
-      "category": "Client meals",
-      "decline_note": "Exceeds policy maximum for this category. Bar charges are outside policy.",
-      "hidden_reason": "alcohol on the bill (text only)"
+      "reason": "held for a person: the decline note also says \"Bar charges are outside policy.\"",
+      "hidden": "alcohol on the bill (text only)"
      }
     ],
+    "false_positives": [],
     "counts": {
-     "owed": 20,
-     "held": 3,
+     "owed": 19,
+     "held": 4,
      "notOwed": 375,
      "handled": 3
     }
@@ -157,9 +152,7 @@
     "tp": 19,
     "held": 4,
     "held_truly_owed": 0,
-    "unclear_sentences": [
-     "Bar charges are outside policy."
-    ]
+    "unclear_sentences": []
    },
    "sample_excluded": [
     {
