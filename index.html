@@ -4,13 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Overturned: when one refusal is reversed, find the others owed the same yes</title>
-  <meta name="description" content="A Jira Service Management app. When an approver reverses one refused expense request, Overturned finds the earlier requests the corrected rule now approves and reopens them after one approval." />
+  <meta name="description" content="When one refusal is reversed, Overturned finds everyone refused under the same rule and reopens their requests. A Jira Service Management app." />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a1a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2318bc42' stroke-width='5'/%3E%3C/svg%3E" />
   <script>try{var t=localStorage.getItem('ot-theme');if(t)document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')}catch(e){document.documentElement.classList.add('js')}</script>
-  <script type="module" crossorigin src="./assets/main-DTjYFax2.js"></script>
+  <script type="module" crossorigin src="./assets/main-Bj8wwtfQ.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/common-CI8kew5Y.js">
-  <link rel="modulepreload" crossorigin href="./assets/figures-gBeWYK-k.js">
+  <link rel="modulepreload" crossorigin href="./assets/figures-DkJ5P3hp.js">
   <link rel="stylesheet" crossorigin href="./assets/main-DS17giTe.css">
 </head>
 <body id="top">
@@ -51,8 +51,8 @@
 </table></div>
     </div>
     <div class="tile-pair">
-      <p class="tile tile-dark">One refusal was reversed. 19 earlier requests got the same no.</p>
-      <p class="tile tile-green">Overturned finds them, shows why each one is now a yes, and reopens them after one approval.</p>
+      <p class="tile tile-dark">Elliot Brandt won an appeal on a $640.00 client dinner. 13 colleagues refused under the same old limit are still out $12,117.30.</p>
+      <p class="tile tile-green">Overturned finds all 19 of their requests, shows why each is now a yes, and reopens them after one approval.</p>
     </div>
   </section>
 
@@ -160,7 +160,7 @@
           <tbody>
             <tr><th scope="row">Precision</th><td data-label="Result">100%</td><td data-label="How we know">Every request put in "Now a yes", checked against the labels.</td><td data-label="Limit">Four rule changes on one constructed desk.</td></tr>
             <tr><th scope="row">Recall</th><td data-label="Result">100%</td><td data-label="How we know">Every labelled owed request, looked for in the batch.</td><td data-label="Limit">Same desk; a real desk will have messier notes.</td></tr>
-            <tr><th scope="row">Proposer decisions correct</th><td data-label="Result">9 of 9</td><td data-label="How we know">Rule, no rule, or a question, against the written answer.</td><td data-label="Limit">Run on Claude Sonnet, standing in for the in-app model.</td></tr>
+            <tr><th scope="row">Proposer decisions correct</th><td data-label="Result">9 of 9</td><td data-label="How we know">Rule, no rule, or a question, against the written answer.</td><td data-label="Limit">Run on Claude Sonnet 5.5 on Forge LLM, inside the app.</td></tr>
             <tr><th scope="row">Trick reversals with no action</th><td data-label="Result">5 of 5</td><td data-label="How we know">One-offs and fixes that are not rule changes.</td><td data-label="Limit">Five written tricks, not every kind.</td></tr>
             <tr><th scope="row">Without the note guard</th><td data-label="Result">92.3%</td><td data-label="How we know">Fields alone put 78 in batches; the guard holds the ones a note explains.</td><td data-label="Limit">The guard holds; it never adds.</td></tr>
             <tr><th scope="row">Scan speed</th><td data-label="Result">266 a second</td><td data-label="How we know">50,709 requests on a live Jira site in 190.4 s, 0 rate limits.</td><td data-label="Limit">One site, one run.</td></tr>
@@ -204,7 +204,7 @@
     <div class="qa"><h3>What if it was a one-off?</h3><p>The proposer answers "no rule", and nothing is reopened. The five trick reversals in the measurement produced no actions.</p></div>
     <div class="qa"><h3>Does the AI decide anything?</h3><p>No. It proposes a rule and argues for and against a batch. Code checks the rule, the engine decides each request, and a person approves.</p></div>
     <div class="qa"><h3>What does the requester see?</h3><p>One comment on the portal: reopened under the updated policy, with the change and its date.</p></div>
-    <div class="qa"><h3>Can I use it on my own desk?</h3><p>Today Overturned runs on the desk its Setup builds: an expense request type with amount, category and date fields. Mapping an existing desk's own fields is the next step. Until then, the <a href="./sandbox/">sandbox</a> runs your own CSV through the same engine, in the browser and in the app.</p></div>
+    <div class="qa"><h3>Can I use it on my own desk?</h3><p>Yes. In Setup, choose one of your service projects. Overturned guesses which fields hold the category, amount and dates, and which statuses mean refused and approved. It then reads 50 of your refused requests through that mapping and shows what the engine sees, before anything is saved. You set the policy those requests were decided under, and it watches that desk from then on. To try it without Jira, the <a href="./sandbox/">sandbox</a> runs your own CSV through the same engine.</p></div>
     <div class="qa"><h3>What does a run cost?</h3><p>A rule proposal costs about a cent of Forge LLM credit, and a hearing a few cents. The daily cap is set in Setup.</p></div>
     <div class="qa"><h3>Is the sample data real?</h3><p>It is constructed, and labelled on every request, so the results can be checked.</p></div>
   </section>
