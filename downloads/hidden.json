@@ -1,0 +1,7240 @@
+{
+ "FIN-101": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-102": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-103": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-104": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-105": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-106": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-107": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-108": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-109": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-110": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-111": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-112": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-113": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-114": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-115": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-116": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-117": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-118": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-119": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-120": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-121": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-122": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-123": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-124": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-125": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-126": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-127": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-128": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-129": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-130": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-131": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-132": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-133": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-134": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-135": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-136": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-137": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-138": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-139": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-140": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-141": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-142": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-143": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-144": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-145": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-146": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-147": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-148": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-149": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-150": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-151": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-152": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-153": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-154": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-155": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-156": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1114",
+  "decision_kind": "correct"
+ },
+ "FIN-157": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-158": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-159": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-160": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-161": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-162": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-163": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-164": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-165": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-166": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-167": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-168": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-169": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-170": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-171": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1118",
+  "decision_kind": "correct"
+ },
+ "FIN-172": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-173": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-174": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-175": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-176": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-177": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-178": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-179": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-180": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-181": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-182": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-183": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-184": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-185": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-186": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-187": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-188": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-189": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-190": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-191": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-192": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-193": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-194": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-195": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-196": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-197": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-198": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-199": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-200": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-201": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-202": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-203": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-204": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-205": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-206": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-207": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-208": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-209": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-210": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-211": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-212": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-213": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-214": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-215": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-216": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-217": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-218": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-219": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-220": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-221": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-222": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-223": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-224": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-225": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-226": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-227": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-228": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-229": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-230": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-231": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-232": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-233": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-234": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-235": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-236": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-237": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-238": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-239": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-240": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-241": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-242": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-243": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-244": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-245": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-246": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-247": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-248": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-249": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-250": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-251": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-252": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-253": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-254": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-255": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-256": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-257": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-258": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-259": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-260": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-261": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-262": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-263": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-264": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-265": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-266": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-267": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-268": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-269": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-270": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-271": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-272": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1110",
+  "decision_kind": "correct"
+ },
+ "FIN-273": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-274": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-275": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-276": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-277": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-278": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-279": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-280": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1101",
+  "decision_kind": "correct"
+ },
+ "FIN-281": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-282": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-283": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-284": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-285": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-286": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-287": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-288": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-289": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-290": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-291": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-292": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-293": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-294": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-295": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-296": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-297": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-298": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-299": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-300": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-301": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-302": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-303": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-304": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-305": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-306": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-307": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-308": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-309": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-310": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-311": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-312": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-313": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1103",
+  "decision_kind": "correct"
+ },
+ "FIN-314": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-315": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-316": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-317": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-318": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1105",
+  "decision_kind": "correct"
+ },
+ "FIN-319": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-320": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-321": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-322": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-323": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-324": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-325": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-326": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-327": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-328": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-329": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-330": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-331": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-332": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-333": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-334": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-335": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-336": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-337": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-338": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-339": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-340": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-341": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-342": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-343": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-344": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-345": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-346": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-347": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-348": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-349": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-350": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-351": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-352": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-353": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-354": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-355": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-356": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-357": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-358": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-359": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-360": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-361": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-362": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-363": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-364": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-365": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-366": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-367": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-368": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-369": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-370": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-371": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1120",
+  "decision_kind": "correct"
+ },
+ "FIN-372": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-373": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-374": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-375": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-376": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-377": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-378": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-379": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-380": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-381": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-382": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-383": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-384": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-385": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-386": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-387": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-388": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-389": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-390": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-391": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-392": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-393": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-394": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-395": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-396": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-397": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-398": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-399": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-400": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-401": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-402": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-403": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-404": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-405": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-406": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-407": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-408": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-409": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-410": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-411": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-412": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-413": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-414": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-415": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-416": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-417": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-418": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-419": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-420": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-421": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-422": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-423": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-424": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-425": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-426": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-427": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-428": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-429": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-430": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-431": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-432": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-433": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-434": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-435": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-436": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-437": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-438": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-439": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-440": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-441": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-442": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-443": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-444": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-445": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-446": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-447": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-448": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-449": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-450": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-451": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-452": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-453": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-454": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-455": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-456": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-457": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-458": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-459": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-460": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-461": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-462": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-463": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-464": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-465": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-466": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-467": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-468": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-469": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-470": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-471": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-472": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-473": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-474": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-475": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-476": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-477": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-478": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-479": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-480": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-481": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-482": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-483": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-484": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-485": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1102",
+  "decision_kind": "correct"
+ },
+ "FIN-486": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-487": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-488": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-489": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-490": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-491": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-492": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-493": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-494": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-495": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-496": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-497": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-498": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1106",
+  "decision_kind": "correct"
+ },
+ "FIN-499": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-500": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-501": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-502": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-503": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-504": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-505": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-506": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-507": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-508": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-509": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-510": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-511": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-512": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-513": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-514": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-515": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-516": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-517": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-518": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-519": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-520": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-521": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-522": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-523": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-524": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-525": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-526": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-527": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-528": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-529": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-530": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-531": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-532": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-533": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-534": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-535": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-536": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-537": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-538": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-539": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-540": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-541": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-542": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-543": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-544": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-545": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-546": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-547": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-548": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-549": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-550": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-551": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-552": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-553": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-554": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-555": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-556": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-557": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-558": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-559": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-560": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-561": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-562": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-563": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-564": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-565": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-566": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-567": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-568": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-569": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1124",
+  "decision_kind": "correct"
+ },
+ "FIN-570": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-571": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-572": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-573": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1115",
+  "decision_kind": "correct"
+ },
+ "FIN-574": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-575": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-576": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-577": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-578": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-579": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-580": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-581": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-582": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-583": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-584": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-585": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-586": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-587": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-588": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-589": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-590": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-591": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-592": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-593": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-594": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-595": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-596": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-597": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-598": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-599": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-600": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1111",
+  "decision_kind": "correct"
+ },
+ "FIN-601": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-602": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-603": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-604": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1123",
+  "decision_kind": "correct"
+ },
+ "FIN-605": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-606": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-607": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-608": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-609": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-610": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-611": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1108",
+  "decision_kind": "correct"
+ },
+ "FIN-612": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-613": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-614": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-615": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-616": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-617": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-618": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-619": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-620": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-621": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-622": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-623": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-624": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-625": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-626": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-627": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-628": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-629": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-630": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-631": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1107",
+  "decision_kind": "correct"
+ },
+ "FIN-632": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-633": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-634": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-635": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-636": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-637": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-638": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-639": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-640": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-641": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-642": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-643": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-644": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-645": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-646": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-647": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-648": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-649": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-650": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-651": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-652": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-653": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-654": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-655": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-656": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-657": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-658": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-659": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-660": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-661": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-662": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-663": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-664": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-665": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-666": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-667": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-668": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-669": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-670": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-671": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-672": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-673": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1122",
+  "decision_kind": "correct"
+ },
+ "FIN-674": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-675": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-676": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-677": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-678": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-679": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-680": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-681": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-682": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-683": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-684": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-685": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-686": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-687": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-688": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-689": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-690": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-691": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-692": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-693": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-694": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-695": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-696": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-697": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-698": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-699": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-700": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-701": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-702": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-703": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-704": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-705": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-706": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-707": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-708": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-709": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-710": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-711": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-712": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-713": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-714": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-715": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-716": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-717": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-718": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-719": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-720": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-721": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-722": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-723": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-724": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-725": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-726": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-727": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-728": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-729": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-730": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-731": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-732": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-733": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-734": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-735": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-736": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-737": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-738": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-739": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-740": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1121",
+  "decision_kind": "correct"
+ },
+ "FIN-741": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-742": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-743": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-744": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-745": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-746": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-747": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-748": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-749": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-750": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-751": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1104",
+  "decision_kind": "mistake"
+ },
+ "FIN-752": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-753": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-754": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-755": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-756": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-757": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-758": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-759": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-760": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-761": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-762": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-763": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-764": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-765": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-766": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-767": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-768": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-769": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-770": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-771": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-772": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-773": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-774": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-775": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-776": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-777": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-778": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-779": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-780": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-781": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-782": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-783": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-784": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-785": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-786": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-787": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-788": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-789": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-790": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-791": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-792": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-793": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-794": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-795": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-796": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-797": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-798": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-799": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-800": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-801": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-802": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-803": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-804": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-805": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-806": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-807": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-808": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-809": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-810": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-811": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-812": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-813": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-814": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-815": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-816": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-817": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-818": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-819": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-820": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1125",
+  "decision_kind": "correct"
+ },
+ "FIN-821": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-822": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-823": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-824": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-825": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-826": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-827": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-828": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-829": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-830": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-831": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-832": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-833": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-834": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-835": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-836": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-837": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-838": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-839": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-840": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-841": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-842": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-843": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-844": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-845": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-846": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-847": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-848": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-849": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-850": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-851": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-852": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-853": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-854": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-855": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-856": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-857": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-858": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-859": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-860": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-861": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-862": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-863": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-864": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-865": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-866": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-867": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-868": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-869": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-870": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-871": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-872": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-873": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-874": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-875": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-876": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-877": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-878": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-879": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-880": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-881": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-882": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-883": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-884": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-885": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-886": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1116",
+  "decision_kind": "correct"
+ },
+ "FIN-887": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-888": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-889": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-890": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-891": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-892": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-893": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-894": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-895": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-896": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-897": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-898": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-899": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-900": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-901": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-902": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-903": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-904": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-905": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-906": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-907": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-908": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-909": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-910": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-911": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-912": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-913": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-914": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-915": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-916": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-917": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-918": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-919": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-920": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-921": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-922": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-923": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-924": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-925": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-926": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-927": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-928": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-929": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-930": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-931": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1119",
+  "decision_kind": "correct"
+ },
+ "FIN-932": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-933": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-934": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-935": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-936": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-937": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-938": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-939": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-940": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-941": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-942": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-943": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-944": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-945": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-946": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-947": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-948": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-949": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-950": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1113",
+  "decision_kind": "correct"
+ },
+ "FIN-951": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-952": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-953": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-954": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-955": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-956": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-957": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-958": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-959": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-960": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-961": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-962": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-963": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-964": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1117",
+  "decision_kind": "correct"
+ },
+ "FIN-965": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-966": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-967": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-968": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-969": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-970": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-971": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-972": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-973": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-974": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-975": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-976": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-977": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-978": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-979": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-980": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-981": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-982": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-983": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-984": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-985": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-986": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-987": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": true,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-988": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-989": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-990": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-991": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-992": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-993": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-994": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-995": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-996": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-997": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-998": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-999": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1000": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1001": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1002": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1003": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1004": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1005": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1006": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1007": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1008": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1109",
+  "decision_kind": "correct"
+ },
+ "FIN-1009": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1010": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1011": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1012": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1013": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1014": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1015": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1016": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1017": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1018": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1019": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": "FIN-1112",
+  "decision_kind": "correct"
+ },
+ "FIN-1020": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1021": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1022": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1023": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1024": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1025": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1026": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1027": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1028": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1029": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1030": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1031": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1032": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1033": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1034": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1035": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1036": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1037": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1038": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1039": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1040": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1041": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1042": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1043": {
+  "alcohol": false,
+  "personal": true,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1044": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1045": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1046": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1047": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1048": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1049": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-1050": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1051": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1052": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1053": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1054": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1055": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1056": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1057": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1058": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1059": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1060": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1061": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-1062": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1063": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1064": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1065": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1066": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1067": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1068": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1069": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1070": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1071": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1072": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1073": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1074": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1075": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1076": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1077": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1078": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1079": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-1080": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1081": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1082": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1083": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-1084": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1085": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1086": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1087": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1088": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1089": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1090": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1091": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1092": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1093": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "lenient"
+ },
+ "FIN-1094": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1095": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "mistake"
+ },
+ "FIN-1096": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1097": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1098": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1099": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1100": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "correct"
+ },
+ "FIN-1101": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1102": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1103": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1104": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1105": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1106": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1107": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1108": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1109": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1110": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1111": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1112": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1113": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1114": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1115": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1116": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1117": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1118": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1119": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1120": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1121": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1122": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1123": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1124": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1125": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "resubmission"
+ },
+ "FIN-1126": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "scenario_reversal"
+ },
+ "FIN-1127": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "scenario_reversal"
+ },
+ "FIN-1128": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "scenario_reversal"
+ },
+ "FIN-1129": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "scenario_reversal"
+ },
+ "FIN-1130": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "scenario_reversal"
+ },
+ "FIN-1131": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "scenario_reversal"
+ },
+ "FIN-1132": {
+  "alcohol": true,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "scenario_reversal"
+ },
+ "FIN-1133": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "scenario_reversal"
+ },
+ "FIN-1134": {
+  "alcohol": false,
+  "personal": false,
+  "premium_cabin": false,
+  "paid_via": null,
+  "decision_kind": "scenario_reversal"
+ }
+}

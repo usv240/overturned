@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Developers: connect your own agent to Overturned</title>
+  <meta name="description" content="Five read-only tools through Atlassian's MCP server, two open skills, and the engine's input and output." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a1a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2318bc42' stroke-width='5'/%3E%3C/svg%3E" />
+  <script>try{var t=localStorage.getItem('ot-theme');if(t)document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')}catch(e){document.documentElement.classList.add('js')}</script>
+  <script type="module" crossorigin src="../assets/developers-Bt7VEYki.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/common-CI8kew5Y.js">
+  <link rel="stylesheet" crossorigin href="../assets/pages-CURWnXEx.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="bar-mark" href="../" aria-label="Overturned, home"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="11" fill="none" stroke="var(--accent)" stroke-width="5"/></svg></a>
+  <nav class="bar-links" aria-label="Site">
+    <a href="../#how">How it works</a>
+    <a href="../sandbox/">Sandbox</a>
+    <a href="../developers/" aria-current="page">Developers</a>
+    <a href="../method/">Method</a>
+    <button class="bar-theme" type="button" data-theme-toggle aria-pressed="false">Dark</button>
+  </nav>
+  <a class="bar-action" href="../sandbox/">Try the sandbox</a>
+</header>
+<main id="main">
+  <section class="mast mast-green" aria-labelledby="h1">
+    <p class="mast-side">Tools read and preview. Approving and reopening stay with a person in Jira.</p>
+    <div>
+      <h1 id="h1">Developers</h1>
+      <p class="stand">Five read-only tools for your own agents, through Atlassian's MCP server, and two open skills that teach an agent the method.</p>
+    </div>
+  </section>
+
+  <div class="band shutter" data-shutter>
+    <img src="../img/settled-1927.webp" width="1200" height="989" alt="An open printed accounts book with ruled columns" decoding="async" />
+    <img src="../img/receipts-1938.webp" width="1200" height="1886" alt="The cover of a cake shop's receipt book, dated October 3, 1938, in pencil" class="pos-top" decoding="async" />
+    <img src="../img/ledger-1766.webp" width="1200" height="1491" alt="A page of an account book from 1766, columns of handwritten entries" decoding="async" />
+    <div class="band-tile band-ink"></div>
+  </div>
+
+  <section class="chapter" aria-labelledby="h-connect" data-rise>
+    <h2 id="h-connect">Connect your agent</h2>
+    <div class="chapter-body">
+      <ol class="steps">
+        <li>A site or organization admin installs Overturned and turns on its tools in Atlassian Administration: Apps, Sites, your site, Connected apps, Overturned.</li>
+        <li>Add the server URL below to any MCP client that takes a remote server.</li>
+        <li>Sign in when the client asks, and choose your site. Your own Jira permissions apply to every call.</li>
+      </ol>
+      <div class="copy-row">
+        <code data-endpoint>https://mcp.atlassian.com/forge/7e4ee02b-1b7f-492c-8081-08848afc96ac</code>
+        <button class="btn btn-quiet" type="button" data-copy="endpoint">Copy URL</button>
+      </div>
+      <p>Client config, for clients that read an <code>mcpServers</code> block:</p>
+      <pre class="code" tabindex="0" role="region" aria-label="Client config" data-config>{
+  "mcpServers": {
+    "overturned": {
+      "url": "https://mcp.atlassian.com/forge/7e4ee02b-1b7f-492c-8081-08848afc96ac"
+    }
+  }
+}</pre>
+      <div class="copy-row"><button class="btn btn-quiet" type="button" data-copy="config">Copy config</button><span class="note" data-copied aria-live="polite"></span></div>
+    </div>
+  </section>
+
+  <section class="chapter" aria-labelledby="h-tools" data-rise>
+    <h2 id="h-tools">Tools</h2>
+    <div class="chapter-body">
+      <p>Generated from the app's manifest when this page was built. A sixth action, <code>record-hearing-note</code>, saves a hearing note from Rovo chat and is not on the MCP server.</p>
+      <figure class="frag-fig">
+        <div class="ui ui-counts" data-ui aria-label="Lanes after confirming">
+  <p class="ui-count lane-owed"><span class="ui-count-n">6</span> Now a yes</p>
+  <p class="ui-count lane-held"><span class="ui-count-n">1</span> Needs a person</p>
+  <p class="ui-count lane-not"><span class="ui-count-n">394</span> Not owed</p>
+</div>
+        <table class="ui ui-lanes" data-ui aria-label="Now a yes, first five">
+  <thead><tr><th scope="col">Request</th><th scope="col">Requester</th><th scope="col" class="num">Amount</th><th scope="col">Why</th></tr></thead>
+  <tbody><tr><td class="key">FIN-147</td><td>Tomas Herrera</td><td class="num">$90.52</td><td class="why">refused because submitted 79 days after the expense; the window is 60; meets the updated policy</td></tr><tr><td class="key">FIN-369</td><td>Lena Fischer</td><td class="num">$630.27</td><td class="why">refused because submitted 78 days after the expense; the window is 60; meets the updated policy</td></tr><tr><td class="key">FIN-542</td><td>Parker Moreau</td><td class="num">$364.78</td><td class="why">refused because submitted 63 days after the expense; the window is 60; meets the updated policy</td></tr><tr><td class="key">FIN-712</td><td>Kai Tanaka</td><td class="num">$423.58</td><td class="why">refused because submitted 70 days after the expense; the window is 60; meets the updated policy</td></tr><tr><td class="key">FIN-786</td><td>Hayden Cole</td><td class="num">$874.76</td><td class="why">refused because submitted 68 days after the expense; the window is 60; meets the updated policy</td></tr></tbody>
+</table>
+        <figcaption>What a re-decision reads like, here for FIN-1127 on the sample desk: Submission window: 60 to 90 days, from 1 Oct 2026.</figcaption>
+      </figure>
+      <article class="tool" id="tool-find-refused-on-rule">
+  <h3>Find requests refused on a rule</h3>
+  <p><code>find-refused-on-rule</code></p>
+  <p>Lists refused requests on the Overturned desk whose fields broke a rule, such as a category limit, with the reason and whether the current policy would allow each one.</p>
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Inputs of find-refused-on-rule"><table class="tbl">
+    <thead><tr><th scope="col">Input</th><th scope="col">Type</th><th scope="col">Needed</th><th scope="col">What it takes</th></tr></thead>
+    <tbody><tr><td><code>rule</code></td><td>string</td><td>Yes</td><td>A rule id (category_limit, receipt_required_over, submission_window_days, training_preapproval_over) or plain words such as client meals limit.</td></tr><tr><td><code>category</code></td><td>string</td><td>No</td><td>The expense category for a category limit, for example Client meals.</td></tr><tr><td><code>since</code></td><td>string</td><td>No</td><td>Only requests submitted on or after this date, as YYYY-MM-DD.</td></tr><tr><td><code>limit</code></td><td>integer</td><td>No</td><td>How many rows to return, 1 to 50. Default 25.</td></tr></tbody>
+  </table></div>
+</article><article class="tool" id="tool-preview-redecision">
+  <h3>Preview a re-decision</h3>
+  <p><code>preview-redecision</code></p>
+  <p>Shows what a proposed rule change would re-decide on the Overturned desk, with lane counts and sample rows. Preview only; it changes nothing.</p>
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Inputs of preview-redecision"><table class="tbl">
+    <thead><tr><th scope="col">Input</th><th scope="col">Type</th><th scope="col">Needed</th><th scope="col">What it takes</th></tr></thead>
+    <tbody><tr><td><code>change</code></td><td>string</td><td>Yes</td><td>JSON, for example {&quot;rule&quot;:&quot;category_limit&quot;,&quot;category&quot;:&quot;Client meals&quot;,&quot;to&quot;:750,&quot;effectiveFrom&quot;:&quot;2026-09-01&quot;}.</td></tr><tr><td><code>asOf</code></td><td>string</td><td>No</td><td>Only requests submitted before this date, as YYYY-MM-DD. Default today.</td></tr></tbody>
+  </table></div>
+</article><article class="tool" id="tool-get-batch">
+  <h3>Get a remediation batch</h3>
+  <p><code>get-batch</code></p>
+  <p>Reads one Overturned batch, with its rule change, lane counts, approval state, hearing notes and the owed and held rows with their reasons.</p>
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Inputs of get-batch"><table class="tbl">
+    <thead><tr><th scope="col">Input</th><th scope="col">Type</th><th scope="col">Needed</th><th scope="col">What it takes</th></tr></thead>
+    <tbody><tr><td><code>batch</code></td><td>string</td><td>Yes</td><td>A batch id such as B-2, or latest.</td></tr></tbody>
+  </table></div>
+</article><article class="tool" id="tool-explain-request">
+  <h3>Explain a request's outcome</h3>
+  <p><code>explain-request</code></p>
+  <p>Explains why one request was or was not reopened by Overturned, with its lane, reason, batch and the history recorded on the request.</p>
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Inputs of explain-request"><table class="tbl">
+    <thead><tr><th scope="col">Input</th><th scope="col">Type</th><th scope="col">Needed</th><th scope="col">What it takes</th></tr></thead>
+    <tbody><tr><td><code>key</code></td><td>string</td><td>No</td><td>The request key, for example OVT-27. Leave empty to use the request that is open.</td></tr></tbody>
+  </table></div>
+</article><article class="tool" id="tool-remediation-summary">
+  <h3>Summarise remediation</h3>
+  <p><code>remediation-summary</code></p>
+  <p>Summarises reversals, rule changes, batches, reopened and held requests since a date, and lists what is waiting for a person.</p>
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Inputs of remediation-summary"><table class="tbl">
+    <thead><tr><th scope="col">Input</th><th scope="col">Type</th><th scope="col">Needed</th><th scope="col">What it takes</th></tr></thead>
+    <tbody><tr><td><code>since</code></td><td>string</td><td>No</td><td>Start date as YYYY-MM-DD. Default 30 days ago.</td></tr></tbody>
+  </table></div>
+</article>
+    </div>
+  </section>
+
+  <section class="chapter chapter-dark" aria-labelledby="h-live" data-rise>
+    <h2 id="h-live">Live call</h2>
+    <div class="chapter-body">
+      <p>Runs <code>preview-redecision</code> in this page: the same input checks and the same engine, on the sample desk of 1,034 requests. On your Jira site the tool reads your own desk.</p>
+      <div class="live" data-ui>
+        <label class="field"><span>change (JSON)</span><textarea data-in="change" spellcheck="false">{"rule":"submission_window_days","to":90,"effectiveFrom":"2026-10-01"}</textarea></label>
+        <label class="field"><span>asOf</span><input type="text" data-in="asOf" value="2026-12-03" inputmode="numeric" /><small>YYYY-MM-DD. Only requests submitted before this date.</small></label>
+        <div class="copy-row"><button class="btn btn-accent" type="button" data-call>Call the tool</button><span data-call-status aria-live="polite"></span></div>
+        <pre class="code live-out" tabindex="0" role="region" aria-label="Response" data-out>Press "Call the tool" to see the response.</pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" aria-labelledby="h-skills" data-rise>
+    <h2 id="h-skills">Open skills</h2>
+    <div class="chapter-body">
+      <p>Two skill files any agent that reads <code>SKILL.md</code> can use. They teach the method; the tools above do the reading.</p>
+      <ul class="plain">
+        <li><a href="../downloads/skills/overturned-remediation/SKILL.md" download>overturned-remediation</a>: find who else a reversed refusal affects, and prepare the batch for a person.</li>
+        <li><a href="../downloads/skills/overturned-hearing/SKILL.md" download>overturned-hearing</a>: argue for and against a batch, so the person approving hears both sides.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="chapter" aria-labelledby="h-engine" data-rise>
+    <h2 id="h-engine">The engine</h2>
+    <div class="chapter-body">
+      <p>Pure JavaScript with no platform calls, shared by the Jira app, this site and the tests. <code>redecideLanes(requests, policy, change, reversal, options)</code> returns one row for every earlier refusal.</p>
+      <h3>Input</h3>
+      <div class="tbl-wrap" tabindex="0" role="region" aria-label="Engine input"><table class="tbl">
+        <thead><tr><th scope="col">Argument</th><th scope="col">Shape</th></tr></thead>
+        <tbody>
+          <tr><td><code>requests</code></td><td>Each with key, requester, category, amount, expense_date, submitted, receipt, preapproval_ref, status, decline_note.</td></tr>
+          <tr><td><code>policy</code></td><td>category_limit by category, receipt_required_over, submission_window_days, training_preapproval_over.</td></tr>
+          <tr><td><code>change</code></td><td>changes: a list of rule, category, from, to; effective_from as YYYY-MM-DD or null.</td></tr>
+          <tr><td><code>reversal</code></td><td>key of the reversed request, and reversed_on. Requests submitted on or after it are left alone.</td></tr>
+          <tr><td><code>options</code></td><td>guard: read decline notes and hold any that give another reason. holdUnclear: hold unclear notes too.</td></tr>
+        </tbody>
+      </table></div>
+      <h3>Output</h3>
+      <div class="tbl-wrap" tabindex="0" role="region" aria-label="Engine output"><table class="tbl">
+        <thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead>
+        <tbody>
+          <tr><td><code>rows[].lane</code></td><td>owed (Now a yes), held (Needs a person), notOwed (Not owed) or handled (Already handled).</td></tr>
+          <tr><td><code>rows[].reason</code></td><td>One sentence a person can read, such as "refused because $614.83 is over the $500.00 client meals limit; meets the updated policy".</td></tr>
+          <tr><td><code>rows[].before</code>, <code>after</code></td><td>The rules the request broke under the old and the new policy.</td></tr>
+          <tr><td><code>counts</code></td><td>How many rows fell in each lane.</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <p class="foot-name" aria-hidden="true">Overturned</p>
+  <div class="foot-row">
+    <ul class="foot-places" aria-label="Places">
+      <li><a href="../sandbox/">Try the sandbox</a></li>
+      <li><a href="../developers/">Connect an agent</a></li>
+      <li><a href="../method/">Read the method</a></li>
+    </ul>
+    <div class="foot-cols">
+      <ul aria-label="Pages"><li><a href="../#how">How it works</a></li><li><a href="../#outputs">What it produces</a></li><li><a href="../#measured">Measured results</a></li><li><a href="../method/#privacy">Privacy</a></li></ul>
+      <ul aria-label="Files"><li><a href="../downloads/sampleDesk.json" download>Sample desk</a></li><li><a href="../downloads/truth.json" download>Ground truth</a></li><li><a href="../downloads/test5-results.json" download>Measurement</a></li><li><a href="../downloads/skills/overturned-remediation/SKILL.md" download>Remediation skill</a></li></ul>
+      <ul class="foot-credits" aria-label="Picture credits"><li><a href="https://commons.wikimedia.org/w/index.php?curid=52151160">Accounts Book, Holmes McDougall (4203789636)</a>, Edinburgh City of Print, CC BY 2.0, via Wikimedia Commons, converted to greyscale</li><li><a href="https://commons.wikimedia.org/w/index.php?curid=36137926">Account-book of Thomas Mister</a>, Wellcome Collection, CC BY 4.0, via Wikimedia Commons, converted to greyscale</li><li><a href="https://collections.museumsvictoria.com.au/items/1346931">Receipt Book - The Embassy Cake Shop, 1938</a>, public domain, via Museums Victoria, converted to greyscale</li></ul>
+    </div>
+  </div>
+  <div class="foot-last"><p>An entry to Codegeist 2026. Built on Atlassian Forge. All sample data is constructed.</p><a href="#top">Back to top</a></div>
+</footer>
+</body>
+</html>

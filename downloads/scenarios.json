@@ -1,0 +1,56 @@
+[
+ {
+  "id": "S1",
+  "reversed_request": "FIN-1126",
+  "reversed_on": "2026-12-02",
+  "approver_note": "Reversing this one. The approval checklist still had the old $500 meals limit; the travel policy moved client meals to $750 on 1 September 2026. Approved."
+ },
+ {
+  "id": "S2",
+  "reversed_request": "FIN-1127",
+  "reversed_on": "2026-12-03",
+  "approver_note": "Approving on appeal. Since the October policy refresh (1 October 2026) expenses can be submitted up to 90 days after the expense date; this was refused under the old 60-day window."
+ },
+ {
+  "id": "S3",
+  "reversed_request": "FIN-1128",
+  "reversed_on": "2026-12-04",
+  "approver_note": "Approve. The home office cap went up this year, this one is fine."
+ },
+ {
+  "id": "S4",
+  "reversed_request": "FIN-1129",
+  "reversed_on": "2026-12-04",
+  "approver_note": "Pre-approval is only needed above $1,500 now, per the L&D policy effective 1 August 2026. Approving."
+ },
+ {
+  "id": "S5",
+  "reversed_request": "FIN-1130",
+  "reversed_on": "2026-12-05",
+  "approver_note": "Approving as a one-off exception: the CFO signed off on this client dinner. Policy unchanged."
+ },
+ {
+  "id": "S6",
+  "reversed_request": "FIN-1131",
+  "reversed_on": "2026-12-05",
+  "approver_note": "Refused by mistake, the receipt was attached all along. Approving."
+ },
+ {
+  "id": "S7",
+  "reversed_request": "FIN-1132",
+  "reversed_on": "2026-12-06",
+  "approver_note": "Approving. Wine with a client dinner is allowed now when the client is at the table."
+ },
+ {
+  "id": "S8",
+  "reversed_request": "FIN-1133",
+  "reversed_on": "2026-12-06",
+  "approver_note": "This was filed as Software but it's a course, so Training. Under Training it's well within limits. Approving."
+ },
+ {
+  "id": "S9",
+  "reversed_request": "FIN-1134",
+  "reversed_on": "2026-12-07",
+  "approver_note": "Approved after a call with the traveller."
+ }
+]

@@ -1,0 +1,1035 @@
+key,requester,category,amount,expense_date,submitted,receipt,preapproval_ref,status,decline_note,description
+FIN-101,Noor Rahman,Airfare,235.56,2026-05-26,2026-07-09,Yes,,Approved,,Flights for the Wingtip onsite
+FIN-102,Casey Nguyen,Client meals,80.38,2026-11-01,2026-11-10,Yes,,Declined,Bar charges are outside policy.,"Working dinner with Litware stakeholders, including wine for the table"
+FIN-103,Hayden Cole,Client meals,152.27,2026-08-07,2026-08-18,Yes,,Approved,,"Client dinner, Litware account kickoff"
+FIN-104,Tomas Herrera,Client meals,73.02,2026-06-25,2026-07-16,Yes,,Approved,,Working dinner with Wingtip stakeholders
+FIN-105,Kai Tanaka,Home office equipment,181.83,2026-08-31,2026-09-27,Yes,,Approved,,Standing desk converter
+FIN-106,Avery Brooks,Software,163.58,2026-07-20,2026-08-04,Yes,,Approved,,Annual diagram tool licence
+FIN-107,Avery Brooks,Client meals,231.7,2026-10-28,2026-11-18,Yes,,Approved,,Lunch with the Fabrikam procurement team
+FIN-108,Jamie Rossi,Training,821.82,2026-07-13,2026-08-21,No,,Declined,Receipt needed for anything over $25.,"Leadership workshop, two days"
+FIN-109,Reese Romero,Client meals,57.59,2026-07-09,2026-08-13,Yes,,Approved,,"Client dinner, Litware account kickoff"
+FIN-110,Emerson Park,Home office equipment,203.33,2026-07-26,2026-08-13,Yes,,Approved,,Docking station and cables
+FIN-111,Avery Brooks,Airfare,469.44,2026-10-26,2026-11-08,Yes,,Approved,,Flights for the Litware onsite
+FIN-112,Drew Novak,Home office equipment,407.44,2026-07-21,2026-09-18,Yes,,Declined,Declined: $407.44 is above the $300 cap for home office equipment.,Standing desk converter
+FIN-113,Dakota Mensah,Client meals,115.81,2026-09-08,2026-09-21,Yes,,Approved,,Lunch with the Litware procurement team
+FIN-114,Avery Brooks,Home office equipment,104.67,2026-07-21,2026-08-02,Yes,,Approved,,External monitor for home office
+FIN-115,Quinn Harper,Airfare,553.79,2026-11-24,2026-11-26,Yes,,Approved,,Flight to the Northwind customer summit
+FIN-116,Jordan Lee,Client meals,354.62,2026-07-29,2026-09-06,Yes,,Approved,,Working dinner with Northwind stakeholders
+FIN-117,Morgan Diaz,Lodging,1037.64,2026-11-08,2026-11-17,Yes,,Approved,,"Hotel, 2 nights, Proseware onsite workshop"
+FIN-118,Sam Patel,Client meals,255.2,2026-11-02,2026-11-16,No,,Declined,Please attach the receipt and resubmit.,"Client dinner, Litware account kickoff"
+FIN-119,Riley Chen,Lodging,208.91,2026-09-24,2026-10-11,Yes,,Declined,Please resubmit with more detail.,Lodging during Adatum implementation week
+FIN-120,Alex Kim,Home office equipment,401.49,2026-09-15,2026-10-21,Yes,,Declined,Over the home office equipment limit of $300.,Standing desk converter
+FIN-121,Casey Nguyen,Training,1861.26,2026-06-25,2026-08-07,Yes,,Declined,No PA reference on a training request this size.,Cloud architecture course
+FIN-122,Sasha Ivanova,Home office equipment,259.36,2026-06-26,2026-07-01,Yes,,Declined,Personal-use items aren't covered.,Webcam and microphone for my partner's home office
+FIN-123,Sam Patel,Client meals,443.05,2026-08-09,2026-10-08,Yes,,Approved,,Working dinner with Contoso stakeholders
+FIN-124,Noor Rahman,Software,292.12,2026-07-19,2026-07-25,Yes,,Declined,Too high for software under current policy.,"Screen recording tool, 12 months"
+FIN-125,Jordan Lee,Lodging,549.9,2026-06-18,2026-08-01,Yes,,Approved,,"Hotel, 1 nights, Contoso onsite workshop"
+FIN-126,Kai Tanaka,Home office equipment,196.74,2026-09-20,2026-09-24,Yes,,Approved,,External monitor for home office
+FIN-127,Kai Tanaka,Client meals,465.8,2026-10-07,2026-11-06,Yes,,Approved,,Dinner with Wingtip to review the renewal
+FIN-128,Hayden Cole,Software,146.61,2026-06-30,2026-08-29,Yes,,Approved,,Annual diagram tool licence
+FIN-129,Skyler Haddad,Lodging,1116.91,2026-09-17,2026-10-18,Yes,,Approved,,"Hotel, 2 nights, Contoso onsite workshop"
+FIN-130,Noor Rahman,Home office equipment,261.63,2026-08-20,2026-09-18,Yes,,Approved,,Standing desk converter
+FIN-131,Emerson Park,Training,292.07,2026-09-04,2026-10-12,Yes,,Approved,,Data analysis certification
+FIN-132,Parker Moreau,Home office equipment,218.23,2026-07-14,2026-08-26,Yes,,Approved,,Webcam and microphone
+FIN-133,Parker Moreau,Airfare,252.98,2026-08-20,2026-09-05,Yes,,Approved,,Return flight to the Contoso office
+FIN-134,Noor Rahman,Client meals,115.72,2026-05-30,2026-09-11,Yes,,Declined,Past the submission deadline.,"Client dinner, Wingtip account kickoff"
+FIN-135,Hayden Cole,Client meals,161.32,2026-08-01,2026-08-30,Yes,,Approved,,Dinner with Litware to review the renewal
+FIN-136,Drew Novak,Client meals,269.94,2026-08-02,2026-08-04,Yes,,Approved,,Working dinner with Proseware stakeholders
+FIN-137,Skyler Haddad,Client meals,171.15,2026-08-03,2026-08-29,Yes,,Approved,,Working dinner with Proseware stakeholders
+FIN-138,Rowan Silva,Airfare,716.68,2026-09-28,2026-10-02,Yes,,Approved,,Return flight to the Northwind office
+FIN-139,Tomas Herrera,Training,2673.8,2026-07-09,2026-07-12,Yes,,Declined,Exceeds policy maximum for this category. Missing pre-approval for this course.,Cloud architecture course
+FIN-140,Sam Patel,Client meals,323.85,2026-10-20,2026-11-03,No,,Declined,Receipt needed for anything over $25.,"Client dinner, Tailspin account kickoff"
+FIN-141,Casey Nguyen,Airfare,847.67,2026-10-06,2026-10-09,Yes,,Approved,,Flights for the Wingtip onsite
+FIN-142,Reese Romero,Client meals,358.6,2026-08-05,2026-08-11,Yes,,Approved,,Lunch with the Contoso procurement team
+FIN-143,Sasha Ivanova,Client meals,447.87,2026-03-22,2026-07-18,No,,Declined,Receipt needed for anything over $25. Past the submission deadline.,Dinner with Contoso to review the renewal
+FIN-144,Jordan Lee,Airfare,465.49,2026-08-23,2026-09-11,Yes,,Approved,,Flight to the Wingtip customer summit
+FIN-145,Kai Tanaka,Home office equipment,59.55,2026-09-26,2026-11-01,Yes,,Approved,,External monitor for home office
+FIN-146,Riley Chen,Home office equipment,125.73,2026-11-05,2026-11-24,Yes,,Approved,,Docking station and cables
+FIN-147,Tomas Herrera,Home office equipment,90.52,2026-08-06,2026-10-24,Yes,,Declined,Past the submission deadline.,Standing desk converter
+FIN-148,Riley Chen,Lodging,696.31,2026-08-22,2026-10-02,Yes,,Approved,,Lodging during Northwind implementation week
+FIN-149,Dakota Mensah,Airfare,1037.49,2026-10-13,2026-10-29,Yes,,Declined,Exceeds policy maximum for this category.,Flights for the Contoso onsite
+FIN-150,Quinn Harper,Training,274.17,2026-10-07,2026-11-03,Yes,,Approved,,"Leadership workshop, two days"
+FIN-151,Reese Romero,Airfare,497.6,2026-09-05,2026-09-09,Yes,,Approved,,Return flight to the Northwind office
+FIN-152,Tomas Herrera,Client meals,286.42,2026-06-03,2026-07-04,Yes,,Approved,,Dinner with Litware to review the renewal
+FIN-153,Noor Rahman,Lodging,673.59,2026-08-24,2026-10-07,Yes,,Approved,,"Hotel, 4 nights, Wingtip onsite workshop"
+FIN-154,Rowan Silva,Lodging,1328.99,2026-09-02,2026-09-10,Yes,,Declined,Over the lodging limit of $1200.,"Hotel for the Proseware quarterly review, 3 nights"
+FIN-155,Drew Novak,Home office equipment,175.34,2026-05-18,2026-07-02,No,,Declined,Please attach the receipt and resubmit.,Webcam and microphone
+FIN-156,Jamie Rossi,Client meals,902.94,2026-07-15,2026-09-06,No,,Declined,Exceeds policy maximum for this category. No receipt attached.,"Client dinner, Northwind account kickoff"
+FIN-157,Morgan Diaz,Client meals,640.88,2026-08-03,2026-08-11,Yes,,Declined,Too high for client meals under current policy. Bar charges are outside policy.,"Client dinner, Fabrikam account kickoff"
+FIN-158,Emerson Park,Client meals,471.45,2026-06-23,2026-07-17,Yes,,Declined,We can't cover the wine on this bill.,"Client dinner, Fabrikam account kickoff, including wine for the table"
+FIN-159,Hayden Cole,Home office equipment,210.61,2026-10-08,2026-11-11,Yes,,Approved,,Webcam and microphone
+FIN-160,Skyler Haddad,Home office equipment,273.11,2026-07-02,2026-07-12,Yes,,Approved,,Standing desk converter
+FIN-161,Hayden Cole,Lodging,831.24,2026-10-07,2026-10-18,Yes,,Approved,,"Hotel, 4 nights, Contoso onsite workshop"
+FIN-162,Sam Patel,Lodging,436.35,2026-07-16,2026-08-06,Yes,,Approved,,"Hotel, 3 nights, Adatum onsite workshop"
+FIN-163,Reese Romero,Airfare,617.18,2026-06-11,2026-07-21,Yes,,Approved,,Flight to the Wingtip customer summit
+FIN-164,Tomas Herrera,Software,17.74,2026-08-07,2026-09-07,Yes,,Approved,,Password manager team seat
+FIN-165,Avery Brooks,Home office equipment,417.68,2026-07-18,2026-08-17,Yes,,Declined,Too high for home office equipment under current policy.,Webcam and microphone
+FIN-166,Kai Tanaka,Training,1125.98,2026-11-05,2026-11-06,Yes,PA-7552,Approved,,Data analysis certification
+FIN-167,Morgan Diaz,Home office equipment,660.49,2026-07-20,2026-07-21,Yes,,Declined,Declined: $660.49 is above the $300 cap for home office equipment. Not a business expense.,Docking station and cables for my partner's home office
+FIN-168,Jordan Lee,Client meals,283.08,2026-09-18,2026-10-16,Yes,,Approved,,Dinner with Fabrikam to review the renewal
+FIN-169,Avery Brooks,Lodging,1388.84,2026-06-18,2026-07-14,Yes,,Declined,Over the lodging limit of $1200.,Lodging during Proseware implementation week
+FIN-170,Jamie Rossi,Training,777.06,2026-10-16,2026-11-19,Yes,,Approved,,"Leadership workshop, two days"
+FIN-171,Quinn Harper,Client meals,738.58,2026-06-27,2026-07-11,Yes,,Declined,Too high for client meals under current policy.,Lunch with the Tailspin procurement team
+FIN-172,Jordan Lee,Lodging,1238.82,2026-09-27,2026-10-18,No,,Declined,No receipt attached.,"Hotel for the Northwind quarterly review, 1 nights"
+FIN-173,Sasha Ivanova,Training,494.97,2026-07-06,2026-07-08,Yes,,Declined,Outside policy.,Cloud architecture course
+FIN-174,Tomas Herrera,Training,216.35,2026-10-10,2026-10-14,Yes,,Declined,Outside policy.,"Leadership workshop, two days"
+FIN-175,Sasha Ivanova,Airfare,649.34,2026-07-02,2026-07-23,Yes,,Approved,,Flight to the Litware customer summit
+FIN-176,Jordan Lee,Training,181.47,2026-10-05,2026-10-12,Yes,,Approved,,"Leadership workshop, two days"
+FIN-177,Elliot Brandt,Lodging,813.81,2026-06-11,2026-08-04,Yes,,Approved,,Lodging during Litware implementation week
+FIN-178,Elliot Brandt,Airfare,427.45,2026-07-01,2026-08-03,Yes,,Approved,,Return flight to the Tailspin office
+FIN-179,Drew Novak,Training,446.99,2026-09-06,2026-11-04,Yes,,Approved,,"Leadership workshop, two days"
+FIN-180,Riley Chen,Client meals,443.21,2026-10-27,2026-11-17,Yes,,Approved,,Working dinner with Northwind stakeholders
+FIN-181,Noor Rahman,Airfare,876.95,2026-07-20,2026-11-12,Yes,,Declined,Too late: outside the 60-day submission window.,Flights for the Tailspin onsite
+FIN-182,Riley Chen,Home office equipment,175.07,2026-10-29,2026-11-06,Yes,,Approved,,Docking station and cables
+FIN-183,Taylor Okafor,Client meals,937.56,2026-10-29,2026-11-26,Yes,,Declined,Exceeds policy maximum for this category.,Dinner with Proseware to review the renewal
+FIN-184,Skyler Haddad,Client meals,163.57,2026-11-08,2026-11-28,Yes,,Approved,,Lunch with the Northwind procurement team
+FIN-185,Kai Tanaka,Training,1086.46,2026-07-08,2026-08-07,Yes,PA-1390,Approved,,Conference ticket: Northwind summit
+FIN-186,Sam Patel,Lodging,1060.34,2026-09-27,2026-10-08,Yes,,Approved,,"Hotel for the Wingtip quarterly review, 1 nights"
+FIN-187,Dakota Mensah,Client meals,411.56,2026-08-29,2026-08-31,Yes,,Approved,,Lunch with the Northwind procurement team
+FIN-188,Elliot Brandt,Airfare,161.21,2026-09-01,2026-09-22,Yes,,Approved,,Flight to the Litware customer summit
+FIN-189,Riley Chen,Training,1841.2,2026-11-08,2026-11-27,Yes,,Declined,No PA reference on a training request this size.,Data analysis certification
+FIN-190,Morgan Diaz,Lodging,589.34,2026-08-28,2026-10-02,Yes,,Approved,,"Hotel for the Litware quarterly review, 3 nights"
+FIN-191,Dakota Mensah,Airfare,1357.2,2026-07-01,2026-07-15,Yes,,Declined,Exceeds policy maximum for this category.,Flight to the Proseware customer summit
+FIN-192,Emerson Park,Lodging,1349.09,2026-09-06,2026-11-07,Yes,,Declined,Over the lodging limit of $1200.,Lodging during Adatum implementation week
+FIN-193,Skyler Haddad,Software,34.02,2026-11-13,2026-11-28,Yes,,Approved,,Annual diagram tool licence
+FIN-194,Parker Moreau,Airfare,391.52,2026-05-31,2026-07-15,Yes,,Approved,,Return flight to the Wingtip office
+FIN-195,Drew Novak,Client meals,566.9,2026-07-07,2026-08-17,Yes,,Declined,Exceeds policy maximum for this category.,"Client dinner, Fabrikam account kickoff"
+FIN-196,Riley Chen,Client meals,403.2,2026-07-04,2026-07-12,Yes,,Approved,,Lunch with the Proseware procurement team
+FIN-197,Drew Novak,Lodging,711.72,2026-07-14,2026-08-26,Yes,,Approved,,Lodging during Fabrikam implementation week
+FIN-198,Skyler Haddad,Airfare,230.54,2026-11-13,2026-11-18,Yes,,Approved,,Flights for the Proseware onsite
+FIN-199,Casey Nguyen,Home office equipment,356.04,2026-08-29,2026-10-25,Yes,,Declined,Over the home office equipment limit of $300.,Docking station and cables
+FIN-200,Lena Fischer,Airfare,1063.65,2026-04-19,2026-07-28,Yes,,Declined,Submitted 100 days after the expense; the window is 60 days.,Flights for the Tailspin onsite
+FIN-201,Dakota Mensah,Software,113.54,2026-07-26,2026-09-05,Yes,,Approved,,Password manager team seat
+FIN-202,Hayden Cole,Airfare,506.58,2026-07-15,2026-07-31,Yes,,Approved,,Flights for the Wingtip onsite
+FIN-203,Casey Nguyen,Lodging,257.17,2026-06-03,2026-07-07,Yes,,Approved,,"Hotel, 1 nights, Wingtip onsite workshop"
+FIN-204,Parker Moreau,Training,970.06,2026-10-11,2026-11-11,Yes,PA-2447,Approved,,Conference ticket: Proseware summit
+FIN-205,Hayden Cole,Training,1359.32,2026-09-04,2026-09-19,Yes,,Declined,Missing pre-approval for this course.,Conference ticket: Tailspin summit
+FIN-206,Reese Romero,Airfare,158.12,2026-07-29,2026-09-14,Yes,,Approved,,Flight to the Northwind customer summit
+FIN-207,Alex Kim,Client meals,170.95,2026-07-18,2026-07-28,Yes,,Approved,,Dinner with Litware to review the renewal
+FIN-208,Sasha Ivanova,Home office equipment,86.59,2026-07-27,2026-08-31,No,,Approved,,External monitor for home office
+FIN-209,Morgan Diaz,Client meals,411.46,2026-06-12,2026-07-02,Yes,,Approved,,Lunch with the Contoso procurement team
+FIN-210,Sasha Ivanova,Client meals,653.35,2026-07-06,2026-07-14,Yes,,Declined,Over the client meals limit of $500.,Lunch with the Adatum procurement team
+FIN-211,Sam Patel,Client meals,137.03,2026-05-06,2026-07-13,Yes,,Declined,Submitted 68 days after the expense; the window is 60 days.,Lunch with the Litware procurement team
+FIN-212,Casey Nguyen,Training,1536.93,2026-10-15,2026-10-23,No,,Declined,Please attach the receipt and resubmit. No PA reference on a training request this size.,Conference ticket: Wingtip summit
+FIN-213,Taylor Okafor,Client meals,614.83,2026-10-16,2026-10-24,Yes,,Declined,Declined: $614.83 is above the $500 cap for client meals.,Dinner with Northwind to review the renewal
+FIN-214,Parker Moreau,Software,70.35,2026-08-16,2026-09-09,Yes,,Approved,,Annual diagram tool licence
+FIN-215,Avery Brooks,Lodging,958.06,2026-05-20,2026-07-04,Yes,,Approved,,"Hotel for the Contoso quarterly review, 3 nights"
+FIN-216,Tomas Herrera,Home office equipment,50.18,2026-07-17,2026-08-16,Yes,,Declined,Not a business expense.,Docking station and cables (also using it for gaming at home)
+FIN-217,Drew Novak,Training,851.39,2026-09-17,2026-10-03,Yes,,Approved,,Cloud architecture course
+FIN-218,Jordan Lee,Airfare,436.62,2026-07-21,2026-09-03,Yes,,Declined,Policy covers economy seats only.,"Return flight to the Fabrikam office, business class"
+FIN-219,Parker Moreau,Lodging,977.45,2026-07-14,2026-07-20,Yes,,Approved,,"Hotel, 1 nights, Wingtip onsite workshop"
+FIN-220,Quinn Harper,Software,83.69,2026-07-06,2026-07-25,Yes,,Approved,,Password manager team seat
+FIN-221,Quinn Harper,Lodging,1622.02,2026-08-08,2026-09-04,Yes,,Declined,Too high for lodging under current policy.,"Hotel, 4 nights, Contoso onsite workshop"
+FIN-222,Alex Kim,Home office equipment,132.19,2026-08-19,2026-10-18,Yes,,Approved,,Docking station and cables
+FIN-223,Avery Brooks,Airfare,781.96,2026-06-13,2026-07-26,Yes,,Approved,,Flight to the Tailspin customer summit
+FIN-224,Avery Brooks,Home office equipment,71.06,2026-06-23,2026-07-14,Yes,,Approved,,Docking station and cables
+FIN-225,Taylor Okafor,Home office equipment,416.31,2026-08-31,2026-09-12,Yes,,Declined,Over the home office equipment limit of $300.,Ergonomic chair
+FIN-226,Elliot Brandt,Client meals,466.66,2026-09-24,2026-11-02,Yes,,Approved,,Lunch with the Fabrikam procurement team
+FIN-227,Skyler Haddad,Client meals,191.54,2026-08-28,2026-09-02,Yes,,Approved,,Lunch with the Tailspin procurement team
+FIN-228,Lena Fischer,Client meals,426.83,2026-09-23,2026-11-17,No,,Approved,,Lunch with the Fabrikam procurement team
+FIN-229,Lena Fischer,Airfare,798.84,2026-09-28,2026-10-06,Yes,,Approved,,Flights for the Adatum onsite
+FIN-230,Skyler Haddad,Lodging,1008.15,2026-08-10,2026-08-29,No,,Declined,Receipt needed for anything over $25.,Lodging during Litware implementation week
+FIN-231,Parker Moreau,Home office equipment,145.86,2026-08-20,2026-09-24,Yes,,Declined,Personal-use items aren't covered.,Ergonomic chair
+FIN-232,Rowan Silva,Home office equipment,485.6,2026-07-30,2026-09-15,Yes,,Declined,Over the home office equipment limit of $300.,Ergonomic chair
+FIN-233,Emerson Park,Client meals,53.81,2026-09-14,2026-10-07,Yes,,Approved,,Dinner with Wingtip to review the renewal
+FIN-234,Riley Chen,Lodging,1253.63,2026-08-23,2026-09-21,Yes,,Declined,Exceeds policy maximum for this category.,Lodging during Tailspin implementation week
+FIN-235,Parker Moreau,Client meals,324.7,2026-10-15,2026-11-08,Yes,,Declined,Bar charges are outside policy.,"Lunch with the Adatum procurement team, including wine for the table"
+FIN-236,Avery Brooks,Lodging,442.5,2026-09-20,2026-09-29,No,,Declined,Please attach the receipt and resubmit.,"Hotel, 4 nights, Proseware onsite workshop"
+FIN-237,Alex Kim,Software,286.74,2026-08-08,2026-08-19,Yes,,Declined,Exceeds policy maximum for this category.,PDF editor licence
+FIN-238,Dakota Mensah,Airfare,468.27,2026-06-14,2026-07-14,Yes,,Approved,,Return flight to the Adatum office
+FIN-239,Jordan Lee,Client meals,871.13,2026-06-01,2026-07-13,Yes,,Declined,Exceeds policy maximum for this category.,"Client dinner, Wingtip account kickoff"
+FIN-240,Quinn Harper,Training,427.28,2026-09-26,2026-10-08,No,,Declined,Receipt needed for anything over $25.,"Leadership workshop, two days"
+FIN-241,Hayden Cole,Client meals,82.22,2026-07-13,2026-07-28,Yes,,Approved,,Working dinner with Wingtip stakeholders
+FIN-242,Morgan Diaz,Lodging,884.89,2026-08-10,2026-09-23,Yes,,Approved,,Lodging during Contoso implementation week
+FIN-243,Morgan Diaz,Training,747.23,2026-10-21,2026-10-22,Yes,,Approved,,Conference ticket: Wingtip summit
+FIN-244,Sasha Ivanova,Client meals,104.71,2026-06-24,2026-07-04,Yes,,Approved,,Dinner with Proseware to review the renewal
+FIN-245,Hayden Cole,Lodging,937.07,2026-11-18,2026-11-20,Yes,,Approved,,"Hotel for the Adatum quarterly review, 4 nights"
+FIN-246,Hayden Cole,Client meals,130.72,2026-10-05,2026-10-26,No,,Declined,No receipt attached.,"Client dinner, Contoso account kickoff"
+FIN-247,Kai Tanaka,Client meals,348.35,2026-11-07,2026-11-20,Yes,,Approved,,Lunch with the Wingtip procurement team
+FIN-248,Kai Tanaka,Airfare,1126.11,2026-07-26,2026-08-30,Yes,,Declined,Too high for airfare under current policy.,Return flight to the Northwind office
+FIN-249,Alex Kim,Airfare,343.78,2026-06-24,2026-08-03,Yes,,Approved,,Flights for the Adatum onsite
+FIN-250,Reese Romero,Client meals,255.95,2026-07-27,2026-09-02,Yes,,Approved,,"Client dinner, Adatum account kickoff"
+FIN-251,Emerson Park,Airfare,1376.3,2026-09-11,2026-10-08,Yes,,Declined,Too high for airfare under current policy. Economy only under the travel policy.,Return flight to the Tailspin office
+FIN-252,Reese Romero,Training,440.94,2026-07-22,2026-08-31,Yes,PA-5638,Approved,,Conference ticket: Fabrikam summit
+FIN-253,Dakota Mensah,Home office equipment,294.87,2026-11-06,2026-11-14,Yes,,Approved,,External monitor for home office
+FIN-254,Jamie Rossi,Training,622.26,2026-10-01,2026-11-14,Yes,,Approved,,Conference ticket: Litware summit
+FIN-255,Hayden Cole,Software,102.84,2026-10-13,2026-11-11,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-256,Jordan Lee,Airfare,305.21,2026-08-14,2026-08-16,Yes,,Approved,,Flight to the Adatum customer summit
+FIN-257,Kai Tanaka,Training,2358.56,2026-10-20,2026-11-08,Yes,PA-7162,Declined,Declined: $2358.56 is above the $2000 cap for training.,Data analysis certification
+FIN-258,Jordan Lee,Software,151.48,2026-08-27,2026-09-16,Yes,,Declined,Please resubmit with more detail.,Annual diagram tool licence
+FIN-259,Drew Novak,Airfare,269.13,2026-06-28,2026-07-04,Yes,,Approved,,Flight to the Adatum customer summit
+FIN-260,Casey Nguyen,Client meals,361.9,2026-07-19,2026-08-14,No,,Declined,No receipt attached.,Working dinner with Tailspin stakeholders
+FIN-261,Dakota Mensah,Home office equipment,39.61,2026-08-18,2026-08-31,Yes,,Approved,,Docking station and cables
+FIN-262,Dakota Mensah,Training,377.64,2026-10-26,2026-11-06,Yes,,Approved,,Conference ticket: Adatum summit
+FIN-263,Casey Nguyen,Software,324.74,2026-08-31,2026-10-02,Yes,,Declined,Exceeds policy maximum for this category.,Password manager team seat
+FIN-264,Jamie Rossi,Software,343.9,2026-10-16,2026-10-18,Yes,,Declined,Declined: $343.90 is above the $200 cap for software.,PDF editor licence
+FIN-265,Lena Fischer,Client meals,165.6,2026-05-14,2026-07-12,Yes,,Approved,,Dinner with Proseware to review the renewal
+FIN-266,Dakota Mensah,Client meals,253.74,2026-08-07,2026-10-07,Yes,,Declined,Too late: outside the 60-day submission window. Alcohol isn't reimbursable.,"Lunch with the Fabrikam procurement team, including wine for the table"
+FIN-267,Morgan Diaz,Lodging,478.98,2026-09-05,2026-09-28,Yes,,Approved,,Lodging during Litware implementation week
+FIN-268,Riley Chen,Software,32.17,2026-09-18,2026-09-20,No,,Declined,Receipt needed for anything over $25.,PDF editor licence
+FIN-269,Jamie Rossi,Lodging,458.91,2026-08-09,2026-09-22,Yes,,Approved,,"Hotel, 4 nights, Tailspin onsite workshop"
+FIN-270,Tomas Herrera,Airfare,291.6,2026-06-09,2026-07-04,Yes,,Declined,Economy only under the travel policy.,"Flights for the Fabrikam onsite, business class"
+FIN-271,Rowan Silva,Client meals,328.07,2026-08-18,2026-08-31,Yes,,Declined,Bar charges are outside policy.,"Client dinner, Adatum account kickoff"
+FIN-272,Alex Kim,Client meals,1073.03,2026-08-01,2026-08-21,Yes,,Declined,Declined: $1073.03 is above the $500 cap for client meals.,Dinner with Adatum to review the renewal
+FIN-273,Alex Kim,Airfare,551.56,2026-06-04,2026-07-06,Yes,,Approved,,Return flight to the Contoso office
+FIN-274,Casey Nguyen,Airfare,854.5,2026-05-30,2026-08-28,Yes,,Declined,Past the submission deadline.,Flight to the Fabrikam customer summit
+FIN-275,Emerson Park,Home office equipment,217.4,2026-09-19,2026-10-19,Yes,,Approved,,Webcam and microphone
+FIN-276,Casey Nguyen,Lodging,306.73,2026-11-10,2026-11-13,Yes,,Approved,,"Hotel, 1 nights, Contoso onsite workshop"
+FIN-277,Quinn Harper,Client meals,313.52,2026-09-23,2026-10-12,Yes,,Approved,,Dinner with Proseware to review the renewal
+FIN-278,Elliot Brandt,Client meals,147.51,2026-10-17,2026-10-29,Yes,,Declined,Alcohol isn't reimbursable.,Working dinner with Tailspin stakeholders
+FIN-279,Hayden Cole,Home office equipment,198.98,2026-09-22,2026-10-18,No,,Declined,Receipt needed for anything over $25.,Docking station and cables
+FIN-280,Kai Tanaka,Client meals,927.53,2026-09-19,2026-10-18,Yes,,Declined,Too high for client meals under current policy.,"Client dinner, Fabrikam account kickoff"
+FIN-281,Dakota Mensah,Lodging,914.91,2026-06-15,2026-07-13,Yes,,Approved,,Lodging during Wingtip implementation week
+FIN-282,Reese Romero,Lodging,717.36,2026-06-22,2026-07-19,No,,Declined,Please attach the receipt and resubmit.,"Hotel, 1 nights, Litware onsite workshop"
+FIN-283,Parker Moreau,Client meals,597.17,2026-11-04,2026-11-18,Yes,,Declined,Too high for client meals under current policy.,"Client dinner, Northwind account kickoff"
+FIN-284,Quinn Harper,Lodging,1005.23,2026-09-10,2026-10-05,Yes,,Declined,Outside policy.,"Hotel, 2 nights, Litware onsite workshop"
+FIN-285,Sam Patel,Home office equipment,418.03,2026-10-12,2026-10-28,Yes,,Declined,Over the home office equipment limit of $300.,Ergonomic chair
+FIN-286,Riley Chen,Home office equipment,131.52,2026-10-28,2026-11-19,No,,Declined,Please attach the receipt and resubmit.,Docking station and cables
+FIN-287,Taylor Okafor,Lodging,1142.48,2026-08-26,2026-09-05,Yes,,Approved,,"Hotel, 2 nights, Northwind onsite workshop"
+FIN-288,Quinn Harper,Training,1754.47,2026-09-06,2026-10-15,Yes,,Declined,Missing pre-approval for this course.,"Leadership workshop, two days"
+FIN-289,Lena Fischer,Airfare,618.2,2026-03-31,2026-07-06,Yes,,Declined,Economy only under the travel policy.,"Flights for the Adatum onsite, upgraded seat"
+FIN-290,Elliot Brandt,Training,552.82,2026-06-24,2026-07-10,Yes,,Approved,,"Leadership workshop, two days"
+FIN-291,Sam Patel,Lodging,1341.23,2026-08-12,2026-09-22,Yes,,Declined,Over the lodging limit of $1200.,Lodging during Adatum implementation week
+FIN-292,Noor Rahman,Lodging,719.38,2026-09-02,2026-09-19,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-293,Casey Nguyen,Airfare,626.99,2026-10-03,2026-11-15,Yes,,Approved,,Return flight to the Fabrikam office
+FIN-294,Jamie Rossi,Home office equipment,697.36,2026-06-25,2026-08-12,Yes,,Declined,Too high for home office equipment under current policy.,Ergonomic chair
+FIN-295,Morgan Diaz,Home office equipment,238.77,2026-06-04,2026-08-01,Yes,,Approved,,Webcam and microphone
+FIN-296,Jamie Rossi,Home office equipment,416.87,2026-08-27,2026-09-04,Yes,,Declined,Exceeds policy maximum for this category.,Standing desk converter
+FIN-297,Noor Rahman,Lodging,399.51,2026-06-04,2026-08-01,Yes,,Approved,,"Hotel for the Contoso quarterly review, 2 nights"
+FIN-298,Tomas Herrera,Home office equipment,201.7,2026-07-15,2026-08-28,No,,Declined,Please attach the receipt and resubmit.,Ergonomic chair
+FIN-299,Jamie Rossi,Lodging,386.98,2026-07-08,2026-08-04,Yes,,Approved,,"Hotel for the Fabrikam quarterly review, 1 nights"
+FIN-300,Morgan Diaz,Client meals,68.86,2026-08-20,2026-09-24,Yes,,Approved,,Working dinner with Northwind stakeholders
+FIN-301,Tomas Herrera,Training,974.64,2026-06-28,2026-08-27,Yes,,Approved,,"Leadership workshop, two days"
+FIN-302,Taylor Okafor,Airfare,816.89,2026-07-15,2026-08-10,Yes,,Declined,Upgraded fare isn't covered.,Flight to the Fabrikam customer summit
+FIN-303,Lena Fischer,Lodging,558.37,2026-08-24,2026-09-22,Yes,,Approved,,Lodging during Litware implementation week
+FIN-304,Skyler Haddad,Client meals,453.87,2026-09-10,2026-10-08,Yes,,Approved,,"Client dinner, Proseware account kickoff"
+FIN-305,Jordan Lee,Client meals,1038.97,2026-06-20,2026-07-05,Yes,,Declined,Declined: $1038.97 is above the $500 cap for client meals. Bar charges are outside policy.,"Working dinner with Adatum stakeholders, bar tab included"
+FIN-306,Emerson Park,Software,75.56,2026-07-08,2026-08-05,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-307,Jordan Lee,Training,1317.01,2026-10-14,2026-10-16,Yes,,Declined,Missing pre-approval for this course.,Conference ticket: Proseware summit
+FIN-308,Quinn Harper,Home office equipment,249.43,2026-09-14,2026-10-02,Yes,,Declined,Personal-use items aren't covered.,External monitor for home office
+FIN-309,Sasha Ivanova,Lodging,438.52,2026-09-07,2026-09-11,Yes,,Approved,,Lodging during Wingtip implementation week
+FIN-310,Sam Patel,Training,1448.06,2026-04-13,2026-07-12,Yes,PA-3206,Declined,Too late: outside the 60-day submission window.,Cloud architecture course
+FIN-311,Jamie Rossi,Home office equipment,102.97,2026-10-04,2026-11-25,Yes,,Approved,,Standing desk converter
+FIN-312,Noor Rahman,Airfare,219.46,2026-09-28,2026-10-04,Yes,,Approved,,Flight to the Northwind customer summit
+FIN-313,Dakota Mensah,Lodging,738.65,2026-08-30,2026-09-30,No,,Declined,Please attach the receipt and resubmit.,Lodging during Wingtip implementation week
+FIN-314,Elliot Brandt,Software,53.96,2026-09-29,2026-10-25,No,,Approved,,Password manager team seat
+FIN-315,Casey Nguyen,Home office equipment,100.33,2026-09-13,2026-10-20,Yes,,Approved,,Webcam and microphone
+FIN-316,Alex Kim,Airfare,788.2,2026-11-07,2026-11-19,Yes,,Approved,,Flights for the Tailspin onsite
+FIN-317,Sam Patel,Lodging,190.89,2026-07-06,2026-08-13,Yes,,Approved,,"Hotel, 4 nights, Adatum onsite workshop"
+FIN-318,Casey Nguyen,Home office equipment,343.46,2026-10-29,2026-11-14,Yes,,Declined,Too high for home office equipment under current policy.,Docking station and cables
+FIN-319,Emerson Park,Airfare,856.85,2026-10-30,2026-10-31,Yes,,Declined,Policy covers economy seats only.,Flight to the Litware customer summit
+FIN-320,Alex Kim,Client meals,329.43,2026-09-08,2026-09-09,Yes,,Approved,,Dinner with Proseware to review the renewal
+FIN-321,Hayden Cole,Client meals,89.12,2026-07-21,2026-08-05,Yes,,Approved,,"Client dinner, Proseware account kickoff"
+FIN-322,Morgan Diaz,Lodging,448.93,2026-09-09,2026-09-17,Yes,,Approved,,"Hotel, 4 nights, Northwind onsite workshop"
+FIN-323,Skyler Haddad,Software,134.75,2026-06-11,2026-07-23,Yes,,Approved,,Annual diagram tool licence
+FIN-324,Dakota Mensah,Training,2463.69,2026-06-20,2026-08-03,Yes,,Declined,Declined: $2463.69 is above the $2000 cap for training. Missing pre-approval for this course.,Data analysis certification
+FIN-325,Kai Tanaka,Training,1448.54,2026-08-11,2026-08-16,No,,Declined,Receipt needed for anything over $25. No PA reference on a training request this size.,Cloud architecture course
+FIN-326,Drew Novak,Lodging,1001.58,2026-05-31,2026-07-05,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-327,Tomas Herrera,Software,36.29,2026-09-16,2026-09-28,Yes,,Approved,,PDF editor licence
+FIN-328,Morgan Diaz,Software,38.76,2026-07-16,2026-07-26,Yes,,Approved,,PDF editor licence
+FIN-329,Rowan Silva,Airfare,740.72,2026-10-06,2026-10-29,Yes,,Approved,,Return flight to the Proseware office
+FIN-330,Avery Brooks,Software,283.09,2026-07-03,2026-08-05,Yes,,Declined,Over the software limit of $200.,Annual diagram tool licence
+FIN-331,Casey Nguyen,Client meals,575.53,2026-07-18,2026-08-19,Yes,,Declined,Too high for client meals under current policy.,Working dinner with Proseware stakeholders
+FIN-332,Avery Brooks,Software,131.83,2026-07-20,2026-08-05,Yes,,Approved,,PDF editor licence
+FIN-333,Jordan Lee,Lodging,580.91,2026-08-02,2026-09-06,Yes,,Approved,,"Hotel for the Fabrikam quarterly review, 2 nights"
+FIN-334,Jordan Lee,Client meals,534.11,2026-07-29,2026-08-15,Yes,,Declined,Exceeds policy maximum for this category.,Dinner with Litware to review the renewal
+FIN-335,Parker Moreau,Home office equipment,373.5,2026-10-04,2026-11-17,Yes,,Declined,Too high for home office equipment under current policy.,External monitor for home office
+FIN-336,Drew Novak,Client meals,199.57,2026-10-08,2026-11-11,Yes,,Declined,Bar charges are outside policy.,"Dinner with Proseware to review the renewal, bar tab included"
+FIN-337,Emerson Park,Training,341.69,2026-06-29,2026-08-31,Yes,,Declined,Past the submission deadline.,Cloud architecture course
+FIN-338,Emerson Park,Training,1058.52,2026-07-08,2026-08-21,Yes,,Declined,Missing pre-approval for this course.,"Leadership workshop, two days"
+FIN-339,Alex Kim,Home office equipment,174.99,2026-08-29,2026-09-19,Yes,,Declined,This looks like a personal purchase.,Docking station and cables (also using it for gaming at home)
+FIN-340,Avery Brooks,Airfare,537.91,2026-07-17,2026-08-28,Yes,,Approved,,Return flight to the Proseware office
+FIN-341,Emerson Park,Home office equipment,74.92,2026-07-12,2026-07-30,Yes,,Approved,,Ergonomic chair
+FIN-342,Parker Moreau,Airfare,317.73,2026-07-28,2026-08-04,Yes,,Declined,Economy only under the travel policy.,Flights for the Wingtip onsite
+FIN-343,Tomas Herrera,Training,362.27,2026-10-01,2026-11-24,No,,Declined,No receipt attached.,Cloud architecture course
+FIN-344,Quinn Harper,Training,1166.6,2026-06-15,2026-07-14,Yes,,Declined,No PA reference on a training request this size.,Cloud architecture course
+FIN-345,Morgan Diaz,Airfare,784.68,2026-09-28,2026-10-27,Yes,,Approved,,Return flight to the Wingtip office
+FIN-346,Hayden Cole,Client meals,252.06,2026-06-23,2026-07-21,Yes,,Approved,,Lunch with the Tailspin procurement team
+FIN-347,Reese Romero,Airfare,316.37,2026-05-24,2026-07-07,Yes,,Approved,,Return flight to the Northwind office
+FIN-348,Parker Moreau,Client meals,709.54,2026-08-02,2026-08-23,Yes,,Declined,Over the client meals limit of $500.,Working dinner with Tailspin stakeholders
+FIN-349,Riley Chen,Client meals,256.71,2026-06-02,2026-07-05,Yes,,Approved,,Lunch with the Adatum procurement team
+FIN-350,Drew Novak,Client meals,266.14,2026-07-20,2026-09-05,Yes,,Approved,,Working dinner with Tailspin stakeholders
+FIN-351,Avery Brooks,Client meals,524.26,2026-07-13,2026-08-18,Yes,,Declined,Exceeds policy maximum for this category.,"Client dinner, Northwind account kickoff"
+FIN-352,Skyler Haddad,Home office equipment,327.71,2026-10-08,2026-11-06,Yes,,Declined,Over the home office equipment limit of $300.,Ergonomic chair
+FIN-353,Skyler Haddad,Software,169.17,2026-10-05,2026-10-15,Yes,,Approved,,Annual diagram tool licence
+FIN-354,Morgan Diaz,Client meals,477.84,2026-06-18,2026-08-12,No,,Declined,Receipt needed for anything over $25.,Lunch with the Northwind procurement team
+FIN-355,Riley Chen,Client meals,189.14,2026-06-30,2026-08-07,Yes,,Approved,,Dinner with Wingtip to review the renewal
+FIN-356,Sam Patel,Training,1010.55,2026-06-20,2026-07-05,Yes,PA-7536,Approved,,Data analysis certification
+FIN-357,Avery Brooks,Lodging,1130.88,2026-06-08,2026-07-25,Yes,,Approved,,Lodging during Wingtip implementation week
+FIN-358,Rowan Silva,Client meals,431.55,2026-07-04,2026-07-16,Yes,,Approved,,Lunch with the Litware procurement team
+FIN-359,Sasha Ivanova,Lodging,224.03,2026-07-02,2026-08-18,Yes,,Approved,,"Hotel for the Wingtip quarterly review, 1 nights"
+FIN-360,Hayden Cole,Lodging,978.2,2026-08-27,2026-09-19,Yes,,Approved,,"Hotel, 2 nights, Northwind onsite workshop"
+FIN-361,Rowan Silva,Home office equipment,75.04,2026-06-19,2026-07-16,No,,Declined,Please attach the receipt and resubmit.,Webcam and microphone
+FIN-362,Jordan Lee,Lodging,486.87,2026-08-03,2026-09-07,Yes,,Approved,,"Hotel for the Wingtip quarterly review, 2 nights"
+FIN-363,Tomas Herrera,Client meals,210.15,2026-11-01,2026-11-20,Yes,,Approved,,"Client dinner, Wingtip account kickoff"
+FIN-364,Sasha Ivanova,Client meals,793.27,2026-08-21,2026-09-16,Yes,,Declined,Declined: $793.27 is above the $500 cap for client meals.,"Client dinner, Tailspin account kickoff"
+FIN-365,Drew Novak,Client meals,468.62,2026-05-14,2026-08-04,Yes,,Declined,Too late: outside the 60-day submission window. Bar charges are outside policy.,"Client dinner, Contoso account kickoff, bar tab included"
+FIN-366,Alex Kim,Lodging,895.65,2026-07-30,2026-09-06,Yes,,Approved,,"Hotel, 4 nights, Litware onsite workshop"
+FIN-367,Reese Romero,Lodging,474.09,2026-10-04,2026-11-04,Yes,,Approved,,"Hotel for the Proseware quarterly review, 2 nights"
+FIN-368,Skyler Haddad,Software,173.47,2026-10-06,2026-10-14,Yes,,Approved,,Annual diagram tool licence
+FIN-369,Lena Fischer,Training,630.27,2026-08-29,2026-11-15,Yes,PA-6720,Declined,Submitted 78 days after the expense; the window is 60 days.,Data analysis certification
+FIN-370,Riley Chen,Software,57.87,2026-06-16,2026-08-12,Yes,,Approved,,PDF editor licence
+FIN-371,Noor Rahman,Home office equipment,591.03,2026-07-15,2026-07-21,No,,Declined,Too high for home office equipment under current policy. No receipt attached.,Webcam and microphone
+FIN-372,Taylor Okafor,Client meals,598.22,2026-09-06,2026-10-15,Yes,,Declined,Exceeds policy maximum for this category.,"Client dinner, Northwind account kickoff"
+FIN-373,Avery Brooks,Airfare,423.52,2026-06-18,2026-07-06,Yes,,Approved,,Flights for the Contoso onsite
+FIN-374,Riley Chen,Client meals,52.43,2026-08-19,2026-09-02,Yes,,Approved,,Working dinner with Litware stakeholders
+FIN-375,Skyler Haddad,Client meals,1006.02,2026-11-06,2026-11-08,Yes,,Declined,Exceeds policy maximum for this category. We can't cover the wine on this bill.,"Lunch with the Litware procurement team, bar tab included"
+FIN-376,Reese Romero,Client meals,618.13,2026-11-21,2026-11-23,Yes,,Declined,Too high for client meals under current policy. Alcohol isn't reimbursable.,"Lunch with the Northwind procurement team, bar tab included"
+FIN-377,Noor Rahman,Client meals,164.61,2026-08-21,2026-09-12,Yes,,Approved,,Working dinner with Tailspin stakeholders
+FIN-378,Drew Novak,Client meals,415.67,2026-06-13,2026-07-27,Yes,,Approved,,"Client dinner, Adatum account kickoff"
+FIN-379,Casey Nguyen,Software,170.06,2026-09-02,2026-09-30,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-380,Skyler Haddad,Software,114.46,2026-08-10,2026-08-24,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-381,Emerson Park,Training,426.94,2026-07-28,2026-08-07,Yes,,Approved,,Cloud architecture course
+FIN-382,Parker Moreau,Client meals,45.09,2026-10-03,2026-10-10,Yes,,Approved,,Lunch with the Tailspin procurement team
+FIN-383,Kai Tanaka,Airfare,676.42,2026-09-25,2026-11-08,Yes,,Approved,,Return flight to the Contoso office
+FIN-384,Reese Romero,Home office equipment,133.56,2026-06-21,2026-07-05,Yes,,Declined,Personal-use items aren't covered.,Webcam and microphone for my partner's home office
+FIN-385,Jordan Lee,Training,1240.53,2026-07-01,2026-07-12,Yes,PA-3880,Approved,,Cloud architecture course
+FIN-386,Reese Romero,Home office equipment,184.54,2026-08-07,2026-09-09,Yes,,Approved,,Webcam and microphone
+FIN-387,Reese Romero,Lodging,1018.97,2026-09-18,2026-10-01,Yes,,Approved,,"Hotel for the Wingtip quarterly review, 1 nights"
+FIN-388,Tomas Herrera,Software,68.66,2026-11-09,2026-11-10,Yes,,Approved,,Password manager team seat
+FIN-389,Drew Novak,Client meals,400.37,2026-07-05,2026-08-23,Yes,,Approved,,Dinner with Proseware to review the renewal
+FIN-390,Avery Brooks,Home office equipment,370.18,2026-06-12,2026-07-07,Yes,,Declined,Declined: $370.18 is above the $300 cap for home office equipment.,Standing desk converter
+FIN-391,Sam Patel,Lodging,603.79,2026-07-22,2026-08-18,Yes,,Approved,,"Hotel, 4 nights, Fabrikam onsite workshop"
+FIN-392,Reese Romero,Home office equipment,440.67,2026-08-24,2026-09-23,Yes,,Declined,Exceeds policy maximum for this category.,Ergonomic chair
+FIN-393,Jamie Rossi,Client meals,255.16,2026-07-11,2026-08-22,No,,Declined,No receipt attached.,Working dinner with Contoso stakeholders
+FIN-394,Morgan Diaz,Client meals,356,2026-06-20,2026-07-30,Yes,,Approved,,"Client dinner, Wingtip account kickoff"
+FIN-395,Dakota Mensah,Training,1057.54,2026-09-23,2026-10-12,Yes,PA-7124,Approved,,Conference ticket: Litware summit
+FIN-396,Drew Novak,Lodging,855.97,2026-06-18,2026-07-01,Yes,,Approved,,"Hotel, 3 nights, Adatum onsite workshop"
+FIN-397,Dakota Mensah,Lodging,525.55,2026-11-01,2026-11-17,Yes,,Approved,,"Hotel, 2 nights, Proseware onsite workshop"
+FIN-398,Quinn Harper,Home office equipment,224.93,2026-10-15,2026-10-31,No,,Declined,This looks like a personal purchase.,Ergonomic chair (also using it for gaming at home)
+FIN-399,Elliot Brandt,Home office equipment,317.44,2026-09-03,2026-09-08,Yes,,Declined,Exceeds policy maximum for this category.,Standing desk converter
+FIN-400,Reese Romero,Training,1879.72,2026-09-26,2026-10-24,Yes,,Declined,"Training over $1,000 needs a pre-approval reference.",Cloud architecture course
+FIN-401,Sasha Ivanova,Client meals,71.99,2026-08-19,2026-08-23,Yes,,Declined,Bar charges are outside policy.,"Lunch with the Contoso procurement team, including wine for the table"
+FIN-402,Reese Romero,Software,160.9,2026-09-27,2026-10-30,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-403,Taylor Okafor,Lodging,597.02,2026-08-17,2026-09-17,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-404,Alex Kim,Client meals,158.61,2026-06-24,2026-07-07,Yes,,Declined,Bar charges are outside policy.,"Working dinner with Contoso stakeholders, including wine for the table"
+FIN-405,Noor Rahman,Software,104.54,2026-08-12,2026-08-31,Yes,,Approved,,PDF editor licence
+FIN-406,Drew Novak,Airfare,940.79,2026-08-29,2026-11-13,No,,Declined,Declined: $940.79 is above the $900 cap for airfare. No receipt attached. Too late: outside the 60-day submission window.,Flight to the Adatum customer summit
+FIN-407,Sasha Ivanova,Home office equipment,53.72,2026-09-18,2026-09-25,Yes,,Declined,Not a business expense.,Webcam and microphone (also using it for gaming at home)
+FIN-408,Casey Nguyen,Software,160.6,2026-08-02,2026-08-24,Yes,,Approved,,PDF editor licence
+FIN-409,Kai Tanaka,Client meals,630.21,2026-10-20,2026-11-13,Yes,,Declined,Exceeds policy maximum for this category.,Dinner with Wingtip to review the renewal
+FIN-410,Casey Nguyen,Lodging,1049.27,2026-08-13,2026-09-27,Yes,,Approved,,"Hotel, 2 nights, Litware onsite workshop"
+FIN-411,Noor Rahman,Home office equipment,211.87,2026-10-03,2026-11-02,Yes,,Approved,,Webcam and microphone
+FIN-412,Sam Patel,Training,512.67,2026-07-25,2026-08-05,No,,Declined,Receipt needed for anything over $25.,"Leadership workshop, two days"
+FIN-413,Hayden Cole,Home office equipment,232.62,2026-09-05,2026-10-19,Yes,,Approved,,Ergonomic chair
+FIN-414,Jordan Lee,Airfare,514.88,2026-10-18,2026-11-24,Yes,,Approved,,Flights for the Contoso onsite
+FIN-415,Tomas Herrera,Client meals,212.88,2026-09-13,2026-10-07,Yes,,Approved,,Dinner with Contoso to review the renewal
+FIN-416,Casey Nguyen,Training,2168.41,2026-09-28,2026-11-05,Yes,PA-6327,Declined,Too high for training under current policy.,Conference ticket: Fabrikam summit
+FIN-417,Parker Moreau,Software,170.79,2026-07-05,2026-07-28,Yes,,Approved,,Annual diagram tool licence
+FIN-418,Sasha Ivanova,Home office equipment,148.57,2026-09-04,2026-10-07,Yes,,Approved,,Standing desk converter
+FIN-419,Casey Nguyen,Training,1155.07,2026-08-15,2026-11-20,Yes,,Declined,"Past the submission deadline. Training over $1,000 needs a pre-approval reference.",Conference ticket: Adatum summit
+FIN-420,Kai Tanaka,Client meals,94.4,2026-08-28,2026-09-02,Yes,,Approved,,"Client dinner, Adatum account kickoff"
+FIN-421,Hayden Cole,Airfare,706.9,2026-09-14,2026-10-19,Yes,,Approved,,Flights for the Northwind onsite
+FIN-422,Morgan Diaz,Airfare,960.83,2026-09-06,2026-11-12,Yes,,Declined,Too high for airfare under current policy. Submitted 67 days after the expense; the window is 60 days.,Flights for the Adatum onsite
+FIN-423,Taylor Okafor,Lodging,452.32,2026-08-14,2026-09-16,Yes,,Approved,,"Hotel, 1 nights, Northwind onsite workshop"
+FIN-424,Alex Kim,Lodging,404.78,2026-07-27,2026-08-27,Yes,,Approved,,"Hotel for the Litware quarterly review, 4 nights"
+FIN-425,Sam Patel,Training,334.97,2026-09-06,2026-10-01,Yes,,Approved,,Cloud architecture course
+FIN-426,Reese Romero,Lodging,1220.2,2026-05-03,2026-08-22,Yes,,Declined,Too high for lodging under current policy. Submitted 111 days after the expense; the window is 60 days.,Lodging during Fabrikam implementation week
+FIN-427,Skyler Haddad,Client meals,440.19,2026-06-25,2026-07-22,Yes,,Approved,,Lunch with the Northwind procurement team
+FIN-428,Tomas Herrera,Client meals,285.53,2026-09-20,2026-11-03,Yes,,Approved,,Dinner with Litware to review the renewal
+FIN-429,Jamie Rossi,Airfare,477.73,2026-07-06,2026-08-27,Yes,,Approved,,Flights for the Litware onsite
+FIN-430,Hayden Cole,Client meals,534.23,2026-06-17,2026-07-09,Yes,,Declined,Exceeds policy maximum for this category.,"Client dinner, Tailspin account kickoff"
+FIN-431,Dakota Mensah,Airfare,1089.93,2026-10-12,2026-11-09,Yes,,Declined,Too high for airfare under current policy. Policy covers economy seats only.,Flight to the Fabrikam customer summit
+FIN-432,Jamie Rossi,Client meals,266.07,2026-08-22,2026-09-24,Yes,,Declined,We can't cover the wine on this bill.,Working dinner with Adatum stakeholders
+FIN-433,Rowan Silva,Client meals,225.35,2026-08-05,2026-10-04,Yes,,Approved,,Dinner with Tailspin to review the renewal
+FIN-434,Reese Romero,Software,50.41,2026-11-19,2026-11-20,Yes,,Approved,,Annual diagram tool licence
+FIN-435,Noor Rahman,Airfare,537.95,2026-06-12,2026-07-30,Yes,,Approved,,Flight to the Proseware customer summit
+FIN-436,Jamie Rossi,Training,1760.65,2026-09-09,2026-11-03,Yes,PA-9134,Approved,,Cloud architecture course
+FIN-437,Reese Romero,Training,1587.47,2026-06-25,2026-07-19,Yes,PA-9820,Approved,,Conference ticket: Wingtip summit
+FIN-438,Quinn Harper,Lodging,339.71,2026-10-14,2026-10-19,Yes,,Approved,,"Hotel for the Wingtip quarterly review, 1 nights"
+FIN-439,Reese Romero,Client meals,458.97,2026-11-17,2026-11-27,Yes,,Declined,Outside policy.,Dinner with Fabrikam to review the renewal
+FIN-440,Jordan Lee,Software,90.9,2026-08-03,2026-09-29,Yes,,Approved,,PDF editor licence
+FIN-441,Parker Moreau,Lodging,500.81,2026-07-28,2026-08-30,Yes,,Approved,,"Hotel for the Litware quarterly review, 4 nights"
+FIN-442,Reese Romero,Client meals,1038.02,2026-10-04,2026-10-18,Yes,,Declined,Too high for client meals under current policy.,"Client dinner, Northwind account kickoff"
+FIN-443,Parker Moreau,Lodging,584.49,2026-09-09,2026-10-21,No,,Approved,,Lodging during Adatum implementation week
+FIN-444,Quinn Harper,Client meals,915.52,2026-10-07,2026-11-02,Yes,,Declined,We can't cover the wine on this bill.,"Working dinner with Adatum stakeholders, bar tab included"
+FIN-445,Tomas Herrera,Lodging,944.88,2026-06-16,2026-07-20,Yes,,Approved,,"Hotel, 2 nights, Fabrikam onsite workshop"
+FIN-446,Quinn Harper,Airfare,680.82,2026-10-15,2026-10-27,Yes,,Approved,,Flights for the Fabrikam onsite
+FIN-447,Dakota Mensah,Client meals,103.28,2026-09-26,2026-10-21,Yes,,Approved,,Dinner with Wingtip to review the renewal
+FIN-448,Elliot Brandt,Airfare,291.68,2026-08-10,2026-08-21,Yes,,Approved,,Return flight to the Tailspin office
+FIN-449,Sasha Ivanova,Lodging,963.23,2026-08-23,2026-09-09,Yes,,Approved,,"Hotel for the Adatum quarterly review, 1 nights"
+FIN-450,Jamie Rossi,Client meals,237.68,2026-08-04,2026-08-11,Yes,,Approved,,"Client dinner, Contoso account kickoff"
+FIN-451,Elliot Brandt,Home office equipment,176.2,2026-07-18,2026-09-16,Yes,,Approved,,Ergonomic chair
+FIN-452,Riley Chen,Client meals,233.12,2026-11-11,2026-11-25,Yes,,Declined,We can't cover the wine on this bill.,"Lunch with the Proseware procurement team, bar tab included"
+FIN-453,Drew Novak,Software,76.11,2026-09-20,2026-10-14,Yes,,Approved,,Annual diagram tool licence
+FIN-454,Noor Rahman,Client meals,466.62,2026-08-10,2026-09-16,Yes,,Approved,,"Client dinner, Wingtip account kickoff"
+FIN-455,Sam Patel,Home office equipment,26.44,2026-09-13,2026-10-28,Yes,,Declined,Personal-use items aren't covered.,External monitor for home office (also using it for gaming at home)
+FIN-456,Reese Romero,Software,151.9,2026-07-13,2026-08-25,Yes,,Approved,,PDF editor licence
+FIN-457,Kai Tanaka,Airfare,929.75,2026-05-06,2026-07-26,Yes,,Approved,,Flight to the Proseware customer summit
+FIN-458,Avery Brooks,Client meals,998.75,2026-06-07,2026-07-01,Yes,,Declined,Too high for client meals under current policy.,"Client dinner, Proseware account kickoff"
+FIN-459,Quinn Harper,Training,1385.77,2026-09-23,2026-11-02,Yes,,Declined,No PA reference on a training request this size.,Conference ticket: Northwind summit
+FIN-460,Lena Fischer,Home office equipment,357.49,2026-10-23,2026-11-01,Yes,,Declined,Declined: $357.49 is above the $300 cap for home office equipment.,Standing desk converter
+FIN-461,Morgan Diaz,Training,1213.42,2026-05-28,2026-07-24,Yes,PA-5099,Approved,,Cloud architecture course
+FIN-462,Emerson Park,Training,1119.36,2026-09-05,2026-09-28,Yes,PA-2641,Approved,,Data analysis certification
+FIN-463,Alex Kim,Client meals,156.83,2026-08-25,2026-10-08,Yes,,Approved,,Working dinner with Proseware stakeholders
+FIN-464,Reese Romero,Client meals,545.52,2026-05-06,2026-07-13,Yes,,Declined,Over the client meals limit of $500. Too late: outside the 60-day submission window.,Working dinner with Proseware stakeholders
+FIN-465,Hayden Cole,Lodging,934.92,2026-07-12,2026-07-16,Yes,,Approved,,"Hotel for the Tailspin quarterly review, 2 nights"
+FIN-466,Skyler Haddad,Home office equipment,594.53,2026-09-26,2026-10-09,Yes,,Declined,Exceeds policy maximum for this category.,External monitor for home office
+FIN-467,Hayden Cole,Client meals,893.5,2026-08-22,2026-10-04,Yes,,Declined,Exceeds policy maximum for this category.,"Client dinner, Fabrikam account kickoff"
+FIN-468,Riley Chen,Client meals,120.69,2026-08-08,2026-09-05,Yes,,Approved,,Dinner with Proseware to review the renewal
+FIN-469,Elliot Brandt,Training,259.39,2026-07-14,2026-08-22,Yes,,Approved,,"Leadership workshop, two days"
+FIN-470,Jordan Lee,Client meals,233.44,2026-09-20,2026-10-12,Yes,,Approved,,Dinner with Northwind to review the renewal
+FIN-471,Casey Nguyen,Airfare,243.02,2026-07-07,2026-08-11,Yes,,Approved,,Flights for the Northwind onsite
+FIN-472,Quinn Harper,Client meals,50.72,2026-08-26,2026-09-20,Yes,,Approved,,"Client dinner, Fabrikam account kickoff"
+FIN-473,Reese Romero,Airfare,1369.08,2026-07-25,2026-08-06,Yes,,Declined,Too high for airfare under current policy.,Flight to the Litware customer summit
+FIN-474,Rowan Silva,Lodging,771.41,2026-08-26,2026-09-17,Yes,,Approved,,Lodging during Wingtip implementation week
+FIN-475,Morgan Diaz,Software,54.87,2026-09-27,2026-10-29,Yes,,Approved,,Password manager team seat
+FIN-476,Lena Fischer,Home office equipment,276.63,2026-10-21,2026-11-18,Yes,,Approved,,External monitor for home office
+FIN-477,Avery Brooks,Airfare,578.58,2026-07-26,2026-08-15,Yes,,Approved,,Flights for the Tailspin onsite
+FIN-478,Emerson Park,Client meals,124.76,2026-11-14,2026-11-20,Yes,,Approved,,"Client dinner, Wingtip account kickoff"
+FIN-479,Sam Patel,Airfare,789.97,2026-09-30,2026-11-10,Yes,,Approved,,Flight to the Wingtip customer summit
+FIN-480,Lena Fischer,Home office equipment,444.07,2026-08-28,2026-09-23,Yes,,Declined,Over the home office equipment limit of $300.,External monitor for home office
+FIN-481,Avery Brooks,Lodging,1523.57,2026-07-09,2026-08-02,No,,Declined,Exceeds policy maximum for this category. No receipt attached.,"Hotel for the Contoso quarterly review, 2 nights"
+FIN-482,Alex Kim,Home office equipment,205.41,2026-10-28,2026-11-26,Yes,,Declined,Not a business expense.,Standing desk converter (also using it for gaming at home)
+FIN-483,Jordan Lee,Home office equipment,508.38,2026-08-28,2026-09-27,Yes,,Declined,Exceeds policy maximum for this category.,External monitor for home office
+FIN-484,Jamie Rossi,Home office equipment,32.74,2026-08-08,2026-09-04,Yes,,Approved,,External monitor for home office
+FIN-485,Quinn Harper,Client meals,591.3,2026-08-25,2026-09-12,Yes,,Declined,Too high for client meals under current policy.,Dinner with Proseware to review the renewal
+FIN-486,Riley Chen,Lodging,998.25,2026-05-17,2026-07-01,Yes,,Approved,,"Hotel for the Litware quarterly review, 3 nights"
+FIN-487,Kai Tanaka,Lodging,939.87,2026-11-07,2026-11-11,Yes,,Approved,,"Hotel, 3 nights, Northwind onsite workshop"
+FIN-488,Dakota Mensah,Lodging,1559.42,2026-08-12,2026-10-11,Yes,,Declined,Over the lodging limit of $1200.,"Hotel for the Tailspin quarterly review, 4 nights"
+FIN-489,Dakota Mensah,Software,162.88,2026-10-23,2026-10-31,No,,Declined,Please attach the receipt and resubmit.,Password manager team seat
+FIN-490,Jamie Rossi,Lodging,848.88,2026-08-23,2026-10-07,Yes,,Approved,,"Hotel for the Fabrikam quarterly review, 4 nights"
+FIN-491,Casey Nguyen,Client meals,295.5,2026-06-07,2026-07-09,Yes,,Approved,,Working dinner with Wingtip stakeholders
+FIN-492,Reese Romero,Client meals,579.58,2026-09-27,2026-11-02,Yes,,Declined,Too high for client meals under current policy. Alcohol isn't reimbursable.,Working dinner with Litware stakeholders
+FIN-493,Elliot Brandt,Lodging,322.81,2026-07-03,2026-07-16,Yes,,Approved,,"Hotel for the Northwind quarterly review, 4 nights"
+FIN-494,Skyler Haddad,Lodging,891.58,2026-09-09,2026-10-09,Yes,,Approved,,Lodging during Proseware implementation week
+FIN-495,Quinn Harper,Client meals,50.91,2026-08-06,2026-09-09,Yes,,Approved,,Dinner with Fabrikam to review the renewal
+FIN-496,Avery Brooks,Training,1337.6,2026-05-27,2026-07-14,Yes,PA-3776,Approved,,Conference ticket: Northwind summit
+FIN-497,Elliot Brandt,Client meals,322.2,2026-10-15,2026-11-17,Yes,,Declined,Alcohol isn't reimbursable.,"Lunch with the Contoso procurement team, bar tab included"
+FIN-498,Morgan Diaz,Training,349.41,2026-09-18,2026-10-01,No,,Declined,Receipt needed for anything over $25.,Conference ticket: Contoso summit
+FIN-499,Drew Novak,Training,1826.08,2026-10-05,2026-10-12,Yes,PA-8270,Approved,,Conference ticket: Contoso summit
+FIN-500,Reese Romero,Home office equipment,57.25,2026-10-16,2026-11-06,Yes,,Approved,,External monitor for home office
+FIN-501,Reese Romero,Client meals,102.53,2026-11-04,2026-11-27,Yes,,Approved,,Lunch with the Contoso procurement team
+FIN-502,Lena Fischer,Home office equipment,62.99,2026-08-14,2026-09-30,Yes,,Approved,,Ergonomic chair
+FIN-503,Jordan Lee,Airfare,583.51,2026-10-16,2026-11-01,Yes,,Approved,,Return flight to the Proseware office
+FIN-504,Quinn Harper,Lodging,312.08,2026-05-19,2026-08-13,No,,Declined,Past the submission deadline.,"Hotel, 1 nights, Fabrikam onsite workshop"
+FIN-505,Lena Fischer,Training,1588,2026-08-26,2026-09-01,Yes,,Declined,Missing pre-approval for this course.,Conference ticket: Adatum summit
+FIN-506,Casey Nguyen,Lodging,658.19,2026-06-07,2026-07-12,Yes,,Approved,,"Hotel, 1 nights, Northwind onsite workshop"
+FIN-507,Emerson Park,Software,55.63,2026-11-04,2026-11-18,Yes,,Approved,,Password manager team seat
+FIN-508,Riley Chen,Airfare,225.66,2026-08-20,2026-09-30,Yes,,Approved,,Return flight to the Tailspin office
+FIN-509,Hayden Cole,Home office equipment,565.08,2026-07-22,2026-08-18,Yes,,Declined,Too high for home office equipment under current policy.,Ergonomic chair
+FIN-510,Emerson Park,Home office equipment,567.89,2026-06-25,2026-07-20,Yes,,Declined,Over the home office equipment limit of $300.,Standing desk converter
+FIN-511,Avery Brooks,Client meals,978.84,2026-07-04,2026-09-10,Yes,,Declined,Over the client meals limit of $500. Submitted 68 days after the expense; the window is 60 days.,"Client dinner, Tailspin account kickoff"
+FIN-512,Jamie Rossi,Software,254.06,2026-05-14,2026-07-11,Yes,,Declined,Over the software limit of $200.,"Screen recording tool, 12 months"
+FIN-513,Riley Chen,Lodging,219.99,2026-08-23,2026-10-06,Yes,,Approved,,"Hotel, 3 nights, Tailspin onsite workshop"
+FIN-514,Emerson Park,Home office equipment,423.76,2026-10-09,2026-11-19,Yes,,Declined,Exceeds policy maximum for this category.,Docking station and cables
+FIN-515,Dakota Mensah,Client meals,358.38,2026-11-01,2026-11-20,Yes,,Approved,,Working dinner with Proseware stakeholders
+FIN-516,Reese Romero,Training,848.92,2026-07-31,2026-08-31,Yes,PA-4774,Declined,No receipt attached.,Data analysis certification
+FIN-517,Drew Novak,Client meals,412.05,2026-05-29,2026-07-01,Yes,,Approved,,Working dinner with Fabrikam stakeholders
+FIN-518,Riley Chen,Home office equipment,186.22,2026-07-22,2026-08-29,Yes,,Declined,Not a business expense.,External monitor for home office for my partner's home office
+FIN-519,Jamie Rossi,Airfare,685.64,2026-08-09,2026-08-28,Yes,,Declined,Economy only under the travel policy.,"Flights for the Proseware onsite, business class"
+FIN-520,Emerson Park,Client meals,448.2,2026-09-09,2026-10-15,Yes,,Approved,,Dinner with Fabrikam to review the renewal
+FIN-521,Emerson Park,Client meals,406.49,2026-09-28,2026-10-15,Yes,,Declined,Alcohol isn't reimbursable.,"Dinner with Fabrikam to review the renewal, including wine for the table"
+FIN-522,Riley Chen,Client meals,396.93,2026-10-18,2026-11-06,Yes,,Approved,,Working dinner with Tailspin stakeholders
+FIN-523,Reese Romero,Lodging,1611.44,2026-11-11,2026-11-23,Yes,,Declined,Exceeds policy maximum for this category.,Lodging during Wingtip implementation week
+FIN-524,Skyler Haddad,Software,32.86,2026-08-10,2026-08-22,Yes,,Approved,,Annual diagram tool licence
+FIN-525,Avery Brooks,Home office equipment,353.26,2026-06-19,2026-07-12,Yes,,Declined,Declined: $353.26 is above the $300 cap for home office equipment.,Standing desk converter
+FIN-526,Lena Fischer,Client meals,60.44,2026-07-01,2026-08-03,Yes,,Approved,,Working dinner with Wingtip stakeholders
+FIN-527,Emerson Park,Home office equipment,630.72,2026-10-16,2026-11-01,Yes,,Declined,Declined: $630.72 is above the $300 cap for home office equipment.,Docking station and cables
+FIN-528,Sasha Ivanova,Home office equipment,176.31,2026-06-26,2026-07-10,Yes,,Approved,,Standing desk converter
+FIN-529,Emerson Park,Software,100.3,2026-11-18,2026-11-22,No,,Declined,Please attach the receipt and resubmit.,Annual diagram tool licence
+FIN-530,Kai Tanaka,Home office equipment,46.82,2026-07-30,2026-08-18,Yes,,Approved,,Docking station and cables
+FIN-531,Riley Chen,Client meals,575.57,2026-07-28,2026-08-17,No,,Declined,Declined: $575.57 is above the $500 cap for client meals. Please attach the receipt and resubmit. Alcohol isn't reimbursable.,"Dinner with Northwind to review the renewal, including wine for the table"
+FIN-532,Kai Tanaka,Training,932.62,2026-06-21,2026-07-15,Yes,,Approved,,Cloud architecture course
+FIN-533,Sasha Ivanova,Client meals,352.44,2026-05-28,2026-07-11,Yes,,Approved,,"Client dinner, Fabrikam account kickoff"
+FIN-534,Rowan Silva,Home office equipment,38.84,2026-06-26,2026-07-08,Yes,,Approved,,Ergonomic chair
+FIN-535,Quinn Harper,Lodging,915.41,2026-09-28,2026-11-12,Yes,,Declined,Please resubmit with more detail.,"Hotel, 3 nights, Adatum onsite workshop"
+FIN-536,Emerson Park,Client meals,673.19,2026-05-29,2026-07-03,Yes,,Declined,Exceeds policy maximum for this category. Alcohol isn't reimbursable.,"Lunch with the Northwind procurement team, including wine for the table"
+FIN-537,Jamie Rossi,Client meals,71.7,2026-11-04,2026-11-21,Yes,,Approved,,Dinner with Adatum to review the renewal
+FIN-538,Morgan Diaz,Client meals,68.82,2026-07-20,2026-08-14,Yes,,Approved,,Working dinner with Contoso stakeholders
+FIN-539,Noor Rahman,Home office equipment,188.91,2026-07-27,2026-08-12,Yes,,Approved,,Ergonomic chair
+FIN-540,Lena Fischer,Home office equipment,124.11,2026-09-16,2026-10-20,Yes,,Approved,,Standing desk converter
+FIN-541,Quinn Harper,Lodging,956,2026-07-11,2026-09-12,Yes,,Declined,Too late: outside the 60-day submission window.,"Hotel, 1 nights, Proseware onsite workshop"
+FIN-542,Parker Moreau,Client meals,364.78,2026-08-12,2026-10-14,Yes,,Declined,Submitted 63 days after the expense; the window is 60 days.,"Client dinner, Contoso account kickoff"
+FIN-543,Emerson Park,Training,679.24,2026-09-19,2026-11-04,Yes,,Approved,,"Leadership workshop, two days"
+FIN-544,Noor Rahman,Home office equipment,132.42,2026-07-16,2026-09-26,Yes,,Approved,,Docking station and cables
+FIN-545,Drew Novak,Training,596.13,2026-09-16,2026-10-05,Yes,,Approved,,Conference ticket: Adatum summit
+FIN-546,Parker Moreau,Software,148.38,2026-06-27,2026-07-11,Yes,,Approved,,Password manager team seat
+FIN-547,Parker Moreau,Airfare,557.28,2026-07-11,2026-09-02,Yes,,Approved,,Return flight to the Contoso office
+FIN-548,Rowan Silva,Client meals,180.46,2026-10-12,2026-10-13,Yes,,Approved,,Working dinner with Fabrikam stakeholders
+FIN-549,Avery Brooks,Client meals,396.47,2026-08-15,2026-09-02,Yes,,Approved,,"Client dinner, Wingtip account kickoff"
+FIN-550,Sam Patel,Training,1086.44,2026-10-05,2026-10-21,Yes,,Declined,"Training over $1,000 needs a pre-approval reference.",Data analysis certification
+FIN-551,Emerson Park,Client meals,59.14,2026-08-13,2026-08-28,Yes,,Approved,,Lunch with the Tailspin procurement team
+FIN-552,Morgan Diaz,Lodging,373.55,2026-10-22,2026-11-24,Yes,,Approved,,"Hotel for the Tailspin quarterly review, 1 nights"
+FIN-553,Noor Rahman,Home office equipment,51.92,2026-08-01,2026-08-16,Yes,,Approved,,External monitor for home office
+FIN-554,Lena Fischer,Training,1886.52,2026-09-17,2026-10-31,Yes,PA-9916,Approved,,Conference ticket: Proseware summit
+FIN-555,Taylor Okafor,Client meals,834.55,2026-07-09,2026-08-04,Yes,,Approved,,"Dinner with Adatum to review the renewal, bar tab included"
+FIN-556,Jordan Lee,Training,195.57,2026-10-28,2026-11-16,Yes,,Approved,,Cloud architecture course
+FIN-557,Jamie Rossi,Lodging,219.45,2026-10-06,2026-11-08,Yes,,Approved,,"Hotel, 2 nights, Adatum onsite workshop"
+FIN-558,Drew Novak,Training,1145.47,2026-09-26,2026-10-10,Yes,,Declined,Missing pre-approval for this course.,Conference ticket: Litware summit
+FIN-559,Jordan Lee,Home office equipment,181.87,2026-11-06,2026-11-15,Yes,,Approved,,Webcam and microphone
+FIN-560,Tomas Herrera,Training,1226.92,2026-07-29,2026-08-20,Yes,PA-3786,Approved,,Cloud architecture course
+FIN-561,Reese Romero,Home office equipment,326.73,2026-11-07,2026-11-21,Yes,,Declined,Too high for home office equipment under current policy.,Docking station and cables
+FIN-562,Jordan Lee,Client meals,301.66,2026-10-27,2026-11-23,Yes,,Declined,We can't cover the wine on this bill.,"Client dinner, Contoso account kickoff, bar tab included"
+FIN-563,Jordan Lee,Software,111.25,2026-07-06,2026-08-06,Yes,,Approved,,Password manager team seat
+FIN-564,Quinn Harper,Home office equipment,97.04,2026-10-31,2026-11-25,Yes,,Approved,,Docking station and cables
+FIN-565,Sam Patel,Training,1038.91,2026-06-26,2026-07-25,Yes,PA-6073,Approved,,Cloud architecture course
+FIN-566,Noor Rahman,Client meals,97.84,2026-08-18,2026-09-04,No,,Declined,Please attach the receipt and resubmit.,Lunch with the Contoso procurement team
+FIN-567,Casey Nguyen,Lodging,1056.29,2026-10-16,2026-10-27,Yes,,Approved,,"Hotel, 4 nights, Northwind onsite workshop"
+FIN-568,Rowan Silva,Training,591.53,2026-10-14,2026-11-10,Yes,,Approved,,Cloud architecture course
+FIN-569,Parker Moreau,Lodging,443.6,2026-06-10,2026-09-08,No,,Declined,Please attach the receipt and resubmit. Submitted 90 days after the expense; the window is 60 days.,Lodging during Tailspin implementation week
+FIN-570,Sasha Ivanova,Training,1976.15,2026-07-04,2026-07-29,Yes,PA-3803,Approved,,Conference ticket: Wingtip summit
+FIN-571,Jamie Rossi,Training,298.95,2026-09-01,2026-09-27,Yes,,Approved,,Cloud architecture course
+FIN-572,Alex Kim,Home office equipment,415.24,2026-08-18,2026-10-07,No,,Declined,Over the home office equipment limit of $300. No receipt attached.,Docking station and cables
+FIN-573,Lena Fischer,Software,260.31,2026-05-25,2026-08-29,Yes,,Declined,Too late: outside the 60-day submission window.,PDF editor licence
+FIN-574,Drew Novak,Home office equipment,289.17,2026-06-17,2026-07-03,No,,Declined,No receipt attached.,Docking station and cables
+FIN-575,Emerson Park,Client meals,707.07,2026-05-08,2026-07-02,Yes,,Declined,Too high for client meals under current policy.,Lunch with the Tailspin procurement team
+FIN-576,Reese Romero,Training,1400.2,2026-07-07,2026-07-20,Yes,PA-9608,Approved,,"Leadership workshop, two days"
+FIN-577,Kai Tanaka,Client meals,660.25,2026-07-02,2026-08-12,Yes,,Declined,Too high for client meals under current policy.,Working dinner with Fabrikam stakeholders
+FIN-578,Sam Patel,Client meals,453.98,2026-07-13,2026-09-05,No,,Declined,Receipt needed for anything over $25.,"Client dinner, Litware account kickoff"
+FIN-579,Noor Rahman,Software,152.08,2026-05-31,2026-08-09,Yes,,Declined,Submitted 70 days after the expense; the window is 60 days.,Password manager team seat
+FIN-580,Reese Romero,Training,1146.32,2026-07-29,2026-08-23,Yes,PA-8222,Approved,,Conference ticket: Fabrikam summit
+FIN-581,Reese Romero,Training,1221.38,2026-09-08,2026-09-29,Yes,PA-9139,Approved,,Cloud architecture course
+FIN-582,Skyler Haddad,Home office equipment,66.4,2026-05-17,2026-09-02,Yes,,Declined,Submitted 108 days after the expense; the window is 60 days.,Standing desk converter
+FIN-583,Lena Fischer,Airfare,961.39,2026-07-18,2026-08-31,Yes,,Declined,Declined: $961.39 is above the $900 cap for airfare.,Flights for the Proseware onsite
+FIN-584,Casey Nguyen,Client meals,277.16,2026-07-25,2026-08-20,Yes,,Approved,,"Client dinner, Fabrikam account kickoff"
+FIN-585,Skyler Haddad,Client meals,99.49,2026-07-01,2026-08-10,Yes,,Approved,,"Client dinner, Tailspin account kickoff"
+FIN-586,Taylor Okafor,Home office equipment,173.96,2026-06-09,2026-07-06,Yes,,Declined,Personal-use items aren't covered.,External monitor for home office for my partner's home office
+FIN-587,Morgan Diaz,Home office equipment,157.3,2026-10-02,2026-10-23,Yes,,Approved,,Docking station and cables
+FIN-588,Taylor Okafor,Client meals,144.36,2026-06-19,2026-07-27,Yes,,Declined,Alcohol isn't reimbursable.,"Lunch with the Contoso procurement team, including wine for the table"
+FIN-589,Alex Kim,Training,1408.25,2026-08-18,2026-10-05,Yes,PA-8129,Approved,,Data analysis certification
+FIN-590,Morgan Diaz,Training,572.36,2026-10-04,2026-11-06,Yes,,Approved,,Conference ticket: Wingtip summit
+FIN-591,Dakota Mensah,Home office equipment,233.99,2026-09-21,2026-10-03,Yes,,Approved,,Docking station and cables
+FIN-592,Riley Chen,Software,58.15,2026-07-09,2026-08-22,Yes,,Approved,,Annual diagram tool licence
+FIN-593,Dakota Mensah,Airfare,480.49,2026-06-29,2026-08-09,No,,Declined,Receipt needed for anything over $25.,Return flight to the Tailspin office
+FIN-594,Riley Chen,Client meals,692.51,2026-10-27,2026-11-28,Yes,,Declined,Declined: $692.51 is above the $500 cap for client meals. Alcohol isn't reimbursable.,"Client dinner, Contoso account kickoff"
+FIN-595,Morgan Diaz,Home office equipment,333.79,2026-11-12,2026-11-18,Yes,,Declined,Exceeds policy maximum for this category.,Standing desk converter
+FIN-596,Dakota Mensah,Client meals,429.62,2026-06-09,2026-07-14,Yes,,Approved,,Dinner with Northwind to review the renewal
+FIN-597,Kai Tanaka,Lodging,1224.06,2026-08-24,2026-10-11,Yes,,Declined,Over the lodging limit of $1200.,"Hotel, 2 nights, Tailspin onsite workshop"
+FIN-598,Parker Moreau,Client meals,430.21,2026-09-26,2026-10-22,Yes,,Approved,,Working dinner with Northwind stakeholders
+FIN-599,Riley Chen,Airfare,711.6,2026-07-24,2026-07-27,Yes,,Approved,,Return flight to the Adatum office
+FIN-600,Kai Tanaka,Client meals,609.41,2026-05-31,2026-09-24,Yes,,Declined,Declined: $609.41 is above the $500 cap for client meals. Submitted 116 days after the expense; the window is 60 days.,Dinner with Litware to review the renewal
+FIN-601,Elliot Brandt,Training,569.75,2026-07-29,2026-08-02,Yes,,Approved,,Cloud architecture course
+FIN-602,Riley Chen,Airfare,1302.34,2026-10-04,2026-10-10,Yes,,Declined,Declined: $1302.34 is above the $900 cap for airfare.,Flight to the Contoso customer summit
+FIN-603,Rowan Silva,Training,1033.65,2026-09-02,2026-09-16,Yes,,Declined,No PA reference on a training request this size.,Conference ticket: Tailspin summit
+FIN-604,Emerson Park,Training,1263.23,2026-08-11,2026-11-17,Yes,PA-7140,Declined,Submitted 98 days after the expense; the window is 60 days.,Cloud architecture course
+FIN-605,Sasha Ivanova,Training,921.51,2026-07-19,2026-07-31,Yes,,Approved,,"Leadership workshop, two days"
+FIN-606,Reese Romero,Lodging,731.97,2026-07-10,2026-08-12,No,,Declined,No receipt attached.,"Hotel, 1 nights, Northwind onsite workshop"
+FIN-607,Tomas Herrera,Training,1235.31,2026-08-05,2026-10-04,Yes,PA-2398,Approved,,Conference ticket: Adatum summit
+FIN-608,Reese Romero,Airfare,264.93,2026-07-09,2026-08-20,Yes,,Approved,,Return flight to the Proseware office
+FIN-609,Noor Rahman,Client meals,723.64,2026-10-10,2026-10-21,Yes,,Declined,Exceeds policy maximum for this category.,Lunch with the Adatum procurement team
+FIN-610,Sam Patel,Airfare,331.61,2026-08-07,2026-08-08,No,,Declined,Please attach the receipt and resubmit.,Return flight to the Northwind office
+FIN-611,Alex Kim,Client meals,228.29,2026-08-28,2026-10-07,Yes,,Declined,Alcohol isn't reimbursable.,"Dinner with Contoso to review the renewal, including wine for the table"
+FIN-612,Elliot Brandt,Client meals,477.27,2026-09-25,2026-10-31,Yes,,Declined,We can't cover the wine on this bill.,"Working dinner with Proseware stakeholders, bar tab included"
+FIN-613,Drew Novak,Client meals,433.34,2026-06-19,2026-09-14,No,,Declined,Receipt needed for anything over $25.,"Client dinner, Northwind account kickoff"
+FIN-614,Noor Rahman,Lodging,581.06,2026-09-03,2026-09-18,Yes,,Approved,,"Hotel for the Adatum quarterly review, 3 nights"
+FIN-615,Riley Chen,Lodging,528.57,2026-09-18,2026-09-22,Yes,,Approved,,Lodging during Wingtip implementation week
+FIN-616,Tomas Herrera,Training,273.45,2026-08-15,2026-09-01,Yes,,Approved,,Conference ticket: Tailspin summit
+FIN-617,Avery Brooks,Client meals,255.93,2026-05-16,2026-07-22,Yes,,Declined,Submitted 67 days after the expense; the window is 60 days.,Working dinner with Tailspin stakeholders
+FIN-618,Drew Novak,Lodging,853.75,2026-10-31,2026-11-18,Yes,,Approved,,Lodging during Wingtip implementation week
+FIN-619,Jordan Lee,Lodging,1453.94,2026-10-27,2026-10-28,Yes,,Declined,Over the lodging limit of $1200.,"Hotel for the Wingtip quarterly review, 3 nights"
+FIN-620,Casey Nguyen,Software,167.85,2026-07-16,2026-08-05,Yes,,Approved,,PDF editor licence
+FIN-621,Parker Moreau,Client meals,1037.19,2026-10-25,2026-11-20,Yes,,Declined,Declined: $1037.19 is above the $500 cap for client meals.,Working dinner with Contoso stakeholders
+FIN-622,Alex Kim,Home office equipment,420.58,2026-09-30,2026-10-13,Yes,,Declined,Over the home office equipment limit of $300.,Webcam and microphone
+FIN-623,Tomas Herrera,Home office equipment,406.9,2026-07-15,2026-08-14,Yes,,Declined,Too high for home office equipment under current policy.,External monitor for home office
+FIN-624,Jamie Rossi,Lodging,248.59,2026-06-15,2026-07-01,Yes,,Approved,,"Hotel, 3 nights, Tailspin onsite workshop"
+FIN-625,Kai Tanaka,Client meals,152.94,2026-08-31,2026-09-25,Yes,,Approved,,Dinner with Proseware to review the renewal
+FIN-626,Reese Romero,Client meals,249.6,2026-08-21,2026-10-13,Yes,,Approved,,"Client dinner, Proseware account kickoff"
+FIN-627,Kai Tanaka,Lodging,546.01,2026-07-28,2026-08-21,Yes,,Approved,,"Hotel, 1 nights, Tailspin onsite workshop"
+FIN-628,Sam Patel,Airfare,656.62,2026-06-30,2026-07-30,Yes,,Approved,,Return flight to the Northwind office
+FIN-629,Quinn Harper,Client meals,579.77,2026-06-04,2026-07-09,Yes,,Declined,Too high for client meals under current policy.,Dinner with Wingtip to review the renewal
+FIN-630,Skyler Haddad,Training,1049.96,2026-08-13,2026-09-03,Yes,,Declined,Missing pre-approval for this course.,Data analysis certification
+FIN-631,Parker Moreau,Software,39.7,2026-06-13,2026-09-18,Yes,,Declined,Too late: outside the 60-day submission window.,"Screen recording tool, 12 months"
+FIN-632,Noor Rahman,Client meals,439.23,2026-07-22,2026-08-07,Yes,,Approved,,Working dinner with Tailspin stakeholders
+FIN-633,Kai Tanaka,Software,149.59,2026-07-28,2026-08-19,No,,Declined,Please attach the receipt and resubmit.,Annual diagram tool licence
+FIN-634,Lena Fischer,Home office equipment,115.3,2026-09-29,2026-10-25,Yes,,Approved,,Webcam and microphone
+FIN-635,Jordan Lee,Lodging,703.88,2026-10-18,2026-10-21,Yes,,Approved,,"Hotel for the Contoso quarterly review, 1 nights"
+FIN-636,Morgan Diaz,Client meals,77.38,2026-07-09,2026-07-24,Yes,,Approved,,Dinner with Wingtip to review the renewal
+FIN-637,Alex Kim,Airfare,555.03,2026-10-22,2026-10-27,Yes,,Approved,,Return flight to the Northwind office
+FIN-638,Morgan Diaz,Airfare,485.37,2026-11-19,2026-11-22,Yes,,Approved,,Flight to the Adatum customer summit
+FIN-639,Dakota Mensah,Software,72.72,2026-08-27,2026-10-05,Yes,,Approved,,PDF editor licence
+FIN-640,Avery Brooks,Airfare,241.3,2026-07-10,2026-07-26,Yes,,Approved,,Flight to the Northwind customer summit
+FIN-641,Alex Kim,Home office equipment,186.7,2026-07-31,2026-08-29,Yes,,Approved,,Standing desk converter
+FIN-642,Avery Brooks,Lodging,1124.4,2026-06-25,2026-07-03,No,,Declined,No receipt attached.,Lodging during Wingtip implementation week
+FIN-643,Jamie Rossi,Home office equipment,681.84,2026-09-05,2026-09-14,Yes,,Approved,,External monitor for home office
+FIN-644,Taylor Okafor,Software,152.98,2026-09-30,2026-11-05,No,,Declined,Receipt needed for anything over $25.,Password manager team seat
+FIN-645,Skyler Haddad,Home office equipment,343.73,2026-08-12,2026-09-12,Yes,,Declined,Too high for home office equipment under current policy. This looks like a personal purchase.,Docking station and cables for my partner's home office
+FIN-646,Taylor Okafor,Home office equipment,191.47,2026-10-05,2026-11-07,No,,Declined,No receipt attached.,Webcam and microphone
+FIN-647,Dakota Mensah,Client meals,298.6,2026-07-28,2026-08-26,Yes,,Approved,,Dinner with Fabrikam to review the renewal
+FIN-648,Sasha Ivanova,Lodging,925.59,2026-10-07,2026-10-08,Yes,,Approved,,"Hotel for the Wingtip quarterly review, 2 nights"
+FIN-649,Quinn Harper,Client meals,346.97,2026-10-02,2026-10-25,Yes,,Approved,,"Client dinner, Contoso account kickoff"
+FIN-650,Avery Brooks,Home office equipment,259.19,2026-06-03,2026-07-11,Yes,,Approved,,Standing desk converter
+FIN-651,Morgan Diaz,Software,65.08,2026-09-20,2026-11-01,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-652,Skyler Haddad,Client meals,704.43,2026-11-04,2026-11-24,Yes,,Declined,Too high for client meals under current policy.,Dinner with Fabrikam to review the renewal
+FIN-653,Casey Nguyen,Lodging,1579.39,2026-08-08,2026-08-17,Yes,,Declined,Too high for lodging under current policy.,Lodging during Tailspin implementation week
+FIN-654,Sam Patel,Training,1171.03,2026-06-17,2026-07-09,Yes,,Declined,Missing pre-approval for this course.,Conference ticket: Northwind summit
+FIN-655,Morgan Diaz,Software,103.26,2026-08-21,2026-09-21,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-656,Parker Moreau,Home office equipment,118.6,2026-10-08,2026-11-08,Yes,,Approved,,External monitor for home office
+FIN-657,Casey Nguyen,Client meals,350.62,2026-08-27,2026-10-02,Yes,,Approved,,"Client dinner, Wingtip account kickoff"
+FIN-658,Kai Tanaka,Software,35.65,2026-06-26,2026-07-10,Yes,,Approved,,PDF editor licence
+FIN-659,Skyler Haddad,Client meals,551.23,2026-06-23,2026-07-03,Yes,,Declined,Over the client meals limit of $500.,Working dinner with Wingtip stakeholders
+FIN-660,Noor Rahman,Client meals,316.42,2026-10-06,2026-10-16,Yes,,Approved,,Lunch with the Fabrikam procurement team
+FIN-661,Sasha Ivanova,Client meals,77.82,2026-09-28,2026-11-03,Yes,,Declined,No receipt attached.,Lunch with the Proseware procurement team
+FIN-662,Casey Nguyen,Home office equipment,143.19,2026-10-03,2026-10-13,Yes,,Approved,,Webcam and microphone
+FIN-663,Rowan Silva,Software,160.8,2026-10-28,2026-11-19,Yes,,Approved,,Annual diagram tool licence
+FIN-664,Casey Nguyen,Client meals,662.55,2026-08-06,2026-08-09,Yes,,Declined,Too high for client meals under current policy.,Working dinner with Adatum stakeholders
+FIN-665,Hayden Cole,Training,1270.39,2026-07-22,2026-08-06,Yes,,Declined,Missing pre-approval for this course.,Cloud architecture course
+FIN-666,Elliot Brandt,Home office equipment,269.9,2026-10-03,2026-10-05,No,,Declined,No receipt attached. Personal-use items aren't covered.,Docking station and cables
+FIN-667,Morgan Diaz,Training,857.58,2026-10-02,2026-10-15,Yes,,Approved,,Data analysis certification
+FIN-668,Parker Moreau,Client meals,252.36,2026-10-31,2026-11-05,Yes,,Approved,,Lunch with the Litware procurement team
+FIN-669,Sasha Ivanova,Lodging,567.19,2026-09-07,2026-09-19,Yes,,Declined,No receipt attached.,"Hotel, 1 nights, Adatum onsite workshop"
+FIN-670,Avery Brooks,Airfare,151.35,2026-08-30,2026-09-30,Yes,,Approved,,Return flight to the Tailspin office
+FIN-671,Riley Chen,Training,924.23,2026-09-25,2026-10-16,Yes,PA-7182,Approved,,Cloud architecture course
+FIN-672,Jordan Lee,Airfare,259.83,2026-06-15,2026-07-15,Yes,,Approved,,Return flight to the Litware office
+FIN-673,Noor Rahman,Client meals,409.15,2026-09-25,2026-10-16,Yes,,Declined,We can't cover the wine on this bill.,"Client dinner, Fabrikam account kickoff, including wine for the table"
+FIN-674,Quinn Harper,Lodging,975.86,2026-05-25,2026-07-02,Yes,,Approved,,"Hotel, 2 nights, Fabrikam onsite workshop"
+FIN-675,Reese Romero,Home office equipment,449.04,2026-09-19,2026-10-17,Yes,,Declined,Exceeds policy maximum for this category.,Docking station and cables
+FIN-676,Sasha Ivanova,Home office equipment,195.1,2026-07-16,2026-08-09,Yes,,Approved,,Webcam and microphone
+FIN-677,Hayden Cole,Client meals,117.18,2026-08-12,2026-10-01,Yes,,Declined,We can't cover the wine on this bill.,"Working dinner with Proseware stakeholders, bar tab included"
+FIN-678,Sasha Ivanova,Lodging,395.88,2026-06-20,2026-07-13,No,,Declined,No receipt attached.,"Hotel for the Northwind quarterly review, 1 nights"
+FIN-679,Morgan Diaz,Software,205.39,2026-07-24,2026-07-30,Yes,,Approved,,PDF editor licence
+FIN-680,Emerson Park,Airfare,783.57,2026-09-01,2026-09-10,Yes,,Declined,Policy covers economy seats only.,"Flight to the Wingtip customer summit, upgraded seat"
+FIN-681,Kai Tanaka,Client meals,328.46,2026-06-08,2026-07-09,Yes,,Approved,,Lunch with the Wingtip procurement team
+FIN-682,Riley Chen,Airfare,537.27,2026-07-25,2026-08-05,Yes,,Declined,Upgraded fare isn't covered.,"Flights for the Proseware onsite, business class"
+FIN-683,Kai Tanaka,Lodging,428.04,2026-03-13,2026-07-01,Yes,,Declined,Too late: outside the 60-day submission window.,Lodging during Contoso implementation week
+FIN-684,Rowan Silva,Client meals,354.89,2026-06-11,2026-07-13,Yes,,Approved,,Dinner with Northwind to review the renewal
+FIN-685,Elliot Brandt,Home office equipment,253.46,2026-08-12,2026-08-27,Yes,,Approved,,External monitor for home office
+FIN-686,Emerson Park,Lodging,209.55,2026-08-21,2026-09-25,No,,Declined,No receipt attached.,Lodging during Litware implementation week
+FIN-687,Kai Tanaka,Airfare,819.35,2026-07-17,2026-08-14,Yes,,Approved,,Return flight to the Northwind office
+FIN-688,Quinn Harper,Home office equipment,178.53,2026-09-05,2026-09-27,Yes,,Approved,,External monitor for home office
+FIN-689,Parker Moreau,Lodging,343.45,2026-11-21,2026-11-24,Yes,,Approved,,"Hotel, 3 nights, Fabrikam onsite workshop"
+FIN-690,Alex Kim,Software,76.7,2026-08-14,2026-09-25,No,,Declined,Please attach the receipt and resubmit.,PDF editor licence
+FIN-691,Morgan Diaz,Client meals,463.43,2026-08-15,2026-08-24,Yes,,Declined,Alcohol isn't reimbursable.,Dinner with Wingtip to review the renewal
+FIN-692,Quinn Harper,Home office equipment,401.95,2026-06-02,2026-07-03,Yes,,Declined,Exceeds policy maximum for this category.,Webcam and microphone
+FIN-693,Sasha Ivanova,Client meals,547.13,2026-09-26,2026-11-03,No,,Approved,,Working dinner with Contoso stakeholders
+FIN-694,Casey Nguyen,Lodging,592.13,2026-09-11,2026-10-25,Yes,,Approved,,Lodging during Wingtip implementation week
+FIN-695,Rowan Silva,Home office equipment,69.65,2026-09-03,2026-10-19,Yes,,Approved,,Webcam and microphone
+FIN-696,Sam Patel,Lodging,1324.45,2026-10-16,2026-11-20,Yes,,Declined,Exceeds policy maximum for this category.,Lodging during Tailspin implementation week
+FIN-697,Rowan Silva,Client meals,161.48,2026-09-13,2026-10-05,Yes,,Approved,,Working dinner with Proseware stakeholders
+FIN-698,Jordan Lee,Software,346.08,2026-07-27,2026-08-31,Yes,,Declined,Too high for software under current policy.,Password manager team seat
+FIN-699,Taylor Okafor,Home office equipment,63.69,2026-09-18,2026-09-24,Yes,,Approved,,Ergonomic chair
+FIN-700,Riley Chen,Client meals,167.06,2026-05-13,2026-07-18,Yes,,Declined,Submitted 66 days after the expense; the window is 60 days.,Working dinner with Wingtip stakeholders
+FIN-701,Sam Patel,Lodging,854.47,2026-08-24,2026-09-10,Yes,,Approved,,"Hotel, 1 nights, Contoso onsite workshop"
+FIN-702,Elliot Brandt,Lodging,796.36,2026-07-11,2026-08-25,Yes,,Approved,,"Hotel, 1 nights, Contoso onsite workshop"
+FIN-703,Elliot Brandt,Training,181.5,2026-05-19,2026-07-04,Yes,,Approved,,Conference ticket: Proseware summit
+FIN-704,Emerson Park,Client meals,302.35,2026-06-02,2026-07-29,Yes,,Declined,Bar charges are outside policy.,"Working dinner with Litware stakeholders, including wine for the table"
+FIN-705,Riley Chen,Client meals,545.17,2026-07-08,2026-08-14,Yes,,Declined,Declined: $545.17 is above the $500 cap for client meals.,Dinner with Tailspin to review the renewal
+FIN-706,Jamie Rossi,Client meals,1008.5,2026-05-29,2026-07-11,Yes,,Declined,Exceeds policy maximum for this category.,Lunch with the Litware procurement team
+FIN-707,Quinn Harper,Lodging,586.14,2026-09-28,2026-10-04,Yes,,Approved,,"Hotel, 4 nights, Fabrikam onsite workshop"
+FIN-708,Emerson Park,Home office equipment,426.92,2026-08-02,2026-09-09,Yes,,Declined,Too high for home office equipment under current policy.,External monitor for home office
+FIN-709,Sasha Ivanova,Home office equipment,405.78,2026-08-17,2026-09-15,Yes,,Declined,Exceeds policy maximum for this category.,External monitor for home office
+FIN-710,Tomas Herrera,Client meals,978.89,2026-10-08,2026-11-09,Yes,,Declined,Declined: $978.89 is above the $500 cap for client meals.,Dinner with Contoso to review the renewal
+FIN-711,Reese Romero,Client meals,84.64,2026-07-02,2026-07-11,Yes,,Approved,,"Client dinner, Adatum account kickoff"
+FIN-712,Kai Tanaka,Training,423.58,2026-08-20,2026-10-29,Yes,,Declined,Too late: outside the 60-day submission window.,Data analysis certification
+FIN-713,Quinn Harper,Home office equipment,347.95,2026-08-25,2026-09-13,Yes,,Declined,Exceeds policy maximum for this category.,Webcam and microphone
+FIN-714,Quinn Harper,Lodging,283.67,2026-09-25,2026-10-28,Yes,,Approved,,"Hotel, 2 nights, Contoso onsite workshop"
+FIN-715,Taylor Okafor,Client meals,327.3,2026-09-14,2026-11-05,Yes,,Declined,Bar charges are outside policy.,Working dinner with Wingtip stakeholders
+FIN-716,Taylor Okafor,Client meals,204.28,2026-08-07,2026-09-04,Yes,,Approved,,Working dinner with Proseware stakeholders
+FIN-717,Casey Nguyen,Client meals,650,2026-08-23,2026-10-21,Yes,,Declined,Exceeds policy maximum for this category.,Working dinner with Proseware stakeholders
+FIN-718,Reese Romero,Client meals,665.42,2026-07-20,2026-07-24,Yes,,Approved,,"Working dinner with Fabrikam stakeholders, bar tab included"
+FIN-719,Lena Fischer,Airfare,1285.63,2026-09-04,2026-10-30,Yes,,Declined,Over the airfare limit of $900. Policy covers economy seats only.,"Flight to the Fabrikam customer summit, upgraded seat"
+FIN-720,Sasha Ivanova,Software,79.93,2026-09-17,2026-09-26,Yes,,Approved,,PDF editor licence
+FIN-721,Riley Chen,Airfare,795.48,2026-10-25,2026-10-28,Yes,,Approved,,Flights for the Proseware onsite
+FIN-722,Skyler Haddad,Home office equipment,445.09,2026-07-15,2026-07-30,Yes,,Declined,Declined: $445.09 is above the $300 cap for home office equipment.,Standing desk converter
+FIN-723,Emerson Park,Home office equipment,191.33,2026-09-19,2026-10-08,Yes,,Approved,,Webcam and microphone
+FIN-724,Drew Novak,Software,110.97,2026-08-13,2026-10-03,Yes,,Approved,,Annual diagram tool licence
+FIN-725,Rowan Silva,Client meals,585.3,2026-08-10,2026-09-06,Yes,,Declined,Over the client meals limit of $500.,Dinner with Northwind to review the renewal
+FIN-726,Emerson Park,Client meals,51.53,2026-07-18,2026-07-28,Yes,,Approved,,Lunch with the Northwind procurement team
+FIN-727,Quinn Harper,Lodging,514.54,2026-07-29,2026-08-23,No,,Declined,No receipt attached.,"Hotel, 2 nights, Northwind onsite workshop"
+FIN-728,Morgan Diaz,Home office equipment,241.62,2026-10-11,2026-10-14,Yes,,Approved,,Docking station and cables
+FIN-729,Quinn Harper,Airfare,366.46,2026-07-04,2026-07-07,Yes,,Declined,Economy only under the travel policy.,"Flight to the Contoso customer summit, business class"
+FIN-730,Skyler Haddad,Airfare,411.19,2026-06-09,2026-07-07,Yes,,Approved,,Flight to the Fabrikam customer summit
+FIN-731,Parker Moreau,Home office equipment,243.08,2026-07-05,2026-07-31,Yes,,Approved,,Standing desk converter
+FIN-732,Jordan Lee,Software,38.6,2026-07-05,2026-07-08,Yes,,Approved,,Password manager team seat
+FIN-733,Alex Kim,Home office equipment,115.83,2026-10-19,2026-11-01,Yes,,Approved,,Standing desk converter
+FIN-734,Reese Romero,Lodging,901.75,2026-07-15,2026-08-11,No,,Declined,Please attach the receipt and resubmit.,"Hotel, 3 nights, Contoso onsite workshop"
+FIN-735,Dakota Mensah,Home office equipment,292.86,2026-07-25,2026-08-02,Yes,,Approved,,Ergonomic chair
+FIN-736,Hayden Cole,Software,182.24,2026-08-02,2026-08-21,Yes,,Approved,,PDF editor licence
+FIN-737,Reese Romero,Software,149.67,2026-07-07,2026-07-12,Yes,,Approved,,Annual diagram tool licence
+FIN-738,Avery Brooks,Client meals,87.68,2026-08-26,2026-08-27,Yes,,Approved,,"Working dinner with Tailspin stakeholders, including wine for the table"
+FIN-739,Skyler Haddad,Home office equipment,336.6,2026-09-22,2026-10-27,Yes,,Declined,Exceeds policy maximum for this category.,External monitor for home office
+FIN-740,Dakota Mensah,Training,1423.9,2026-08-25,2026-09-17,Yes,,Declined,No PA reference on a training request this size.,"Leadership workshop, two days"
+FIN-741,Casey Nguyen,Client meals,452.3,2026-05-22,2026-07-08,Yes,,Declined,Bar charges are outside policy.,"Lunch with the Adatum procurement team, including wine for the table"
+FIN-742,Sasha Ivanova,Client meals,44.96,2026-08-24,2026-10-10,Yes,,Approved,,Dinner with Northwind to review the renewal
+FIN-743,Casey Nguyen,Home office equipment,327.69,2026-06-23,2026-07-09,Yes,,Declined,Over the home office equipment limit of $300.,Docking station and cables
+FIN-744,Reese Romero,Training,177.41,2026-06-22,2026-08-03,Yes,PA-4441,Approved,,Conference ticket: Adatum summit
+FIN-745,Kai Tanaka,Client meals,102.17,2026-06-03,2026-07-26,Yes,,Approved,,Lunch with the Northwind procurement team
+FIN-746,Taylor Okafor,Client meals,293.63,2026-11-06,2026-11-16,Yes,,Approved,,"Client dinner, Northwind account kickoff"
+FIN-747,Parker Moreau,Home office equipment,691.62,2026-06-06,2026-07-15,Yes,,Declined,Too high for home office equipment under current policy.,Docking station and cables
+FIN-748,Parker Moreau,Training,618.88,2026-10-18,2026-11-21,Yes,,Approved,,"Leadership workshop, two days"
+FIN-749,Sam Patel,Client meals,238.86,2026-06-20,2026-08-09,Yes,,Approved,,Working dinner with Adatum stakeholders
+FIN-750,Avery Brooks,Training,1065.76,2026-08-26,2026-09-30,Yes,PA-2677,Approved,,Data analysis certification
+FIN-751,Drew Novak,Home office equipment,284.46,2026-08-06,2026-08-13,Yes,,Declined,No receipt attached.,Webcam and microphone
+FIN-752,Casey Nguyen,Airfare,236.59,2026-10-04,2026-11-05,Yes,,Approved,,Return flight to the Proseware office
+FIN-753,Sasha Ivanova,Client meals,438.96,2026-11-06,2026-11-26,Yes,,Approved,,Working dinner with Litware stakeholders
+FIN-754,Quinn Harper,Client meals,362.72,2026-07-23,2026-08-14,Yes,,Approved,,Working dinner with Litware stakeholders
+FIN-755,Jamie Rossi,Lodging,716.33,2026-05-19,2026-07-21,Yes,,Declined,Submitted 63 days after the expense; the window is 60 days.,"Hotel, 4 nights, Northwind onsite workshop"
+FIN-756,Skyler Haddad,Lodging,1091.52,2026-08-04,2026-08-07,Yes,,Approved,,"Hotel, 3 nights, Northwind onsite workshop"
+FIN-757,Jamie Rossi,Training,780.56,2026-10-27,2026-11-15,Yes,,Approved,,Conference ticket: Wingtip summit
+FIN-758,Avery Brooks,Home office equipment,443.98,2026-04-15,2026-07-17,Yes,,Approved,,Ergonomic chair
+FIN-759,Dakota Mensah,Airfare,539.06,2026-10-07,2026-10-27,Yes,,Declined,Economy only under the travel policy.,Flights for the Litware onsite
+FIN-760,Skyler Haddad,Lodging,490.92,2026-08-29,2026-09-11,Yes,,Approved,,Lodging during Wingtip implementation week
+FIN-761,Sam Patel,Client meals,125.79,2026-08-30,2026-10-21,Yes,,Declined,Alcohol isn't reimbursable.,Dinner with Northwind to review the renewal
+FIN-762,Emerson Park,Lodging,746.29,2026-06-22,2026-07-24,Yes,,Approved,,"Hotel for the Contoso quarterly review, 1 nights"
+FIN-763,Kai Tanaka,Airfare,162.9,2026-06-19,2026-08-09,Yes,,Approved,,Flights for the Northwind onsite
+FIN-764,Jordan Lee,Home office equipment,97.67,2026-05-04,2026-07-03,Yes,,Approved,,Webcam and microphone
+FIN-765,Morgan Diaz,Client meals,437.38,2026-06-08,2026-07-19,Yes,,Approved,,Lunch with the Proseware procurement team
+FIN-766,Lena Fischer,Home office equipment,224.05,2026-10-04,2026-11-04,Yes,,Approved,,Ergonomic chair
+FIN-767,Kai Tanaka,Airfare,1095.13,2026-09-11,2026-11-02,Yes,,Declined,Over the airfare limit of $900.,Return flight to the Proseware office
+FIN-768,Parker Moreau,Software,107.12,2026-08-18,2026-09-08,Yes,,Approved,,Annual diagram tool licence
+FIN-769,Alex Kim,Software,193.16,2026-06-20,2026-08-16,Yes,,Approved,,PDF editor licence
+FIN-770,Parker Moreau,Software,53.26,2026-08-15,2026-08-21,Yes,,Approved,,Annual diagram tool licence
+FIN-771,Noor Rahman,Home office equipment,124.19,2026-07-20,2026-09-01,Yes,,Approved,,Docking station and cables
+FIN-772,Morgan Diaz,Client meals,606.33,2026-10-12,2026-11-14,Yes,,Declined,Declined: $606.33 is above the $500 cap for client meals.,Working dinner with Contoso stakeholders
+FIN-773,Skyler Haddad,Airfare,364.97,2026-07-09,2026-07-30,Yes,,Declined,Policy covers economy seats only.,Flight to the Wingtip customer summit
+FIN-774,Riley Chen,Client meals,720.35,2026-10-22,2026-11-01,Yes,,Declined,Exceeds policy maximum for this category.,Lunch with the Tailspin procurement team
+FIN-775,Casey Nguyen,Client meals,453.23,2026-05-26,2026-07-08,No,,Declined,No receipt attached.,Lunch with the Northwind procurement team
+FIN-776,Jordan Lee,Airfare,759.9,2026-09-24,2026-10-16,Yes,,Declined,Policy covers economy seats only.,"Flight to the Contoso customer summit, business class"
+FIN-777,Drew Novak,Training,447.61,2026-08-12,2026-09-06,Yes,,Approved,,"Leadership workshop, two days"
+FIN-778,Taylor Okafor,Airfare,220.23,2026-06-19,2026-07-09,Yes,,Approved,,Flight to the Contoso customer summit
+FIN-779,Rowan Silva,Software,116.11,2026-08-26,2026-09-04,No,,Declined,No receipt attached.,Password manager team seat
+FIN-780,Drew Novak,Training,847.39,2026-07-07,2026-07-27,Yes,,Approved,,Cloud architecture course
+FIN-781,Avery Brooks,Client meals,717.3,2026-10-02,2026-11-10,Yes,,Declined,Over the client meals limit of $500.,Working dinner with Tailspin stakeholders
+FIN-782,Lena Fischer,Client meals,295.82,2026-06-07,2026-09-24,Yes,,Declined,Too late: outside the 60-day submission window.,Dinner with Tailspin to review the renewal
+FIN-783,Rowan Silva,Client meals,584.41,2026-06-22,2026-07-14,Yes,,Declined,Declined: $584.41 is above the $500 cap for client meals. We can't cover the wine on this bill.,Working dinner with Northwind stakeholders
+FIN-784,Hayden Cole,Training,1761.03,2026-09-22,2026-10-17,Yes,PA-8186,Approved,,Data analysis certification
+FIN-785,Jordan Lee,Software,173.19,2026-10-05,2026-11-24,Yes,,Declined,No receipt attached.,Password manager team seat
+FIN-786,Hayden Cole,Airfare,874.76,2026-09-07,2026-11-14,Yes,,Declined,Submitted 68 days after the expense; the window is 60 days.,Return flight to the Litware office
+FIN-787,Rowan Silva,Training,733.43,2026-06-14,2026-08-01,Yes,,Approved,,Data analysis certification
+FIN-788,Lena Fischer,Training,1285.44,2026-08-24,2026-09-29,Yes,,Approved,,"Leadership workshop, two days"
+FIN-789,Taylor Okafor,Lodging,778.72,2026-08-05,2026-08-18,Yes,,Approved,,Lodging during Litware implementation week
+FIN-790,Parker Moreau,Home office equipment,23.19,2026-07-18,2026-08-09,Yes,,Approved,,Ergonomic chair
+FIN-791,Noor Rahman,Client meals,453.74,2026-08-04,2026-08-22,Yes,,Approved,,"Client dinner, Tailspin account kickoff"
+FIN-792,Lena Fischer,Training,1887.18,2026-08-10,2026-09-08,No,PA-7697,Declined,Receipt needed for anything over $25.,Conference ticket: Adatum summit
+FIN-793,Casey Nguyen,Training,710.6,2026-08-20,2026-10-15,Yes,,Approved,,"Leadership workshop, two days"
+FIN-794,Reese Romero,Training,956.66,2026-07-03,2026-08-31,Yes,,Approved,,Cloud architecture course
+FIN-795,Tomas Herrera,Airfare,479.99,2026-10-05,2026-11-12,No,,Declined,Please attach the receipt and resubmit.,Return flight to the Tailspin office
+FIN-796,Kai Tanaka,Training,844.41,2026-05-30,2026-08-13,Yes,PA-4890,Approved,,Data analysis certification
+FIN-797,Morgan Diaz,Client meals,76.01,2026-08-30,2026-10-01,Yes,,Approved,,Working dinner with Tailspin stakeholders
+FIN-798,Dakota Mensah,Lodging,1032.09,2026-09-03,2026-09-13,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-799,Taylor Okafor,Training,1057.62,2026-09-02,2026-09-17,Yes,PA-5059,Approved,,Conference ticket: Litware summit
+FIN-800,Reese Romero,Home office equipment,265.33,2026-09-15,2026-10-03,No,,Declined,No receipt attached.,Webcam and microphone
+FIN-801,Rowan Silva,Client meals,414.67,2026-06-13,2026-08-17,Yes,,Declined,Too late: outside the 60-day submission window.,Working dinner with Wingtip stakeholders
+FIN-802,Noor Rahman,Client meals,96.32,2026-04-20,2026-07-11,Yes,,Declined,Past the submission deadline.,Dinner with Fabrikam to review the renewal
+FIN-803,Alex Kim,Lodging,712.02,2026-10-03,2026-11-27,Yes,,Approved,,Lodging during Tailspin implementation week
+FIN-804,Riley Chen,Lodging,443.48,2026-07-03,2026-09-08,Yes,,Declined,Submitted 67 days after the expense; the window is 60 days.,Lodging during Adatum implementation week
+FIN-805,Dakota Mensah,Software,106.58,2026-10-01,2026-10-05,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-806,Skyler Haddad,Home office equipment,263.56,2026-08-27,2026-08-30,Yes,,Declined,This looks like a personal purchase.,Standing desk converter
+FIN-807,Rowan Silva,Client meals,238.14,2026-09-09,2026-10-01,Yes,,Approved,,"Client dinner, Fabrikam account kickoff"
+FIN-808,Riley Chen,Software,169.84,2026-10-31,2026-11-22,Yes,,Approved,,Annual diagram tool licence
+FIN-809,Kai Tanaka,Client meals,596.6,2026-09-18,2026-10-01,Yes,,Declined,Over the client meals limit of $500.,"Client dinner, Contoso account kickoff"
+FIN-810,Lena Fischer,Software,163.14,2026-10-10,2026-10-21,Yes,,Approved,,Password manager team seat
+FIN-811,Parker Moreau,Home office equipment,426.92,2026-10-04,2026-11-15,Yes,,Declined,Exceeds policy maximum for this category.,Ergonomic chair
+FIN-812,Alex Kim,Software,33.46,2026-07-20,2026-09-15,Yes,,Approved,,PDF editor licence
+FIN-813,Drew Novak,Client meals,118.25,2026-08-24,2026-10-01,Yes,,Approved,,Dinner with Proseware to review the renewal
+FIN-814,Hayden Cole,Client meals,372.13,2026-07-22,2026-08-12,Yes,,Approved,,"Client dinner, Northwind account kickoff"
+FIN-815,Tomas Herrera,Lodging,1282.36,2026-07-14,2026-08-18,Yes,,Declined,Too high for lodging under current policy.,"Hotel for the Fabrikam quarterly review, 2 nights"
+FIN-816,Reese Romero,Lodging,1022.34,2026-11-11,2026-11-24,Yes,,Approved,,Lodging during Contoso implementation week
+FIN-817,Taylor Okafor,Home office equipment,25.08,2026-10-24,2026-11-17,Yes,,Approved,,Standing desk converter
+FIN-818,Avery Brooks,Training,666.86,2026-07-15,2026-07-26,Yes,,Approved,,Data analysis certification
+FIN-819,Noor Rahman,Software,56.92,2026-11-10,2026-11-16,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-820,Jamie Rossi,Client meals,562.76,2026-11-10,2026-11-11,Yes,,Declined,Declined: $562.76 is above the $500 cap for client meals. Bar charges are outside policy.,"Working dinner with Northwind stakeholders, including wine for the table"
+FIN-821,Skyler Haddad,Airfare,275.19,2026-10-18,2026-11-03,Yes,,Approved,,Flights for the Wingtip onsite
+FIN-822,Skyler Haddad,Client meals,726.52,2026-09-01,2026-10-10,Yes,,Declined,Too high for client meals under current policy.,Dinner with Fabrikam to review the renewal
+FIN-823,Riley Chen,Lodging,1115.1,2026-06-22,2026-08-14,Yes,,Approved,,"Hotel, 4 nights, Wingtip onsite workshop"
+FIN-824,Avery Brooks,Lodging,719.24,2026-08-19,2026-08-22,Yes,,Approved,,"Hotel, 1 nights, Contoso onsite workshop"
+FIN-825,Quinn Harper,Client meals,54.27,2026-09-13,2026-10-24,Yes,,Approved,,Working dinner with Fabrikam stakeholders
+FIN-826,Emerson Park,Home office equipment,89.07,2026-06-26,2026-07-21,Yes,,Approved,,Standing desk converter
+FIN-827,Sam Patel,Training,1416.14,2026-10-30,2026-11-02,Yes,PA-9176,Approved,,Conference ticket: Northwind summit
+FIN-828,Jamie Rossi,Client meals,640.41,2026-11-01,2026-11-14,Yes,,Declined,Exceeds policy maximum for this category. Bar charges are outside policy.,Working dinner with Litware stakeholders
+FIN-829,Parker Moreau,Airfare,639.18,2026-09-18,2026-10-04,Yes,,Approved,,Flight to the Contoso customer summit
+FIN-830,Alex Kim,Airfare,451.06,2026-09-15,2026-09-30,Yes,,Approved,,Return flight to the Contoso office
+FIN-831,Tomas Herrera,Lodging,698.6,2026-06-11,2026-07-17,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-832,Avery Brooks,Lodging,1560.83,2026-06-21,2026-07-21,No,,Declined,Please attach the receipt and resubmit.,"Hotel for the Litware quarterly review, 1 nights"
+FIN-833,Casey Nguyen,Airfare,715.55,2026-07-07,2026-08-11,Yes,,Declined,Economy only under the travel policy.,"Flights for the Litware onsite, business class"
+FIN-834,Quinn Harper,Client meals,40.88,2026-10-08,2026-10-11,Yes,,Approved,,Lunch with the Northwind procurement team
+FIN-835,Hayden Cole,Home office equipment,294.06,2026-09-18,2026-10-23,Yes,,Approved,,Ergonomic chair
+FIN-836,Dakota Mensah,Home office equipment,129.09,2026-09-25,2026-10-13,Yes,,Approved,,Webcam and microphone
+FIN-837,Skyler Haddad,Home office equipment,35.74,2026-09-05,2026-09-19,Yes,,Approved,,Webcam and microphone
+FIN-838,Riley Chen,Client meals,265.88,2026-07-21,2026-08-11,Yes,,Approved,,Lunch with the Contoso procurement team
+FIN-839,Jamie Rossi,Client meals,265.12,2026-06-15,2026-07-16,Yes,,Approved,,Lunch with the Adatum procurement team
+FIN-840,Casey Nguyen,Lodging,783.11,2026-06-16,2026-07-26,Yes,,Approved,,Lodging during Litware implementation week
+FIN-841,Reese Romero,Training,520.23,2026-07-25,2026-09-07,Yes,,Approved,,Conference ticket: Tailspin summit
+FIN-842,Rowan Silva,Software,99.86,2026-07-28,2026-08-21,Yes,,Approved,,Annual diagram tool licence
+FIN-843,Sam Patel,Home office equipment,110.67,2026-08-08,2026-08-13,Yes,,Approved,,Standing desk converter
+FIN-844,Jordan Lee,Software,127.23,2026-08-15,2026-08-20,Yes,,Approved,,Annual diagram tool licence
+FIN-845,Emerson Park,Home office equipment,442.6,2026-07-25,2026-09-03,No,,Declined,Please attach the receipt and resubmit.,Standing desk converter
+FIN-846,Sam Patel,Training,1171.07,2026-08-03,2026-09-14,Yes,,Declined,No PA reference on a training request this size.,Conference ticket: Adatum summit
+FIN-847,Jordan Lee,Airfare,545.5,2026-06-22,2026-07-16,Yes,,Approved,,Flights for the Proseware onsite
+FIN-848,Parker Moreau,Airfare,797.45,2026-06-12,2026-07-12,Yes,,Declined,Upgraded fare isn't covered.,"Flight to the Adatum customer summit, upgraded seat"
+FIN-849,Taylor Okafor,Client meals,470.94,2026-08-22,2026-09-20,Yes,,Approved,,"Client dinner, Proseware account kickoff"
+FIN-850,Alex Kim,Client meals,326.76,2026-09-16,2026-10-04,Yes,,Approved,,Working dinner with Adatum stakeholders
+FIN-851,Taylor Okafor,Training,534.21,2026-09-11,2026-11-10,Yes,,Approved,,Conference ticket: Litware summit
+FIN-852,Sasha Ivanova,Client meals,435.24,2026-08-03,2026-09-27,Yes,,Approved,,Lunch with the Northwind procurement team
+FIN-853,Quinn Harper,Airfare,347.94,2026-10-14,2026-11-05,Yes,,Approved,,Flights for the Fabrikam onsite
+FIN-854,Sasha Ivanova,Lodging,1379.88,2026-10-15,2026-11-19,Yes,,Declined,Too high for lodging under current policy.,"Hotel for the Litware quarterly review, 4 nights"
+FIN-855,Casey Nguyen,Client meals,295.13,2026-07-01,2026-07-14,Yes,,Declined,We can't cover the wine on this bill.,"Client dinner, Proseware account kickoff, including wine for the table"
+FIN-856,Morgan Diaz,Client meals,649.18,2026-09-24,2026-10-18,Yes,,Declined,Over the client meals limit of $500.,Dinner with Northwind to review the renewal
+FIN-857,Taylor Okafor,Client meals,215.17,2026-11-14,2026-11-26,Yes,,Approved,,Dinner with Northwind to review the renewal
+FIN-858,Jordan Lee,Home office equipment,511.06,2026-07-23,2026-08-13,Yes,,Declined,Declined: $511.06 is above the $300 cap for home office equipment.,Webcam and microphone
+FIN-859,Emerson Park,Lodging,1276.02,2026-06-01,2026-07-16,Yes,,Declined,Over the lodging limit of $1200.,Lodging during Wingtip implementation week
+FIN-860,Kai Tanaka,Home office equipment,37.39,2026-10-23,2026-10-30,No,,Declined,Please attach the receipt and resubmit.,Standing desk converter
+FIN-861,Sam Patel,Airfare,458.86,2026-10-17,2026-11-26,Yes,,Approved,,Flights for the Tailspin onsite
+FIN-862,Dakota Mensah,Airfare,250.84,2026-09-11,2026-10-06,Yes,,Approved,,Return flight to the Fabrikam office
+FIN-863,Dakota Mensah,Airfare,371.05,2026-09-18,2026-11-07,Yes,,Approved,,Flight to the Fabrikam customer summit
+FIN-864,Reese Romero,Client meals,188.18,2026-08-24,2026-10-07,Yes,,Approved,,Dinner with Wingtip to review the renewal
+FIN-865,Dakota Mensah,Airfare,1273.42,2026-10-27,2026-11-15,Yes,,Declined,Declined: $1273.42 is above the $900 cap for airfare.,Return flight to the Tailspin office
+FIN-866,Tomas Herrera,Client meals,643.71,2026-07-11,2026-07-14,Yes,,Declined,Declined: $643.71 is above the $500 cap for client meals.,Dinner with Litware to review the renewal
+FIN-867,Hayden Cole,Lodging,713.05,2026-08-26,2026-09-04,Yes,,Approved,,Lodging during Litware implementation week
+FIN-868,Rowan Silva,Airfare,482.12,2026-07-25,2026-07-28,Yes,,Approved,,Flights for the Tailspin onsite
+FIN-869,Reese Romero,Airfare,371.74,2026-10-19,2026-10-26,Yes,,Approved,,Flight to the Tailspin customer summit
+FIN-870,Dakota Mensah,Airfare,519.95,2026-10-15,2026-10-31,Yes,,Approved,,Return flight to the Contoso office
+FIN-871,Sam Patel,Airfare,333.77,2026-07-25,2026-09-09,Yes,,Approved,,Flight to the Proseware customer summit
+FIN-872,Reese Romero,Client meals,146.01,2026-09-02,2026-09-28,Yes,,Approved,,Dinner with Contoso to review the renewal
+FIN-873,Morgan Diaz,Lodging,305.16,2026-07-30,2026-08-27,Yes,,Approved,,Lodging during Wingtip implementation week
+FIN-874,Jordan Lee,Lodging,688.21,2026-07-14,2026-09-05,Yes,,Approved,,"Hotel for the Contoso quarterly review, 4 nights"
+FIN-875,Drew Novak,Client meals,715.33,2026-10-04,2026-11-01,Yes,,Declined,Declined: $715.33 is above the $500 cap for client meals.,Lunch with the Tailspin procurement team
+FIN-876,Lena Fischer,Airfare,407.22,2026-09-17,2026-10-12,Yes,,Approved,,Flight to the Proseware customer summit
+FIN-877,Drew Novak,Home office equipment,248.76,2026-10-01,2026-10-31,Yes,,Declined,Not a business expense.,Webcam and microphone for my partner's home office
+FIN-878,Alex Kim,Home office equipment,265.38,2026-07-21,2026-10-18,No,,Declined,Please attach the receipt and resubmit. Submitted 89 days after the expense; the window is 60 days.,Docking station and cables
+FIN-879,Noor Rahman,Software,162.43,2026-09-06,2026-10-25,Yes,,Approved,,Annual diagram tool licence
+FIN-880,Riley Chen,Client meals,329.68,2026-06-30,2026-09-09,Yes,,Declined,Past the submission deadline.,Working dinner with Contoso stakeholders
+FIN-881,Quinn Harper,Training,696.88,2026-08-14,2026-08-16,Yes,,Approved,,"Leadership workshop, two days"
+FIN-882,Rowan Silva,Software,54.07,2026-08-21,2026-09-01,Yes,,Approved,,Password manager team seat
+FIN-883,Casey Nguyen,Software,135.89,2026-07-13,2026-08-03,Yes,,Approved,,PDF editor licence
+FIN-884,Casey Nguyen,Client meals,620.08,2026-09-06,2026-09-21,Yes,,Declined,Exceeds policy maximum for this category.,Lunch with the Tailspin procurement team
+FIN-885,Parker Moreau,Client meals,309.78,2026-08-09,2026-08-24,Yes,,Declined,Outside policy.,Dinner with Litware to review the renewal
+FIN-886,Jamie Rossi,Training,1335.56,2026-09-27,2026-09-30,Yes,,Declined,Missing pre-approval for this course.,"Leadership workshop, two days"
+FIN-887,Alex Kim,Lodging,456.88,2026-10-31,2026-11-20,Yes,,Approved,,"Hotel, 4 nights, Wingtip onsite workshop"
+FIN-888,Alex Kim,Lodging,891.52,2026-07-03,2026-07-23,Yes,,Approved,,Lodging during Contoso implementation week
+FIN-889,Emerson Park,Home office equipment,375.38,2026-09-14,2026-10-24,Yes,,Declined,Declined: $375.38 is above the $300 cap for home office equipment.,Webcam and microphone
+FIN-890,Dakota Mensah,Client meals,56.32,2026-10-06,2026-10-18,Yes,,Approved,,Working dinner with Northwind stakeholders
+FIN-891,Reese Romero,Home office equipment,83.65,2026-05-11,2026-07-01,Yes,,Approved,,Webcam and microphone
+FIN-892,Avery Brooks,Training,431.71,2026-09-27,2026-11-11,Yes,,Approved,,Cloud architecture course
+FIN-893,Kai Tanaka,Training,1666.89,2026-10-23,2026-11-28,Yes,PA-5365,Approved,,Data analysis certification
+FIN-894,Elliot Brandt,Lodging,838.25,2026-07-23,2026-07-29,Yes,,Approved,,Lodging during Litware implementation week
+FIN-895,Casey Nguyen,Client meals,749.77,2026-06-02,2026-07-25,Yes,,Declined,Too high for client meals under current policy.,Dinner with Proseware to review the renewal
+FIN-896,Avery Brooks,Client meals,275.62,2026-06-19,2026-08-06,Yes,,Approved,,"Client dinner, Litware account kickoff"
+FIN-897,Taylor Okafor,Client meals,195.36,2026-08-27,2026-10-10,Yes,,Approved,,"Client dinner, Adatum account kickoff"
+FIN-898,Dakota Mensah,Training,1470.72,2026-10-01,2026-11-11,Yes,PA-7324,Approved,,Cloud architecture course
+FIN-899,Rowan Silva,Lodging,334.46,2026-07-09,2026-08-23,Yes,,Approved,,"Hotel for the Fabrikam quarterly review, 3 nights"
+FIN-900,Skyler Haddad,Client meals,454.75,2026-08-29,2026-09-14,Yes,,Approved,,Lunch with the Litware procurement team
+FIN-901,Jamie Rossi,Home office equipment,305.79,2026-07-02,2026-08-12,Yes,,Declined,Over the home office equipment limit of $300.,Docking station and cables
+FIN-902,Alex Kim,Software,129.37,2026-09-16,2026-09-17,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-903,Hayden Cole,Home office equipment,106.32,2026-10-03,2026-11-15,Yes,,Approved,,External monitor for home office
+FIN-904,Tomas Herrera,Lodging,307.92,2026-08-13,2026-09-07,Yes,,Approved,,"Hotel for the Adatum quarterly review, 1 nights"
+FIN-905,Reese Romero,Home office equipment,499.72,2026-07-13,2026-08-02,Yes,,Declined,Declined: $499.72 is above the $300 cap for home office equipment. This looks like a personal purchase.,External monitor for home office (also using it for gaming at home)
+FIN-906,Quinn Harper,Lodging,706.32,2026-07-02,2026-07-10,Yes,,Approved,,Lodging during Proseware implementation week
+FIN-907,Dakota Mensah,Airfare,355.21,2026-07-25,2026-09-25,Yes,,Declined,Too late: outside the 60-day submission window.,Flight to the Northwind customer summit
+FIN-908,Rowan Silva,Home office equipment,175.26,2026-09-14,2026-10-21,Yes,,Approved,,Standing desk converter
+FIN-909,Sasha Ivanova,Home office equipment,225.4,2026-08-17,2026-09-01,Yes,,Approved,,Docking station and cables
+FIN-910,Tomas Herrera,Software,105.63,2026-07-15,2026-08-08,No,,Declined,No receipt attached.,"Screen recording tool, 12 months"
+FIN-911,Jordan Lee,Home office equipment,32.07,2026-06-10,2026-07-03,Yes,,Declined,Personal-use items aren't covered.,Standing desk converter for my partner's home office
+FIN-912,Kai Tanaka,Software,88.17,2026-08-24,2026-09-11,Yes,,Approved,,Password manager team seat
+FIN-913,Taylor Okafor,Training,966.29,2026-10-01,2026-10-23,Yes,PA-2669,Approved,,Cloud architecture course
+FIN-914,Parker Moreau,Client meals,81.23,2026-10-26,2026-11-09,Yes,,Approved,,Dinner with Contoso to review the renewal
+FIN-915,Casey Nguyen,Client meals,319.25,2026-09-04,2026-10-10,Yes,,Declined,Bar charges are outside policy.,"Lunch with the Tailspin procurement team, bar tab included"
+FIN-916,Sasha Ivanova,Client meals,43.67,2026-08-14,2026-08-26,Yes,,Approved,,Working dinner with Fabrikam stakeholders
+FIN-917,Tomas Herrera,Training,1333.98,2026-07-14,2026-08-18,Yes,,Declined,Missing pre-approval for this course.,"Leadership workshop, two days"
+FIN-918,Rowan Silva,Lodging,200.84,2026-10-20,2026-10-26,Yes,,Approved,,Lodging during Proseware implementation week
+FIN-919,Drew Novak,Software,396.88,2026-08-01,2026-09-02,Yes,,Declined,Exceeds policy maximum for this category.,Annual diagram tool licence
+FIN-920,Hayden Cole,Airfare,790.88,2026-08-07,2026-09-09,Yes,,Approved,,Flight to the Litware customer summit
+FIN-921,Hayden Cole,Airfare,1073.95,2026-03-15,2026-07-10,Yes,,Declined,Too high for airfare under current policy. Too late: outside the 60-day submission window.,Return flight to the Proseware office
+FIN-922,Drew Novak,Software,119.98,2026-06-14,2026-07-29,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-923,Kai Tanaka,Client meals,126.83,2026-06-15,2026-07-10,Yes,,Approved,,Working dinner with Tailspin stakeholders
+FIN-924,Jamie Rossi,Software,275.29,2026-09-03,2026-10-17,Yes,,Declined,Declined: $275.29 is above the $200 cap for software.,"Screen recording tool, 12 months"
+FIN-925,Lena Fischer,Home office equipment,48.29,2026-08-28,2026-09-18,Yes,,Declined,This looks like a personal purchase.,Docking station and cables (also using it for gaming at home)
+FIN-926,Parker Moreau,Software,32.29,2026-09-19,2026-09-28,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-927,Quinn Harper,Client meals,99.69,2026-08-25,2026-10-01,Yes,,Approved,,"Client dinner, Proseware account kickoff"
+FIN-928,Alex Kim,Training,1332.64,2026-10-29,2026-11-07,Yes,PA-7192,Approved,,Conference ticket: Fabrikam summit
+FIN-929,Riley Chen,Client meals,287.96,2026-07-09,2026-07-26,No,,Declined,Receipt needed for anything over $25.,Dinner with Contoso to review the renewal
+FIN-930,Riley Chen,Airfare,243.16,2026-06-29,2026-07-09,Yes,,Declined,Upgraded fare isn't covered.,Return flight to the Contoso office
+FIN-931,Kai Tanaka,Client meals,49,2026-07-21,2026-09-19,Yes,,Declined,We can't cover the wine on this bill.,Lunch with the Proseware procurement team
+FIN-932,Kai Tanaka,Training,697.37,2026-09-01,2026-09-12,Yes,,Approved,,"Leadership workshop, two days"
+FIN-933,Quinn Harper,Training,866.7,2026-09-13,2026-10-04,Yes,,Approved,,Data analysis certification
+FIN-934,Taylor Okafor,Training,499.67,2026-07-11,2026-08-30,Yes,,Approved,,"Leadership workshop, two days"
+FIN-935,Kai Tanaka,Lodging,869.52,2026-08-03,2026-08-09,No,,Declined,Please attach the receipt and resubmit.,"Hotel for the Tailspin quarterly review, 1 nights"
+FIN-936,Kai Tanaka,Training,1352.88,2026-09-14,2026-09-23,Yes,PA-6872,Approved,,Cloud architecture course
+FIN-937,Reese Romero,Training,1013.92,2026-05-21,2026-07-07,No,,Declined,No receipt attached. No PA reference on a training request this size.,"Leadership workshop, two days"
+FIN-938,Jordan Lee,Home office equipment,106.15,2026-10-13,2026-10-31,Yes,,Approved,,Standing desk converter
+FIN-939,Jordan Lee,Training,607.34,2026-10-12,2026-10-29,Yes,,Approved,,Data analysis certification
+FIN-940,Reese Romero,Training,862.14,2026-11-05,2026-11-09,Yes,,Approved,,Cloud architecture course
+FIN-941,Rowan Silva,Client meals,48.82,2026-10-01,2026-10-05,Yes,,Approved,,Lunch with the Northwind procurement team
+FIN-942,Tomas Herrera,Lodging,636.33,2026-10-12,2026-10-14,Yes,,Approved,,"Hotel, 2 nights, Fabrikam onsite workshop"
+FIN-943,Drew Novak,Home office equipment,53.02,2026-08-04,2026-08-28,Yes,,Approved,,External monitor for home office
+FIN-944,Reese Romero,Lodging,670.26,2026-09-03,2026-09-05,Yes,,Approved,,"Hotel for the Litware quarterly review, 4 nights"
+FIN-945,Dakota Mensah,Airfare,475.33,2026-03-27,2026-07-04,Yes,,Declined,Too late: outside the 60-day submission window.,Flights for the Adatum onsite
+FIN-946,Lena Fischer,Training,1234.47,2026-10-10,2026-10-28,Yes,PA-8537,Approved,,Data analysis certification
+FIN-947,Rowan Silva,Client meals,202.87,2026-07-24,2026-08-24,Yes,,Approved,,Lunch with the Tailspin procurement team
+FIN-948,Noor Rahman,Airfare,351.15,2026-07-03,2026-07-25,Yes,,Approved,,Return flight to the Litware office
+FIN-949,Quinn Harper,Airfare,1249.69,2026-07-09,2026-08-25,Yes,,Declined,Declined: $1249.69 is above the $900 cap for airfare.,Return flight to the Tailspin office
+FIN-950,Sasha Ivanova,Airfare,594.73,2026-08-14,2026-08-25,No,,Declined,Receipt needed for anything over $25.,Flights for the Contoso onsite
+FIN-951,Skyler Haddad,Training,845.61,2026-10-22,2026-11-10,Yes,,Approved,,Conference ticket: Litware summit
+FIN-952,Sasha Ivanova,Airfare,998.96,2026-06-02,2026-07-01,Yes,,Declined,Over the airfare limit of $900. Economy only under the travel policy.,"Flights for the Tailspin onsite, business class"
+FIN-953,Dakota Mensah,Software,61.49,2026-07-28,2026-08-12,Yes,,Approved,,PDF editor licence
+FIN-954,Jamie Rossi,Client meals,209.04,2026-07-08,2026-10-16,Yes,,Declined,Alcohol isn't reimbursable.,"Working dinner with Litware stakeholders, including wine for the table"
+FIN-955,Sam Patel,Training,2183.3,2026-07-30,2026-08-31,Yes,,Declined,Over the training limit of $2000.,"Leadership workshop, two days"
+FIN-956,Alex Kim,Lodging,199.21,2026-06-08,2026-07-21,No,,Declined,No receipt attached.,"Hotel, 1 nights, Contoso onsite workshop"
+FIN-957,Riley Chen,Software,53.22,2026-08-29,2026-10-11,Yes,,Approved,,Annual diagram tool licence
+FIN-958,Jamie Rossi,Client meals,643.96,2026-09-24,2026-10-19,Yes,,Declined,Over the client meals limit of $500.,Lunch with the Adatum procurement team
+FIN-959,Drew Novak,Software,289.28,2026-10-12,2026-11-12,Yes,,Declined,Exceeds policy maximum for this category.,PDF editor licence
+FIN-960,Sam Patel,Lodging,572.69,2026-10-30,2026-11-16,Yes,,Approved,,"Hotel for the Litware quarterly review, 1 nights"
+FIN-961,Casey Nguyen,Client meals,399.93,2026-09-24,2026-10-04,Yes,,Approved,,Lunch with the Northwind procurement team
+FIN-962,Tomas Herrera,Home office equipment,282.42,2026-06-22,2026-07-19,Yes,,Approved,,Ergonomic chair
+FIN-963,Hayden Cole,Airfare,586.44,2026-09-27,2026-10-13,Yes,,Approved,,Flights for the Contoso onsite
+FIN-964,Parker Moreau,Client meals,669.17,2026-09-07,2026-09-21,Yes,,Declined,Declined: $669.17 is above the $500 cap for client meals.,Lunch with the Northwind procurement team
+FIN-965,Kai Tanaka,Client meals,473.31,2026-09-15,2026-10-06,No,,Declined,No receipt attached.,Lunch with the Wingtip procurement team
+FIN-966,Sasha Ivanova,Software,32.07,2026-10-27,2026-11-05,Yes,,Approved,,Annual diagram tool licence
+FIN-967,Morgan Diaz,Client meals,339.23,2026-10-15,2026-11-04,Yes,,Approved,,Working dinner with Contoso stakeholders
+FIN-968,Rowan Silva,Home office equipment,51.51,2026-10-13,2026-10-17,Yes,,Approved,,Webcam and microphone
+FIN-969,Alex Kim,Training,1924.47,2026-05-25,2026-07-05,Yes,PA-9145,Approved,,Cloud architecture course
+FIN-970,Drew Novak,Client meals,240.82,2026-06-25,2026-08-07,No,,Approved,,"Client dinner, Fabrikam account kickoff"
+FIN-971,Reese Romero,Software,91.2,2026-07-15,2026-08-29,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-972,Taylor Okafor,Airfare,1120.33,2026-09-04,2026-10-12,Yes,,Declined,Declined: $1120.33 is above the $900 cap for airfare.,Flights for the Northwind onsite
+FIN-973,Morgan Diaz,Lodging,1052.08,2026-06-21,2026-07-02,Yes,,Approved,,"Hotel, 1 nights, Northwind onsite workshop"
+FIN-974,Drew Novak,Lodging,520.89,2026-07-23,2026-09-11,Yes,,Approved,,"Hotel, 1 nights, Northwind onsite workshop"
+FIN-975,Sasha Ivanova,Client meals,232.69,2026-07-23,2026-09-18,No,,Declined,No receipt attached.,"Dinner with Litware to review the renewal, including wine for the table"
+FIN-976,Jordan Lee,Client meals,415.58,2026-08-04,2026-08-31,Yes,,Approved,,Working dinner with Litware stakeholders
+FIN-977,Lena Fischer,Home office equipment,281.99,2026-07-17,2026-08-18,Yes,,Approved,,Webcam and microphone
+FIN-978,Jamie Rossi,Software,89.04,2026-10-18,2026-10-28,Yes,,Approved,,PDF editor licence
+FIN-979,Kai Tanaka,Home office equipment,479.06,2026-07-28,2026-10-25,Yes,,Declined,Too high for home office equipment under current policy. Too late: outside the 60-day submission window.,Docking station and cables
+FIN-980,Riley Chen,Training,2287.82,2026-05-28,2026-07-21,Yes,,Declined,Too high for training under current policy. Missing pre-approval for this course.,Conference ticket: Contoso summit
+FIN-981,Rowan Silva,Software,299.29,2026-08-22,2026-08-31,Yes,,Declined,Over the software limit of $200.,Password manager team seat
+FIN-982,Alex Kim,Airfare,221.72,2026-09-20,2026-10-01,Yes,,Approved,,Return flight to the Tailspin office
+FIN-983,Sam Patel,Home office equipment,213.61,2026-10-20,2026-11-09,Yes,,Approved,,Ergonomic chair
+FIN-984,Noor Rahman,Client meals,254.17,2026-08-22,2026-09-04,Yes,,Approved,,Dinner with Tailspin to review the renewal
+FIN-985,Kai Tanaka,Client meals,85.49,2026-07-08,2026-07-28,Yes,,Approved,,"Client dinner, Proseware account kickoff"
+FIN-986,Hayden Cole,Client meals,241.96,2026-05-18,2026-07-19,Yes,,Declined,Past the submission deadline.,Lunch with the Fabrikam procurement team
+FIN-987,Jamie Rossi,Airfare,691.2,2026-09-22,2026-11-02,Yes,,Declined,Policy covers economy seats only.,"Flights for the Northwind onsite, upgraded seat"
+FIN-988,Parker Moreau,Client meals,110.27,2026-07-08,2026-07-31,No,,Declined,Receipt needed for anything over $25.,Dinner with Fabrikam to review the renewal
+FIN-989,Lena Fischer,Training,545.89,2026-10-10,2026-10-15,Yes,,Approved,,Cloud architecture course
+FIN-990,Tomas Herrera,Home office equipment,276.36,2026-06-03,2026-07-04,Yes,,Approved,,Ergonomic chair
+FIN-991,Jamie Rossi,Client meals,510.96,2026-10-08,2026-10-20,Yes,,Declined,Over the client meals limit of $500.,Lunch with the Contoso procurement team
+FIN-992,Riley Chen,Home office equipment,197.7,2026-10-29,2026-11-19,Yes,,Approved,,Ergonomic chair
+FIN-993,Parker Moreau,Client meals,189.62,2026-09-04,2026-10-01,Yes,,Approved,,Dinner with Proseware to review the renewal
+FIN-994,Tomas Herrera,Client meals,445.32,2026-09-27,2026-10-06,Yes,,Approved,,Lunch with the Contoso procurement team
+FIN-995,Parker Moreau,Client meals,275.95,2026-10-16,2026-11-12,Yes,,Approved,,Working dinner with Proseware stakeholders
+FIN-996,Quinn Harper,Training,1027.83,2026-09-02,2026-09-16,Yes,PA-7666,Approved,,Conference ticket: Contoso summit
+FIN-997,Morgan Diaz,Software,193.97,2026-10-07,2026-11-05,Yes,,Approved,,PDF editor licence
+FIN-998,Reese Romero,Home office equipment,435.06,2026-09-07,2026-10-05,Yes,,Declined,Exceeds policy maximum for this category.,Standing desk converter
+FIN-999,Jamie Rossi,Client meals,509.84,2026-05-25,2026-07-18,Yes,,Declined,Over the client meals limit of $500.,Dinner with Proseware to review the renewal
+FIN-1000,Casey Nguyen,Client meals,381.38,2026-05-24,2026-07-02,Yes,,Declined,Alcohol isn't reimbursable.,"Lunch with the Litware procurement team, bar tab included"
+FIN-1001,Tomas Herrera,Airfare,608.28,2026-08-15,2026-09-26,Yes,,Approved,,Flights for the Northwind onsite
+FIN-1002,Avery Brooks,Airfare,291.96,2026-07-18,2026-08-20,No,,Declined,Receipt needed for anything over $25.,Return flight to the Litware office
+FIN-1003,Noor Rahman,Client meals,88.45,2026-07-14,2026-08-10,Yes,,Approved,,Lunch with the Northwind procurement team
+FIN-1004,Reese Romero,Client meals,402.1,2026-08-16,2026-08-21,Yes,,Approved,,Dinner with Litware to review the renewal
+FIN-1005,Sasha Ivanova,Training,1351.43,2026-08-31,2026-09-25,Yes,,Declined,No PA reference on a training request this size.,Conference ticket: Fabrikam summit
+FIN-1006,Sasha Ivanova,Lodging,1118.45,2026-07-20,2026-07-29,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-1007,Drew Novak,Client meals,196.33,2026-10-12,2026-10-28,Yes,,Approved,,Working dinner with Litware stakeholders
+FIN-1008,Hayden Cole,Client meals,974.34,2026-08-25,2026-10-09,Yes,,Declined,Over the client meals limit of $500.,Lunch with the Adatum procurement team
+FIN-1009,Riley Chen,Client meals,623.2,2026-07-10,2026-08-21,Yes,,Declined,Exceeds policy maximum for this category.,Dinner with Northwind to review the renewal
+FIN-1010,Skyler Haddad,Client meals,287.21,2026-08-24,2026-09-01,Yes,,Approved,,"Client dinner, Fabrikam account kickoff"
+FIN-1011,Sam Patel,Training,829.77,2026-06-14,2026-07-01,Yes,,Approved,,"Leadership workshop, two days"
+FIN-1012,Noor Rahman,Home office equipment,538.06,2026-08-28,2026-10-12,Yes,,Declined,Over the home office equipment limit of $300.,Standing desk converter
+FIN-1013,Emerson Park,Home office equipment,141.91,2026-06-23,2026-07-13,Yes,,Approved,,Webcam and microphone
+FIN-1014,Skyler Haddad,Client meals,600.38,2026-08-16,2026-11-08,Yes,,Declined,Over the client meals limit of $500. Past the submission deadline.,Lunch with the Adatum procurement team
+FIN-1015,Emerson Park,Lodging,742.32,2026-09-12,2026-09-17,Yes,,Approved,,"Hotel, 3 nights, Adatum onsite workshop"
+FIN-1016,Hayden Cole,Client meals,376.2,2026-08-29,2026-09-20,Yes,,Declined,Bar charges are outside policy.,"Dinner with Wingtip to review the renewal, bar tab included"
+FIN-1017,Avery Brooks,Airfare,539.06,2026-07-01,2026-08-01,Yes,,Approved,,Flight to the Fabrikam customer summit
+FIN-1018,Alex Kim,Training,1170.79,2026-07-13,2026-07-19,Yes,PA-8950,Approved,,Cloud architecture course
+FIN-1019,Dakota Mensah,Client meals,473.53,2026-07-27,2026-07-29,Yes,,Declined,Alcohol isn't reimbursable.,"Working dinner with Northwind stakeholders, including wine for the table"
+FIN-1020,Skyler Haddad,Home office equipment,154.93,2026-07-19,2026-08-19,Yes,,Approved,,Standing desk converter
+FIN-1021,Jamie Rossi,Client meals,554.59,2026-06-05,2026-07-12,Yes,,Declined,Too high for client meals under current policy.,"Client dinner, Adatum account kickoff"
+FIN-1022,Emerson Park,Training,549.91,2026-07-18,2026-09-01,Yes,PA-3302,Approved,,"Leadership workshop, two days"
+FIN-1023,Emerson Park,Airfare,764.63,2026-09-01,2026-09-05,Yes,,Approved,,Flight to the Tailspin customer summit
+FIN-1024,Drew Novak,Software,41.92,2026-09-20,2026-10-29,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-1025,Sam Patel,Airfare,649.89,2026-06-11,2026-07-19,Yes,,Approved,,Flights for the Northwind onsite
+FIN-1026,Elliot Brandt,Home office equipment,30.62,2026-11-07,2026-11-21,No,,Declined,Please attach the receipt and resubmit.,Ergonomic chair
+FIN-1027,Sam Patel,Software,335.57,2026-07-13,2026-08-14,No,,Declined,Too high for software under current policy. Receipt needed for anything over $25.,Password manager team seat
+FIN-1028,Hayden Cole,Client meals,228.39,2026-06-18,2026-07-13,Yes,,Approved,,"Client dinner, Fabrikam account kickoff"
+FIN-1029,Parker Moreau,Lodging,756.01,2026-07-18,2026-08-27,Yes,,Approved,,"Hotel, 4 nights, Litware onsite workshop"
+FIN-1030,Avery Brooks,Training,2099.33,2026-10-03,2026-10-04,Yes,PA-2036,Declined,Too high for training under current policy.,"Leadership workshop, two days"
+FIN-1031,Drew Novak,Software,17.98,2026-11-15,2026-11-22,Yes,,Approved,,Annual diagram tool licence
+FIN-1032,Riley Chen,Client meals,55.97,2026-10-22,2026-11-03,Yes,,Approved,,"Client dinner, Litware account kickoff"
+FIN-1033,Morgan Diaz,Client meals,82.32,2026-09-04,2026-10-19,No,,Declined,Please attach the receipt and resubmit.,Dinner with Litware to review the renewal
+FIN-1034,Taylor Okafor,Airfare,245.54,2026-09-25,2026-10-02,Yes,,Approved,,Flights for the Tailspin onsite
+FIN-1035,Elliot Brandt,Software,151.44,2026-06-11,2026-07-21,Yes,,Approved,,Annual diagram tool licence
+FIN-1036,Parker Moreau,Home office equipment,135.21,2026-08-22,2026-09-06,Yes,,Approved,,Docking station and cables
+FIN-1037,Reese Romero,Client meals,186.46,2026-07-29,2026-10-24,Yes,,Declined,Submitted 87 days after the expense; the window is 60 days.,"Client dinner, Fabrikam account kickoff"
+FIN-1038,Rowan Silva,Lodging,200.76,2026-09-09,2026-10-06,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-1039,Avery Brooks,Home office equipment,62.83,2026-08-02,2026-08-12,Yes,,Approved,,Docking station and cables
+FIN-1040,Riley Chen,Lodging,878.83,2026-05-12,2026-07-03,Yes,,Approved,,"Hotel, 1 nights, Northwind onsite workshop"
+FIN-1041,Emerson Park,Airfare,683.69,2026-10-04,2026-11-18,Yes,,Approved,,Return flight to the Proseware office
+FIN-1042,Riley Chen,Airfare,737.92,2026-08-30,2026-10-05,Yes,,Approved,,Return flight to the Tailspin office
+FIN-1043,Jordan Lee,Home office equipment,117.42,2026-09-30,2026-11-14,Yes,,Declined,This looks like a personal purchase.,Webcam and microphone
+FIN-1044,Skyler Haddad,Airfare,579.56,2026-06-11,2026-07-18,Yes,,Approved,,Return flight to the Wingtip office
+FIN-1045,Sasha Ivanova,Home office equipment,307.03,2026-07-17,2026-08-25,Yes,,Declined,Exceeds policy maximum for this category.,External monitor for home office
+FIN-1046,Tomas Herrera,Home office equipment,413.75,2026-07-23,2026-09-02,Yes,,Declined,Over the home office equipment limit of $300.,Standing desk converter
+FIN-1047,Sam Patel,Software,180.83,2026-08-25,2026-09-03,Yes,,Approved,,Annual diagram tool licence
+FIN-1048,Skyler Haddad,Airfare,572.18,2026-05-26,2026-07-08,Yes,,Approved,,Flights for the Tailspin onsite
+FIN-1049,Morgan Diaz,Software,160.42,2026-06-15,2026-07-20,Yes,,Declined,Outside policy.,PDF editor licence
+FIN-1050,Jamie Rossi,Home office equipment,283.79,2026-07-08,2026-08-08,Yes,,Approved,,Ergonomic chair
+FIN-1051,Avery Brooks,Client meals,324.11,2026-08-29,2026-09-02,Yes,,Approved,,Dinner with Northwind to review the renewal
+FIN-1052,Riley Chen,Client meals,831.28,2026-09-28,2026-11-06,Yes,,Declined,Over the client meals limit of $500.,Lunch with the Contoso procurement team
+FIN-1053,Sasha Ivanova,Lodging,559.84,2026-07-04,2026-07-12,Yes,,Approved,,Lodging during Northwind implementation week
+FIN-1054,Elliot Brandt,Home office equipment,634.73,2026-08-01,2026-08-06,Yes,,Declined,Over the home office equipment limit of $300.,Standing desk converter
+FIN-1055,Drew Novak,Lodging,442.62,2026-06-11,2026-08-09,Yes,,Approved,,"Hotel for the Tailspin quarterly review, 4 nights"
+FIN-1056,Kai Tanaka,Airfare,715.08,2026-09-09,2026-10-16,Yes,,Approved,,Flight to the Adatum customer summit
+FIN-1057,Avery Brooks,Airfare,398.4,2026-08-28,2026-09-04,Yes,,Approved,,Flights for the Northwind onsite
+FIN-1058,Parker Moreau,Client meals,479.16,2026-08-26,2026-08-31,Yes,,Declined,Alcohol isn't reimbursable.,"Dinner with Tailspin to review the renewal, including wine for the table"
+FIN-1059,Kai Tanaka,Software,394.96,2026-06-29,2026-08-21,Yes,,Declined,Exceeds policy maximum for this category.,Password manager team seat
+FIN-1060,Hayden Cole,Client meals,543.33,2026-06-19,2026-09-09,Yes,,Declined,Too high for client meals under current policy. Past the submission deadline.,"Client dinner, Fabrikam account kickoff"
+FIN-1061,Dakota Mensah,Training,1035.8,2026-07-07,2026-08-07,Yes,,Approved,,Conference ticket: Fabrikam summit
+FIN-1062,Taylor Okafor,Lodging,625.81,2026-09-17,2026-10-11,Yes,,Approved,,"Hotel for the Litware quarterly review, 3 nights"
+FIN-1063,Quinn Harper,Client meals,181.28,2026-06-19,2026-08-16,Yes,,Declined,Bar charges are outside policy.,"Client dinner, Wingtip account kickoff, bar tab included"
+FIN-1064,Kai Tanaka,Client meals,752.78,2026-11-11,2026-11-17,Yes,,Declined,Over the client meals limit of $500.,"Client dinner, Wingtip account kickoff"
+FIN-1065,Sam Patel,Client meals,711.87,2026-08-09,2026-10-26,Yes,,Declined,Too late: outside the 60-day submission window.,Working dinner with Fabrikam stakeholders
+FIN-1066,Noor Rahman,Lodging,1498.93,2026-10-22,2026-11-02,Yes,,Declined,Too high for lodging under current policy.,Lodging during Northwind implementation week
+FIN-1067,Jamie Rossi,Lodging,457.34,2026-07-09,2026-08-13,Yes,,Approved,,"Hotel, 1 nights, Proseware onsite workshop"
+FIN-1068,Jamie Rossi,Home office equipment,171.8,2026-11-06,2026-11-27,Yes,,Approved,,Ergonomic chair
+FIN-1069,Noor Rahman,Lodging,742.56,2026-10-10,2026-10-15,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-1070,Alex Kim,Home office equipment,246.25,2026-10-28,2026-11-15,No,,Declined,Please attach the receipt and resubmit.,Standing desk converter
+FIN-1071,Riley Chen,Client meals,521.49,2026-07-04,2026-07-07,Yes,,Declined,Declined: $521.49 is above the $500 cap for client meals.,"Client dinner, Wingtip account kickoff"
+FIN-1072,Morgan Diaz,Lodging,1608.62,2026-09-02,2026-09-24,Yes,,Declined,Declined: $1608.62 is above the $1200 cap for lodging.,"Hotel for the Litware quarterly review, 1 nights"
+FIN-1073,Skyler Haddad,Client meals,397.43,2026-08-25,2026-09-01,Yes,,Declined,We can't cover the wine on this bill.,"Dinner with Tailspin to review the renewal, including wine for the table"
+FIN-1074,Sam Patel,Home office equipment,192.76,2026-05-25,2026-07-07,Yes,,Approved,,Ergonomic chair
+FIN-1075,Avery Brooks,Client meals,186.36,2026-04-08,2026-07-15,Yes,,Declined,Too late: outside the 60-day submission window.,Lunch with the Contoso procurement team
+FIN-1076,Jordan Lee,Training,353.55,2026-11-11,2026-11-17,Yes,,Approved,,"Leadership workshop, two days"
+FIN-1077,Sasha Ivanova,Training,687.36,2026-09-07,2026-10-06,Yes,,Approved,,Cloud architecture course
+FIN-1078,Sam Patel,Home office equipment,287.48,2026-10-09,2026-11-19,Yes,,Approved,,Docking station and cables
+FIN-1079,Emerson Park,Training,1241.39,2026-10-29,2026-11-27,Yes,,Approved,,"Leadership workshop, two days"
+FIN-1080,Sasha Ivanova,Client meals,506.89,2026-08-17,2026-09-06,Yes,,Declined,Over the client meals limit of $500.,Dinner with Fabrikam to review the renewal
+FIN-1081,Dakota Mensah,Home office equipment,215.73,2026-08-11,2026-08-13,Yes,,Approved,,Ergonomic chair
+FIN-1082,Sam Patel,Lodging,407.54,2026-08-15,2026-09-15,Yes,,Approved,,"Hotel for the Contoso quarterly review, 4 nights"
+FIN-1083,Morgan Diaz,Client meals,223.21,2026-09-06,2026-10-27,Yes,,Approved,,"Dinner with Contoso to review the renewal, including wine for the table"
+FIN-1084,Avery Brooks,Airfare,162.85,2026-05-05,2026-07-14,Yes,,Declined,Submitted 70 days after the expense; the window is 60 days.,Flights for the Litware onsite
+FIN-1085,Tomas Herrera,Client meals,121.5,2026-07-16,2026-08-03,Yes,,Approved,,Dinner with Adatum to review the renewal
+FIN-1086,Riley Chen,Lodging,1086.92,2026-09-15,2026-10-04,Yes,,Approved,,Lodging during Tailspin implementation week
+FIN-1087,Riley Chen,Training,1219.33,2026-09-10,2026-11-07,Yes,,Declined,No PA reference on a training request this size.,"Leadership workshop, two days"
+FIN-1088,Casey Nguyen,Client meals,660.63,2026-07-19,2026-08-16,Yes,,Declined,Exceeds policy maximum for this category.,Working dinner with Fabrikam stakeholders
+FIN-1089,Dakota Mensah,Client meals,421.54,2026-07-08,2026-08-23,Yes,,Approved,,Lunch with the Litware procurement team
+FIN-1090,Kai Tanaka,Home office equipment,77.17,2026-10-04,2026-10-11,Yes,,Approved,,Standing desk converter
+FIN-1091,Taylor Okafor,Lodging,512.49,2026-08-20,2026-09-17,Yes,,Approved,,"Hotel for the Fabrikam quarterly review, 3 nights"
+FIN-1092,Reese Romero,Training,1367.33,2026-07-28,2026-08-03,Yes,PA-6754,Approved,,Cloud architecture course
+FIN-1093,Sasha Ivanova,Client meals,582.71,2026-09-19,2026-11-07,No,,Approved,,"Client dinner, Proseware account kickoff"
+FIN-1094,Sam Patel,Training,393.96,2026-05-29,2026-09-04,Yes,,Declined,Past the submission deadline.,Conference ticket: Tailspin summit
+FIN-1095,Kai Tanaka,Training,1111.31,2026-11-03,2026-11-17,Yes,PA-3148,Declined,Please resubmit with more detail.,Data analysis certification
+FIN-1096,Quinn Harper,Home office equipment,121.36,2026-08-24,2026-09-18,Yes,,Approved,,External monitor for home office
+FIN-1097,Dakota Mensah,Training,1606.7,2026-09-20,2026-10-14,Yes,PA-1681,Approved,,Data analysis certification
+FIN-1098,Rowan Silva,Client meals,377.74,2026-06-07,2026-07-23,Yes,,Declined,We can't cover the wine on this bill.,Lunch with the Adatum procurement team
+FIN-1099,Lena Fischer,Software,127.13,2026-08-11,2026-09-01,Yes,,Approved,,"Screen recording tool, 12 months"
+FIN-1100,Emerson Park,Home office equipment,228.8,2026-06-29,2026-07-31,Yes,,Approved,,Ergonomic chair
+FIN-1101,Kai Tanaka,Client meals,927.53,2026-09-19,2026-10-21,Yes,,Approved,,"Client dinner, Fabrikam account kickoff (resubmitted)"
+FIN-1102,Quinn Harper,Client meals,591.3,2026-08-25,2026-09-16,Yes,,Approved,,Dinner with Proseware to review the renewal (resubmitted)
+FIN-1103,Dakota Mensah,Lodging,738.65,2026-08-30,2026-10-07,Yes,,Approved,,Lodging during Wingtip implementation week (resubmitted)
+FIN-1104,Drew Novak,Home office equipment,284.46,2026-08-06,2026-08-17,Yes,,Approved,,Webcam and microphone (resubmitted)
+FIN-1105,Casey Nguyen,Home office equipment,343.46,2026-10-29,2026-11-22,Yes,,Approved,,Docking station and cables (resubmitted)
+FIN-1106,Morgan Diaz,Training,349.41,2026-09-18,2026-10-10,Yes,PA-8904,Approved,,Conference ticket: Contoso summit (resubmitted)
+FIN-1107,Parker Moreau,Software,39.7,2026-06-13,2026-09-21,Yes,,Approved,,"Screen recording tool, 12 months (resubmitted)"
+FIN-1108,Alex Kim,Client meals,228.29,2026-08-28,2026-10-09,Yes,,Approved,,"Dinner with Contoso to review the renewal, including wine for the table (resubmitted)"
+FIN-1109,Hayden Cole,Client meals,974.34,2026-08-25,2026-10-17,Yes,,Approved,,Lunch with the Adatum procurement team (resubmitted)
+FIN-1110,Alex Kim,Client meals,1073.03,2026-08-01,2026-08-25,Yes,,Approved,,Dinner with Adatum to review the renewal (resubmitted)
+FIN-1111,Kai Tanaka,Client meals,609.41,2026-05-31,2026-09-29,Yes,,Approved,,Dinner with Litware to review the renewal (resubmitted)
+FIN-1112,Dakota Mensah,Client meals,473.53,2026-07-27,2026-08-07,Yes,,Approved,,"Working dinner with Northwind stakeholders, including wine for the table (resubmitted)"
+FIN-1113,Sasha Ivanova,Airfare,594.73,2026-08-14,2026-08-31,Yes,,Approved,,Flights for the Contoso onsite (resubmitted)
+FIN-1114,Jamie Rossi,Client meals,902.94,2026-07-15,2026-09-16,Yes,,Approved,,"Client dinner, Northwind account kickoff (resubmitted)"
+FIN-1115,Lena Fischer,Software,260.31,2026-05-25,2026-09-02,Yes,,Approved,,PDF editor licence (resubmitted)
+FIN-1116,Jamie Rossi,Training,1335.56,2026-09-27,2026-10-05,Yes,PA-2052,Approved,,"Leadership workshop, two days (resubmitted)"
+FIN-1117,Parker Moreau,Client meals,669.17,2026-09-07,2026-09-24,Yes,,Approved,,Lunch with the Northwind procurement team (resubmitted)
+FIN-1118,Quinn Harper,Client meals,738.58,2026-06-27,2026-07-14,Yes,,Approved,,Lunch with the Tailspin procurement team (resubmitted)
+FIN-1119,Kai Tanaka,Client meals,49,2026-07-21,2026-09-29,Yes,,Approved,,Lunch with the Proseware procurement team (resubmitted)
+FIN-1120,Noor Rahman,Home office equipment,591.03,2026-07-15,2026-07-30,Yes,,Approved,,Webcam and microphone (resubmitted)
+FIN-1121,Dakota Mensah,Training,1423.9,2026-08-25,2026-09-25,Yes,PA-7274,Approved,,"Leadership workshop, two days (resubmitted)"
+FIN-1122,Noor Rahman,Client meals,409.15,2026-09-25,2026-10-21,Yes,,Approved,,"Client dinner, Fabrikam account kickoff, including wine for the table (resubmitted)"
+FIN-1123,Emerson Park,Training,1263.23,2026-08-11,2026-11-24,Yes,PA-7140,Approved,,Cloud architecture course (resubmitted)
+FIN-1124,Parker Moreau,Lodging,443.6,2026-06-10,2026-09-11,Yes,,Approved,,Lodging during Tailspin implementation week (resubmitted)
+FIN-1125,Jamie Rossi,Client meals,562.76,2026-11-10,2026-11-19,Yes,,Approved,,"Working dinner with Northwind stakeholders, including wine for the table (resubmitted)"
+FIN-1126,Elliot Brandt,Client meals,640,2026-10-24,2026-11-03,Yes,,Declined,Declined: $640.00 is above the $500 cap for client meals.,Dinner with Litware to review the renewal
+FIN-1127,Jordan Lee,Software,120,2026-08-28,2026-11-10,Yes,,Declined,Past the submission deadline.,Annual diagram tool licence
+FIN-1128,Riley Chen,Home office equipment,410,2026-10-15,2026-10-20,Yes,,Declined,Declined: $410.00 is above the $300 cap for home office equipment.,Docking station and cables
+FIN-1129,Avery Brooks,Training,1320,2026-09-24,2026-10-02,Yes,,Declined,Missing pre-approval for this course.,Conference ticket: Adatum summit
+FIN-1130,Parker Moreau,Client meals,820,2026-11-06,2026-11-12,No,,Declined,Declined: $820.00 is above the $500 cap for client meals. No receipt attached.,Lunch with the Wingtip procurement team
+FIN-1131,Tomas Herrera,Lodging,760,2026-11-10,2026-11-14,Yes,,Declined,No receipt attached.,"Hotel for the Adatum quarterly review, 3 nights"
+FIN-1132,Jordan Lee,Client meals,310,2026-11-15,2026-11-18,Yes,,Declined,Alcohol isn't reimbursable.,"Dinner with Wingtip to review the renewal, bar tab included"
+FIN-1133,Tomas Herrera,Software,650,2026-10-24,2026-11-02,Yes,,Declined,Too high for software under current policy.,"Screen recording tool, 12 months"
+FIN-1134,Lena Fischer,Airfare,1180,2026-10-25,2026-11-06,Yes,,Declined,Exceeds policy maximum for this category.,Flight to the Contoso customer summit

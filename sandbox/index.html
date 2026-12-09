@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sandbox: run Overturned's engine on a desk of refusals</title>
+  <meta name="description" content="Run Overturned's re-decision engine on the sample desk or your own CSV file. Everything runs in this browser." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a1a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2318bc42' stroke-width='5'/%3E%3C/svg%3E" />
+  <script>try{var t=localStorage.getItem('ot-theme');if(t)document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')}catch(e){document.documentElement.classList.add('js')}</script>
+  <script type="module" crossorigin src="../assets/sandbox-CBLBsOak.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/common-CI8kew5Y.js">
+  <link rel="modulepreload" crossorigin href="../assets/figures-gBeWYK-k.js">
+  <link rel="stylesheet" crossorigin href="../assets/pages-CURWnXEx.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="bar-mark" href="../" aria-label="Overturned, home"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="11" fill="none" stroke="var(--accent)" stroke-width="5"/></svg></a>
+  <nav class="bar-links" aria-label="Site">
+    <a href="../#how">How it works</a>
+    <a href="../sandbox/" aria-current="page">Sandbox</a>
+    <a href="../developers/">Developers</a>
+    <a href="../method/">Method</a>
+    <button class="bar-theme" type="button" data-theme-toggle aria-pressed="false">Dark</button>
+  </nav>
+  <a class="bar-action" href="../sandbox/">Try the sandbox</a>
+</header>
+<main id="main">
+  <section class="mast mast-tight" aria-labelledby="h1">
+    <p class="mast-side">Your file stays in this browser. Nothing is uploaded, stored or sent anywhere.</p>
+    <div>
+      <h1 id="h1">Sandbox</h1>
+      <p class="stand">Pick a desk, a policy and a rule change. The same engine the Jira app runs sorts every earlier refusal into four lanes, with a reason on each.</p>
+    </div>
+  </section>
+
+
+  <div class="sb">
+    <div class="sb-inputs">
+      <section class="panel" aria-labelledby="h-data">
+        <h2 id="h-data">Data</h2>
+        <fieldset>
+          <legend>Desk</legend>
+          <label class="choice"><input type="radio" name="desk" value="sample" checked /> Sample desk, 1,034 requests</label>
+          <label class="choice"><input type="radio" name="desk" value="quick" /> Quick desk, 240 requests</label>
+          <label class="choice"><input type="radio" name="desk" value="csv" /> Your own CSV file</label>
+        </fieldset>
+        <label class="field" data-csv hidden>
+          <span>CSV file</span>
+          <input type="file" accept=".csv,text/csv" data-file />
+          <small>Columns: key, requester, category, amount, expense_date, submitted, receipt, preapproval_ref, status, decline_note, description. Dates as YYYY-MM-DD; status Approved or Declined.</small>
+        </label>
+        <p class="status" data-desk-status aria-live="polite">Loading the sample desk.</p>
+        <p class="note">Downloads: <a href="../downloads/sample-desk.csv" download>sample desk as CSV</a>, <a href="../downloads/sampleDesk.json" download>as JSON</a>, <a href="../downloads/quickDesk.json" download>quick desk</a>.</p>
+        <details>
+          <summary>First 20 rows</summary>
+          <div class="tbl-wrap" tabindex="0" role="region" aria-label="First 20 rows, scrolls sideways"><table class="tbl" data-preview></table></div>
+        </details>
+      </section>
+
+      <section class="panel" aria-labelledby="h-policy">
+        <h2 id="h-policy">Policy before the change</h2>
+        <div class="grid-2" data-policy></div>
+      </section>
+
+      <section class="panel" aria-labelledby="h-change">
+        <h2 id="h-change">Rule change</h2>
+        <label class="field">
+          <span>Start from a reversal</span>
+          <select data-recorded></select>
+          <small>Each is the recorded answer from the measurement for that approver's note.</small>
+        </label>
+        <p class="note" data-recorded-why></p>
+        <div class="grid-2">
+          <label class="field"><span>Rule</span>
+            <select data-rule>
+              <option value="category_limit">Category limit</option>
+              <option value="receipt_required_over">Receipt needed over</option>
+              <option value="submission_window_days">Submission window, days</option>
+              <option value="training_preapproval_over">Pre-approval reference needed over</option>
+            </select>
+          </label>
+          <label class="field" data-cat-field><span>Category</span><select data-cat></select></label>
+          <label class="field"><span>New value</span><input type="number" min="0" step="1" inputmode="decimal" data-to /></label>
+          <label class="field"><span>Effective from</span><input type="date" data-from /></label>
+          <label class="field"><span>Reversed on</span><input type="date" data-asof /><small>Only requests submitted before this date are re-decided.</small></label>
+          <label class="field"><span>Reversed request</span><input type="text" data-revkey autocomplete="off" /><small>Left out of the batch, as it is already approved.</small></label>
+        </div>
+        <button class="btn btn-accent" type="button" data-run>Re-decide</button>
+      </section>
+    </div>
+
+    <section class="panel panel-ink sb-result" aria-labelledby="h-result">
+      <h2 id="h-result">Result</h2>
+      <p class="status" data-result-status aria-live="polite">The engine runs when the desk has loaded.</p>
+      <div class="lanes" role="tablist" aria-label="Lanes" data-lanes></div>
+      <div class="tbl-wrap result-table" tabindex="0" role="region" aria-label="Requests in the selected lane" data-result-wrap><table class="tbl" data-result></table></div>
+      <div class="copy-row">
+        <button class="btn btn-quiet" type="button" data-dl="csv">Download CSV</button>
+        <button class="btn btn-quiet" type="button" data-dl="json">Download JSON</button>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="foot">
+  <p class="foot-name" aria-hidden="true">Overturned</p>
+  <div class="foot-row">
+    <ul class="foot-places" aria-label="Places">
+      <li><a href="../sandbox/">Try the sandbox</a></li>
+      <li><a href="../developers/">Connect an agent</a></li>
+      <li><a href="../method/">Read the method</a></li>
+    </ul>
+    <div class="foot-cols">
+      <ul aria-label="Pages"><li><a href="../#how">How it works</a></li><li><a href="../#outputs">What it produces</a></li><li><a href="../#measured">Measured results</a></li><li><a href="../method/#privacy">Privacy</a></li></ul>
+      <ul aria-label="Files"><li><a href="../downloads/sampleDesk.json" download>Sample desk</a></li><li><a href="../downloads/truth.json" download>Ground truth</a></li><li><a href="../downloads/test5-results.json" download>Measurement</a></li><li><a href="../downloads/skills/overturned-remediation/SKILL.md" download>Remediation skill</a></li></ul>
+      <ul class="foot-credits" aria-label="Picture credits"><li><a href="https://commons.wikimedia.org/w/index.php?curid=52151160">Accounts Book, Holmes McDougall (4203789636)</a>, Edinburgh City of Print, CC BY 2.0, via Wikimedia Commons, converted to greyscale</li><li><a href="https://commons.wikimedia.org/w/index.php?curid=36137926">Account-book of Thomas Mister</a>, Wellcome Collection, CC BY 4.0, via Wikimedia Commons, converted to greyscale</li><li><a href="https://collections.museumsvictoria.com.au/items/1346931">Receipt Book - The Embassy Cake Shop, 1938</a>, public domain, via Museums Victoria, converted to greyscale</li></ul>
+    </div>
+  </div>
+  <div class="foot-last"><p>An entry to Codegeist 2026. Built on Atlassian Forge. All sample data is constructed.</p><a href="#top">Back to top</a></div>
+</footer>
+</body>
+</html>

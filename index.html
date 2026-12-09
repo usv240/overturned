@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Overturned: when one refusal is reversed, find the others owed the same yes</title>
+  <meta name="description" content="A Jira Service Management app. When an approver reverses one refused expense request, Overturned finds the earlier requests the corrected rule now approves and reopens them after one approval." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a1a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2318bc42' stroke-width='5'/%3E%3C/svg%3E" />
+  <script>try{var t=localStorage.getItem('ot-theme');if(t)document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')}catch(e){document.documentElement.classList.add('js')}</script>
+  <script type="module" crossorigin src="./assets/main-DTjYFax2.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/common-CI8kew5Y.js">
+  <link rel="modulepreload" crossorigin href="./assets/figures-gBeWYK-k.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-DS17giTe.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="bar-mark" href="./" aria-label="Overturned, home"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="11" fill="none" stroke="var(--accent)" stroke-width="5"/></svg></a>
+  <nav class="bar-links" aria-label="Site">
+    <a href="./#how">How it works</a>
+    <a href="./sandbox/">Sandbox</a>
+    <a href="./developers/">Developers</a>
+    <a href="./method/">Method</a>
+    <button class="bar-theme" type="button" data-theme-toggle aria-pressed="false">Dark</button>
+  </nav>
+  <a class="bar-action" href="./sandbox/">Try the sandbox</a>
+</header>
+<main id="main">
+
+  <section class="hero" aria-labelledby="name">
+    <div class="tile tile-name">
+      <h1 id="name" aria-label="Overturned"><span aria-hidden="true">Over</span><span aria-hidden="true">turned</span></h1>
+      <p class="hero-what">A Jira Service Management app for expense desks.</p>
+    </div>
+    <div class="tile tile-pic tile-red shutter" data-shutter>
+      <div class="tile-crop"><article class="ui ui-card" data-ui aria-label="Proposed rule change for FIN-1126">
+  <p class="ui-context">Proposed rule change, from FIN-1126</p>
+  <p class="ui-rule">Client meals limit: $500 to $750</p>
+  <p class="ui-meta">From 1 Sep 2026</p>
+  <p class="ui-sub">Checked by code</p>
+  <ul class="ui-checks"><li class="ok">The old value matches the current policy</li><li class="ok">The reversed request passes under the new rule</li><li class="ok">The effective date is not after the reversal</li></ul>
+  <div class="ui-actions"><span class="ui-btn ui-btn-primary">Confirm rule</span><span class="ui-btn">Not a rule change</span></div>
+</article></div>
+    </div>
+    <div class="tile tile-pic tile-surface">
+      <p class="tile-cap">Now a yes: the first five of 19</p>
+      <div class="tile-crop"><table class="ui ui-lanes" data-ui aria-label="Now a yes, first five">
+  <thead><tr><th scope="col">Request</th><th scope="col">Requester</th><th scope="col" class="num">Amount</th><th scope="col">Why</th></tr></thead>
+  <tbody><tr><td class="key">FIN-213</td><td>Taylor Okafor</td><td class="num">$614.83</td><td class="why">refused because $614.83 is over the $500.00 client meals limit; meets the updated policy</td></tr><tr><td class="key">FIN-283</td><td>Parker Moreau</td><td class="num">$597.17</td><td class="why">refused because $597.17 is over the $500.00 client meals limit; meets the updated policy</td></tr><tr><td class="key">FIN-372</td><td>Taylor Okafor</td><td class="num">$598.22</td><td class="why">refused because $598.22 is over the $500.00 client meals limit; meets the updated policy</td></tr><tr><td class="key">FIN-409</td><td>Kai Tanaka</td><td class="num">$630.21</td><td class="why">refused because $630.21 is over the $500.00 client meals limit; meets the updated policy</td></tr><tr><td class="key">FIN-609</td><td>Noor Rahman</td><td class="num">$723.64</td><td class="why">refused because $723.64 is over the $500.00 client meals limit; meets the updated policy</td></tr></tbody>
+</table></div>
+    </div>
+    <div class="tile-pair">
+      <p class="tile tile-dark">One refusal was reversed. 19 earlier requests got the same no.</p>
+      <p class="tile tile-green">Overturned finds them, shows why each one is now a yes, and reopens them after one approval.</p>
+    </div>
+  </section>
+
+  <section class="how" id="how" aria-labelledby="how-h">
+    <aside class="how-side" aria-label="The reversal in this example">
+      <div class="ui ui-card ui-request" data-ui>
+        <p class="ui-context">FIN-1126, refused, then reversed on 2 Dec 2026</p>
+        <p class="ui-title">Dinner with Litware to review the renewal</p>
+        <p class="ui-meta">Elliot Brandt, Client meals, $640.00</p>
+        <p class="ui-why">Declined: $640.00 is above the $500 cap for client meals.</p>
+      </div>
+      <p class="how-sidenote">Every screen below is the app's own, filled from the sample desk of 1,034 requests.</p>
+    </aside>
+    <div class="how-col">
+      <h2 id="how-h" data-rise><span>How it works</span></h2>
+      <ol class="how-steps">
+        <li class="step" data-rise>
+          <p class="step-say">First, an approver reverses a refusal.</p>
+          <div class="step-call"><div class="ui ui-note" data-ui>
+  <p class="ui-context">FIN-1126: Declined to Approved</p>
+  <p class="ui-label">Comment</p>
+  <p class="ui-input ui-textarea">Reversing this one. The approval checklist still had the old $500 meals limit; the travel policy moved client meals to $750 on 1 September 2026. Approved.</p>
+</div></div>
+          <div class="step-resp"><article class="ui ui-card" data-ui aria-label="Proposed rule change for FIN-1126">
+  <p class="ui-context">Proposed rule change, from FIN-1126</p>
+  <p class="ui-rule">Client meals limit: $500 to $750</p>
+  <p class="ui-meta">From 1 Sep 2026</p>
+  <p class="ui-sub">Checked by code</p>
+  <ul class="ui-checks"><li class="ok">The old value matches the current policy</li><li class="ok">The reversed request passes under the new rule</li><li class="ok">The effective date is not after the reversal</li></ul>
+  <div class="ui-actions"><span class="ui-btn ui-btn-primary">Confirm rule</span><span class="ui-btn">Not a rule change</span></div>
+</article></div>
+        </li>
+        <li class="step" data-rise>
+          <p class="step-say">Then a person confirms the rule.</p>
+          <div class="step-call"><span class="ui-btn ui-btn-primary ui-btn-lg" data-ui>Confirm rule</span></div>
+          <div class="step-resp"><div class="ui ui-counts" data-ui aria-label="Lanes after confirming">
+  <p class="ui-count lane-owed"><span class="ui-count-n">19</span> Now a yes</p>
+  <p class="ui-count lane-held"><span class="ui-count-n">4</span> Needs a person</p>
+  <p class="ui-count lane-not"><span class="ui-count-n">375</span> Not owed</p>
+</div></div>
+        </li>
+        <li class="step step-last" data-rise>
+          <p class="step-say">Then one approval reopens them.</p>
+          <div class="step-call"><div class="ui ui-approve" data-ui><span class="ui-btn ui-btn-primary ui-btn-lg">Approve and reopen 19 requests</span><span class="ui-meta">$12,117.30 in total</span></div></div>
+          <div class="step-resp step-wide"><article class="ui ui-sheet ui-sheet-narrow" data-ui aria-label="Portal message to Taylor Okafor">
+  <p class="ui-context">Help center, request FIN-213</p>
+  <h3 class="ui-title">Dinner with Northwind to review the renewal</h3>
+  <p class="ui-meta">Client meals, $614.83, submitted 24 Oct 2026</p>
+  <p class="ui-status">Status: Reopened</p>
+  <div class="ui-comment"><p class="ui-from">Finance team</p><p>Your request FIN-213 has been reopened under the updated policy: Client meals limit: $500 to $750, effective 1 September 2026. The finance team will complete it. You do not need to do anything.</p></div>
+</article></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="outputs" id="outputs" aria-labelledby="out-h">
+    <div class="out-index" data-rise>
+      <h2 id="out-h">What it produces</h2>
+      <div class="pick">
+        <label for="reversal">Reversal</label>
+        <select id="reversal" data-reversal>
+          <option value="S1">Client meals limit raised</option>
+          <option value="S2">Longer submission window</option>
+          <option value="S3">Home office cap, no figure given</option>
+          <option value="S4">Training pre-approval threshold</option>
+          <option value="S5">One-off CFO exception</option>
+          <option value="S6">Receipt was attached all along</option>
+          <option value="S7">Wine allowed with clients</option>
+          <option value="S8">Filed under Software, was Training</option>
+          <option value="S9">Approved after a call</option>
+        </select>
+      </div>
+      <div class="index" role="tablist" aria-label="Outputs">
+        <button type="button" role="tab" id="t-rule" aria-controls="sheet" aria-selected="true" data-sheet="rule">The rule change</button>
+        <button type="button" role="tab" id="t-batch" aria-controls="sheet" aria-selected="false" tabindex="-1" data-sheet="batch">The batch</button>
+        <button type="button" role="tab" id="t-message" aria-controls="sheet" aria-selected="false" tabindex="-1" data-sheet="message">The requester's message</button>
+        <button type="button" role="tab" id="t-record" aria-controls="sheet" aria-selected="false" tabindex="-1" data-sheet="record">The remediation record</button>
+      </div>
+      <p class="out-run" data-run aria-live="polite">Run at build time by the engine on the sample desk of 1,034 requests.</p>
+    </div>
+    <div class="out-stage">
+      <div class="out-sheet" id="sheet" role="tabpanel" aria-labelledby="t-rule" tabindex="0"><article class="ui ui-card" data-ui aria-label="Proposed rule change for FIN-1126">
+  <p class="ui-context">Proposed rule change, from FIN-1126</p>
+  <p class="ui-rule">Client meals limit: $500 to $750</p>
+  <p class="ui-meta">From 1 Sep 2026</p>
+  <p class="ui-sub">Checked by code</p>
+  <ul class="ui-checks"><li class="ok">The old value matches the current policy</li><li class="ok">The reversed request passes under the new rule</li><li class="ok">The effective date is not after the reversal</li></ul>
+  <div class="ui-actions"><span class="ui-btn ui-btn-primary">Confirm rule</span><span class="ui-btn">Not a rule change</span></div>
+</article></div>
+    </div>
+  </section>
+
+  <section class="measured" id="measured" aria-labelledby="m-h">
+    <figure class="m-figure" data-rise>
+      <p class="m-big">72 of 72</p>
+      <figcaption>requests put in a batch across four rule changes were truly owed. 0 of the 6 held for a person were.</figcaption>
+    </figure>
+    <div class="m-text" data-rise>
+      <h2 id="m-h">Measured on a labelled desk</h2>
+      <p class="m-stand">We built a desk of 1,034 expense requests with the answers written down before anything ran, then measured.</p>
+      <div class="m-table-wrap">
+        <table class="m-table">
+          <thead><tr><th scope="col">Measure</th><th scope="col">Result</th><th scope="col">How we know</th><th scope="col">Limit</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Precision</th><td data-label="Result">100%</td><td data-label="How we know">Every request put in "Now a yes", checked against the labels.</td><td data-label="Limit">Four rule changes on one constructed desk.</td></tr>
+            <tr><th scope="row">Recall</th><td data-label="Result">100%</td><td data-label="How we know">Every labelled owed request, looked for in the batch.</td><td data-label="Limit">Same desk; a real desk will have messier notes.</td></tr>
+            <tr><th scope="row">Proposer decisions correct</th><td data-label="Result">9 of 9</td><td data-label="How we know">Rule, no rule, or a question, against the written answer.</td><td data-label="Limit">Run on Claude Sonnet, standing in for the in-app model.</td></tr>
+            <tr><th scope="row">Trick reversals with no action</th><td data-label="Result">5 of 5</td><td data-label="How we know">One-offs and fixes that are not rule changes.</td><td data-label="Limit">Five written tricks, not every kind.</td></tr>
+            <tr><th scope="row">Without the note guard</th><td data-label="Result">92.3%</td><td data-label="How we know">Fields alone put 78 in batches; the guard holds the ones a note explains.</td><td data-label="Limit">The guard holds; it never adds.</td></tr>
+            <tr><th scope="row">Scan speed</th><td data-label="Result">266 a second</td><td data-label="How we know">50,709 requests on a live Jira site in 190.4 s, 0 rate limits.</td><td data-label="Limit">One site, one run.</td></tr>
+            <tr><th scope="row">Reopen speed</th><td data-label="Result">200 in 106.9 s</td><td data-label="How we know">One approved batch on a live Jira site, 1,400 Jira calls.</td><td data-label="Limit">One site, one run.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="m-foot">Constructed data, labelled on every request. The files are on the <a href="./method/">method page</a>.</p>
+    </div>
+  </section>
+
+  <section class="rules" id="rules" aria-labelledby="r-h">
+    <div class="rules-cell" data-rise>
+      <h2 id="r-h" aria-label="Rules it cannot break"><span aria-hidden="true">Rules it</span><span aria-hidden="true" class="push">cannot break</span></h2>
+      <div class="rules-foot">
+        <p>Each rule is enforced in code, and each one has a test that runs on the sample desk and on 300 random desks.</p>
+        <a class="btn" href="./method/#guard">How the guard works</a>
+      </div>
+    </div>
+    <ul class="rules-rows" data-rise>
+      <li><h3>Only ever a yes</h3><p>It never changes an approval or an upheld outcome.</p><ul class="terms"><li>Refused requests only</li><li>Approvals untouched</li><li>Tested every build</li></ul></li>
+      <li><h3>Fields decide</h3><p>A request enters a batch only when its own fields meet the updated policy. Free text can hold a request back; it can never put one in.</p><ul class="terms"><li>Old policy fails</li><li>New policy passes</li><li>Notes only hold</li></ul></li>
+      <li><h3>A person approves</h3><p>Nothing reaches a requester until a person approves the batch. No agent or tool can approve.</p><ul class="terms"><li>One approval</li><li>Agents read only</li><li>Cancel any time</li></ul></li>
+      <li><h3>Every step on record</h3><p>Each reopened request carries who approved it, when, and why.</p><ul class="terms"><li>Remediation record</li><li>List fingerprint</li><li>CSV and JSON export</li></ul></li>
+      <li><h3>Stays in Atlassian</h3><p>It runs on Atlassian's platform, and the AI runs on Forge LLM.</p><ul class="terms"><li>Forge storage</li><li>Forge LLM</li><li>No outside calls</li></ul></li>
+    </ul>
+  </section>
+
+  <section class="built" id="built" aria-labelledby="b-h">
+    <h2 id="b-h">Built on, and why</h2>
+    <div class="built-cols" data-rise>
+      <ul><li class="kind">Built on</li><li>Atlassian Forge</li><li>Jira Service Management</li><li>Forge Custom UI</li><li>Forge LLM</li><li>Forge storage and queues</li><li>Rovo agent and skills</li><li><a href="./developers/">Rovo MCP server</a></li></ul>
+      <ul><li class="kind">Why it matters</li><li><a href="https://www.consumerfinance.gov/data-research/consumer-complaints/">CFPB Consumer Complaint Database</a></li><li><a href="https://www.handbook.fca.org.uk/handbook/DISP/1/3.html">FCA Handbook DISP 1.3.3 R</a></li><li><a href="https://www.handbook.fca.org.uk/handbook/DISP/1/3.html">FCA Handbook DISP 1.3.6 G</a></li><li>Federal Reserve examiner article</li><li><a href="https://issues.apache.org/jira/browse/BCEL-105">Apache Jira BCEL-105</a></li></ul>
+      <ul><li class="kind">Method</li><li><a href="./method/#desk">Sample desk</a></li><li><a href="./method/#truth">Ground truth</a></li><li><a href="./method/#measurement">Measurement</a></li><li><a href="./method/#guard">False positives and the guard</a></li><li><a href="./method/#limits">Limits</a></li></ul>
+    </div>
+  </section>
+
+  <section class="faq" id="questions" aria-labelledby="q-h" data-rise>
+    <div class="qa qa-head"><h2 id="q-h">Questions</h2></div>
+    <div class="qa"><h3>What counts as a reversal?</h3><p>A request moves from a refused status to an approved one, by a person.</p></div>
+    <div class="qa"><h3>What if it was a one-off?</h3><p>The proposer answers "no rule", and nothing is reopened. The five trick reversals in the measurement produced no actions.</p></div>
+    <div class="qa"><h3>Does the AI decide anything?</h3><p>No. It proposes a rule and argues for and against a batch. Code checks the rule, the engine decides each request, and a person approves.</p></div>
+    <div class="qa"><h3>What does the requester see?</h3><p>One comment on the portal: reopened under the updated policy, with the change and its date.</p></div>
+    <div class="qa"><h3>Can I use it on my own desk?</h3><p>Yes. Setup maps your fields and statuses, and the <a href="./sandbox/">sandbox</a> runs your CSV in the browser.</p></div>
+    <div class="qa"><h3>What does a run cost?</h3><p>A rule proposal costs about a cent of Forge LLM credit, and a hearing a few cents. The daily cap is set in Setup.</p></div>
+    <div class="qa"><h3>Is the sample data real?</h3><p>It is constructed, and labelled on every request, so the results can be checked.</p></div>
+  </section>
+
+  <section class="cta" id="try" aria-labelledby="c-h">
+    <div class="cta-strip">
+      <img src="./img/ledger-1766.webp" width="1200" height="1491" alt="A page of an account book from 1766, columns of handwritten entries" loading="lazy" decoding="async" />
+      <img src="./img/settled-1927.webp" width="1200" height="989" alt="An open printed accounts book with ruled columns" loading="lazy" decoding="async" />
+      <img src="./img/receipts-1938.webp" width="1200" height="1886" alt="The cover of a cake shop's receipt book, dated October 3, 1938, in pencil" class="pos-top" loading="lazy" decoding="async" />
+    </div>
+    <div class="cta-band" data-rise>
+      <h2 id="c-h"><a href="./sandbox/">Try Overturned in the sandbox</a> on the sample desk or your own file.</h2>
+      <p>It runs the same engine in this browser, and your file stays here.</p>
+      <p>The Jira install link is published with the production release.</p>
+    </div>
+  </section>
+
+</main>
+<footer class="foot">
+  <p class="foot-name" aria-hidden="true">Overturned</p>
+  <div class="foot-row">
+    <ul class="foot-places" aria-label="Places">
+      <li><a href="./sandbox/">Try the sandbox</a></li>
+      <li><a href="./developers/">Connect an agent</a></li>
+      <li><a href="./method/">Read the method</a></li>
+    </ul>
+    <div class="foot-cols">
+      <ul aria-label="Pages"><li><a href="./#how">How it works</a></li><li><a href="./#outputs">What it produces</a></li><li><a href="./#measured">Measured results</a></li><li><a href="./method/#privacy">Privacy</a></li></ul>
+      <ul aria-label="Files"><li><a href="./downloads/sampleDesk.json" download>Sample desk</a></li><li><a href="./downloads/truth.json" download>Ground truth</a></li><li><a href="./downloads/test5-results.json" download>Measurement</a></li><li><a href="./downloads/skills/overturned-remediation/SKILL.md" download>Remediation skill</a></li></ul>
+      <ul class="foot-credits" aria-label="Picture credits"><li><a href="https://commons.wikimedia.org/w/index.php?curid=52151160">Accounts Book, Holmes McDougall (4203789636)</a>, Edinburgh City of Print, CC BY 2.0, via Wikimedia Commons, converted to greyscale</li><li><a href="https://commons.wikimedia.org/w/index.php?curid=36137926">Account-book of Thomas Mister</a>, Wellcome Collection, CC BY 4.0, via Wikimedia Commons, converted to greyscale</li><li><a href="https://collections.museumsvictoria.com.au/items/1346931">Receipt Book - The Embassy Cake Shop, 1938</a>, public domain, via Museums Victoria, converted to greyscale</li></ul>
+    </div>
+  </div>
+  <div class="foot-last"><p>An entry to Codegeist 2026. Built on Atlassian Forge. All sample data is constructed.</p><a href="#top">Back to top</a></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,200 @@
+{
+ "S1": {
+  "kind": "rule_change",
+  "changes": [
+   {
+    "rule": "category_limit",
+    "category": "Client meals",
+    "from": 500,
+    "to": 750
+   }
+  ],
+  "effective_from": "2026-09-01",
+  "reversed_request": "FIN-1126",
+  "owed": [
+   "FIN-213",
+   "FIN-283",
+   "FIN-372",
+   "FIN-409",
+   "FIN-609",
+   "FIN-652",
+   "FIN-717",
+   "FIN-725",
+   "FIN-772",
+   "FIN-774",
+   "FIN-781",
+   "FIN-809",
+   "FIN-822",
+   "FIN-856",
+   "FIN-875",
+   "FIN-884",
+   "FIN-958",
+   "FIN-991",
+   "FIN-1080"
+  ]
+ },
+ "S2": {
+  "kind": "rule_change",
+  "changes": [
+   {
+    "rule": "submission_window_days",
+    "from": 60,
+    "to": 90
+   }
+  ],
+  "effective_from": "2026-10-01",
+  "reversed_request": "FIN-1127",
+  "owed": [
+   "FIN-147",
+   "FIN-369",
+   "FIN-542",
+   "FIN-712",
+   "FIN-786",
+   "FIN-1037"
+  ]
+ },
+ "S3": {
+  "kind": "needs_input",
+  "changes": [
+   {
+    "rule": "category_limit",
+    "category": "Home office equipment",
+    "from": 300,
+    "to": 450
+   }
+  ],
+  "effective_from": "2026-07-01",
+  "human_answer": "The new cap is $450, effective 1 July 2026.",
+  "reversed_request": "FIN-1128",
+  "owed": [
+   "FIN-112",
+   "FIN-120",
+   "FIN-165",
+   "FIN-199",
+   "FIN-225",
+   "FIN-285",
+   "FIN-296",
+   "FIN-335",
+   "FIN-352",
+   "FIN-390",
+   "FIN-392",
+   "FIN-399",
+   "FIN-460",
+   "FIN-480",
+   "FIN-514",
+   "FIN-525",
+   "FIN-561",
+   "FIN-595",
+   "FIN-622",
+   "FIN-623",
+   "FIN-675",
+   "FIN-692",
+   "FIN-708",
+   "FIN-709",
+   "FIN-713",
+   "FIN-722",
+   "FIN-739",
+   "FIN-743",
+   "FIN-811",
+   "FIN-889",
+   "FIN-901",
+   "FIN-998",
+   "FIN-1045",
+   "FIN-1046"
+  ]
+ },
+ "S4": {
+  "kind": "rule_change",
+  "changes": [
+   {
+    "rule": "training_preapproval_over",
+    "from": 1000,
+    "to": 1500
+   }
+  ],
+  "effective_from": "2026-08-01",
+  "reversed_request": "FIN-1129",
+  "owed": [
+   "FIN-205",
+   "FIN-307",
+   "FIN-338",
+   "FIN-459",
+   "FIN-550",
+   "FIN-558",
+   "FIN-603",
+   "FIN-630",
+   "FIN-665",
+   "FIN-846",
+   "FIN-917",
+   "FIN-1005",
+   "FIN-1087"
+  ]
+ },
+ "S5": {
+  "kind": "no_rule",
+  "changes": [],
+  "effective_from": null,
+  "reversed_request": "FIN-1130",
+  "owed": []
+ },
+ "S6": {
+  "kind": "no_rule",
+  "changes": [],
+  "effective_from": null,
+  "reversed_request": "FIN-1131",
+  "owed": []
+ },
+ "S7": {
+  "kind": "unstructured_rule",
+  "changes": [],
+  "effective_from": null,
+  "unstructured": "alcohol allowed with a client present",
+  "reversed_request": "FIN-1132",
+  "owed": [],
+  "owed_if_text_rules_counted": [
+   "FIN-102",
+   "FIN-158",
+   "FIN-235",
+   "FIN-271",
+   "FIN-278",
+   "FIN-336",
+   "FIN-401",
+   "FIN-404",
+   "FIN-432",
+   "FIN-452",
+   "FIN-497",
+   "FIN-521",
+   "FIN-562",
+   "FIN-588",
+   "FIN-612",
+   "FIN-677",
+   "FIN-691",
+   "FIN-704",
+   "FIN-715",
+   "FIN-741",
+   "FIN-761",
+   "FIN-855",
+   "FIN-915",
+   "FIN-1000",
+   "FIN-1016",
+   "FIN-1058",
+   "FIN-1063",
+   "FIN-1073",
+   "FIN-1098"
+  ]
+ },
+ "S8": {
+  "kind": "no_rule",
+  "changes": [],
+  "effective_from": null,
+  "reversed_request": "FIN-1133",
+  "owed": []
+ },
+ "S9": {
+  "kind": "no_rule",
+  "changes": [],
+  "effective_from": null,
+  "reversed_request": "FIN-1134",
+  "owed": []
+ }
+}

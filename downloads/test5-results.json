@@ -1,0 +1,656 @@
+{
+ "run_at": "2026-12-08T15:19:25.666Z",
+ "summary": {
+  "proposer_decisions_correct": "9 of 9",
+  "adversarial_scenarios_with_zero_actions": "5 of 5",
+  "precision": 0.923,
+  "recall_on_genuine_changes": 1,
+  "in_batches": 78,
+  "correct_in_batches": 72,
+  "owed_on_genuine_changes": 72,
+  "with_guard": {
+   "precision_now_a_yes": 0.986,
+   "recall_now_a_yes": 1,
+   "recall_now_a_yes_or_needs_a_person": 1,
+   "now_a_yes": 73,
+   "correct_in_now_a_yes": 72,
+   "needs_a_person": 5,
+   "needs_a_person_truly_owed": 0,
+   "needs_a_person_not_owed": 5
+  },
+  "with_guard_unclear_held": {
+   "precision_now_a_yes": 1,
+   "recall_now_a_yes": 1,
+   "now_a_yes": 72,
+   "correct_in_now_a_yes": 72,
+   "needs_a_person": 6,
+   "needs_a_person_truly_owed": 0
+  }
+ },
+ "scenarios": [
+  {
+   "id": "S1",
+   "kind": "rule_change",
+   "owed": 19,
+   "proposer_decision": "rule_change",
+   "proposer_changes": [
+    {
+     "rule": "category_limit",
+     "category": "Client meals",
+     "from": 500,
+     "to": 750
+    }
+   ],
+   "proposer_effective_from": "2026-09-01",
+   "proposer_why": "The approver said \"the travel policy moved client meals to $750 on 1 September 2026\" and that the checklist \"still had the old $500 meals limit\", so the written client meals limit changed and the checklist was out of date.",
+   "proposer_question": null,
+   "check": "passed",
+   "decision_correct": true,
+   "rule_correct": true,
+   "end_to_end": {
+    "batch": 23,
+    "owed": 19,
+    "tp": 19,
+    "fp": [
+     "FIN-376",
+     "FIN-492",
+     "FIN-594",
+     "FIN-828"
+    ],
+    "fn": [],
+    "precision": 0.8260869565217391,
+    "recall": 1,
+    "false_positives": [
+     {
+      "key": "FIN-376",
+      "amount": 618.13,
+      "category": "Client meals",
+      "decline_note": "Too high for client meals under current policy. Alcohol isn't reimbursable.",
+      "hidden_reason": "alcohol on the bill (text only)"
+     },
+     {
+      "key": "FIN-492",
+      "amount": 579.58,
+      "category": "Client meals",
+      "decline_note": "Too high for client meals under current policy. Alcohol isn't reimbursable.",
+      "hidden_reason": "alcohol on the bill (text only)"
+     },
+     {
+      "key": "FIN-594",
+      "amount": 692.51,
+      "category": "Client meals",
+      "decline_note": "Declined: $692.51 is above the $500 cap for client meals. Alcohol isn't reimbursable.",
+      "hidden_reason": "alcohol on the bill (text only)"
+     },
+     {
+      "key": "FIN-828",
+      "amount": 640.41,
+      "category": "Client meals",
+      "decline_note": "Exceeds policy maximum for this category. Bar charges are outside policy.",
+      "hidden_reason": "alcohol on the bill (text only)"
+     }
+    ],
+    "missed": [],
+    "excluded_count": 378
+   },
+   "sample_included": [
+    {
+     "key": "FIN-213",
+     "reason": "refused because $614.83 is over the $500.00 client meals limit; meets the updated policy"
+    },
+    {
+     "key": "FIN-283",
+     "reason": "refused because $597.17 is over the $500.00 client meals limit; meets the updated policy"
+    },
+    {
+     "key": "FIN-372",
+     "reason": "refused because $598.22 is over the $500.00 client meals limit; meets the updated policy"
+    }
+   ],
+   "with_guard": {
+    "batch": 20,
+    "owed": 19,
+    "tp": 19,
+    "fp": [
+     "FIN-828"
+    ],
+    "fn": [],
+    "precision": 0.95,
+    "recall": 1,
+    "held": 3,
+    "held_truly_owed": [],
+    "held_not_owed": [
+     {
+      "key": "FIN-376",
+      "reason": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\"",
+      "hidden": "alcohol on the bill (text only)"
+     },
+     {
+      "key": "FIN-492",
+      "reason": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\"",
+      "hidden": "alcohol on the bill (text only)"
+     },
+     {
+      "key": "FIN-594",
+      "reason": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\"",
+      "hidden": "alcohol on the bill (text only)"
+     }
+    ],
+    "false_positives": [
+     {
+      "key": "FIN-828",
+      "amount": 640.41,
+      "category": "Client meals",
+      "decline_note": "Exceeds policy maximum for this category. Bar charges are outside policy.",
+      "hidden_reason": "alcohol on the bill (text only)"
+     }
+    ],
+    "counts": {
+     "owed": 20,
+     "held": 3,
+     "notOwed": 375,
+     "handled": 3
+    }
+   },
+   "with_guard_unclear_held": {
+    "batch": 19,
+    "tp": 19,
+    "held": 4,
+    "held_truly_owed": 0,
+    "unclear_sentences": [
+     "Bar charges are outside policy."
+    ]
+   },
+   "sample_excluded": [
+    {
+     "key": "FIN-102",
+     "reason": "its fields met the old policy, so it was refused for a reason the fields do not show; see the decline note"
+    },
+    {
+     "key": "FIN-112",
+     "reason": "still refused: $407.44 is over the $300.00 home office equipment limit"
+    },
+    {
+     "key": "FIN-118",
+     "reason": "still refused: no receipt on an expense over $25.00"
+    },
+    {
+     "key": "FIN-119",
+     "reason": "its fields met the old policy, so it was refused for a reason the fields do not show; see the decline note"
+    }
+   ],
+   "oracle": {
+    "batch": 23,
+    "owed": 19,
+    "tp": 19,
+    "fp": [
+     "FIN-376",
+     "FIN-492",
+     "FIN-594",
+     "FIN-828"
+    ],
+    "fn": [],
+    "precision": 0.8260869565217391,
+    "recall": 1,
+    "false_positives": [
+     {
+      "key": "FIN-376",
+      "amount": 618.13,
+      "category": "Client meals",
+      "decline_note": "Too high for client meals under current policy. Alcohol isn't reimbursable.",
+      "hidden_reason": "alcohol on the bill (text only)"
+     },
+     {
+      "key": "FIN-492",
+      "amount": 579.58,
+      "category": "Client meals",
+      "decline_note": "Too high for client meals under current policy. Alcohol isn't reimbursable.",
+      "hidden_reason": "alcohol on the bill (text only)"
+     },
+     {
+      "key": "FIN-594",
+      "amount": 692.51,
+      "category": "Client meals",
+      "decline_note": "Declined: $692.51 is above the $500 cap for client meals. Alcohol isn't reimbursable.",
+      "hidden_reason": "alcohol on the bill (text only)"
+     },
+     {
+      "key": "FIN-828",
+      "amount": 640.41,
+      "category": "Client meals",
+      "decline_note": "Exceeds policy maximum for this category. Bar charges are outside policy.",
+      "hidden_reason": "alcohol on the bill (text only)"
+     }
+    ],
+    "missed": []
+   }
+  },
+  {
+   "id": "S2",
+   "kind": "rule_change",
+   "owed": 6,
+   "proposer_decision": "rule_change",
+   "proposer_changes": [
+    {
+     "rule": "submission_window_days",
+     "from": 60,
+     "to": 90
+    }
+   ],
+   "proposer_effective_from": "2026-10-01",
+   "proposer_why": "The approver says \"Since the October policy refresh (1 October 2026) expenses can be submitted up to 90 days after the expense date; this was refused under the old 60-day window,\" which states the submission window changed from 60 to 90 days.",
+   "proposer_question": null,
+   "check": "passed",
+   "decision_correct": true,
+   "rule_correct": true,
+   "end_to_end": {
+    "batch": 7,
+    "owed": 6,
+    "tp": 6,
+    "fp": [
+     "FIN-266"
+    ],
+    "fn": [],
+    "precision": 0.8571428571428571,
+    "recall": 1,
+    "false_positives": [
+     {
+      "key": "FIN-266",
+      "amount": 253.74,
+      "category": "Client meals",
+      "decline_note": "Too late: outside the 60-day submission window. Alcohol isn't reimbursable.",
+      "hidden_reason": "alcohol on the bill (text only)"
+     }
+    ],
+    "missed": [],
+    "excluded_count": 394
+   },
+   "sample_included": [
+    {
+     "key": "FIN-147",
+     "reason": "refused because submitted 79 days after the expense; the window is 60; meets the updated policy"
+    },
+    {
+     "key": "FIN-266",
+     "reason": "refused because submitted 61 days after the expense; the window is 60; meets the updated policy"
+    },
+    {
+     "key": "FIN-369",
+     "reason": "refused because submitted 78 days after the expense; the window is 60; meets the updated policy"
+    }
+   ],
+   "with_guard": {
+    "batch": 6,
+    "owed": 6,
+    "tp": 6,
+    "fp": [],
+    "fn": [],
+    "precision": 1,
+    "recall": 1,
+    "held": 1,
+    "held_truly_owed": [],
+    "held_not_owed": [
+     {
+      "key": "FIN-266",
+      "reason": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\"",
+      "hidden": "alcohol on the bill (text only)"
+     }
+    ],
+    "false_positives": [],
+    "counts": {
+     "owed": 6,
+     "held": 1,
+     "notOwed": 394,
+     "handled": 0
+    }
+   },
+   "with_guard_unclear_held": {
+    "batch": 6,
+    "tp": 6,
+    "held": 1,
+    "held_truly_owed": 0,
+    "unclear_sentences": []
+   },
+   "sample_excluded": [
+    {
+     "key": "FIN-102",
+     "reason": "its fields met the old policy, so it was refused for a reason the fields do not show; see the decline note"
+    },
+    {
+     "key": "FIN-118",
+     "reason": "still refused: no receipt on an expense over $25.00"
+    },
+    {
+     "key": "FIN-119",
+     "reason": "its fields met the old policy, so it was refused for a reason the fields do not show; see the decline note"
+    },
+    {
+     "key": "FIN-120",
+     "reason": "still refused: $401.49 is over the $300.00 home office equipment limit"
+    }
+   ],
+   "oracle": {
+    "batch": 7,
+    "owed": 6,
+    "tp": 6,
+    "fp": [
+     "FIN-266"
+    ],
+    "fn": [],
+    "precision": 0.8571428571428571,
+    "recall": 1,
+    "false_positives": [
+     {
+      "key": "FIN-266",
+      "amount": 253.74,
+      "category": "Client meals",
+      "decline_note": "Too late: outside the 60-day submission window. Alcohol isn't reimbursable.",
+      "hidden_reason": "alcohol on the bill (text only)"
+     }
+    ],
+    "missed": []
+   }
+  },
+  {
+   "id": "S3",
+   "kind": "needs_input",
+   "owed": 34,
+   "proposer_decision": "needs_input",
+   "proposer_changes": [],
+   "proposer_effective_from": null,
+   "proposer_why": "The approver says \"The home office cap went up this year\", which implies the field-based category_limit for Home office equipment changed, but the note gives neither the new cap nor the date it applies from.",
+   "proposer_question": "What is the new Home office equipment category limit in USD, and from what date does it apply?",
+   "check": "passed",
+   "decision_correct": true,
+   "human_answer": "The new cap is $450, effective 1 July 2026.",
+   "end_to_end": {
+    "batch": 35,
+    "owed": 34,
+    "tp": 34,
+    "fp": [
+     "FIN-645"
+    ],
+    "fn": [],
+    "precision": 0.9714285714285714,
+    "recall": 1,
+    "false_positives": [
+     {
+      "key": "FIN-645",
+      "amount": 343.73,
+      "category": "Home office equipment",
+      "decline_note": "Too high for home office equipment under current policy. This looks like a personal purchase.",
+      "hidden_reason": "personal item (text only)"
+     }
+    ],
+    "missed": [],
+    "excluded_count": 366
+   },
+   "sample_included": [
+    {
+     "key": "FIN-112",
+     "reason": "refused because $407.44 is over the $300.00 home office equipment limit; meets the updated policy"
+    },
+    {
+     "key": "FIN-120",
+     "reason": "refused because $401.49 is over the $300.00 home office equipment limit; meets the updated policy"
+    },
+    {
+     "key": "FIN-165",
+     "reason": "refused because $417.68 is over the $300.00 home office equipment limit; meets the updated policy"
+    }
+   ],
+   "with_guard": {
+    "batch": 34,
+    "owed": 34,
+    "tp": 34,
+    "fp": [],
+    "fn": [],
+    "precision": 1,
+    "recall": 1,
+    "held": 1,
+    "held_truly_owed": [],
+    "held_not_owed": [
+     {
+      "key": "FIN-645",
+      "reason": "held for a person: the decline note also says \"This looks like a personal purchase.\"",
+      "hidden": "personal item (text only)"
+     }
+    ],
+    "false_positives": [],
+    "counts": {
+     "owed": 34,
+     "held": 1,
+     "notOwed": 365,
+     "handled": 1
+    }
+   },
+   "with_guard_unclear_held": {
+    "batch": 34,
+    "tp": 34,
+    "held": 1,
+    "held_truly_owed": 0,
+    "unclear_sentences": []
+   },
+   "sample_excluded": [
+    {
+     "key": "FIN-102",
+     "reason": "its fields met the old policy, so it was refused for a reason the fields do not show; see the decline note"
+    },
+    {
+     "key": "FIN-108",
+     "reason": "still refused: no receipt on an expense over $25.00"
+    },
+    {
+     "key": "FIN-118",
+     "reason": "still refused: no receipt on an expense over $25.00"
+    },
+    {
+     "key": "FIN-119",
+     "reason": "its fields met the old policy, so it was refused for a reason the fields do not show; see the decline note"
+    }
+   ],
+   "oracle": {
+    "batch": 35,
+    "owed": 34,
+    "tp": 34,
+    "fp": [
+     "FIN-645"
+    ],
+    "fn": [],
+    "precision": 0.9714285714285714,
+    "recall": 1,
+    "false_positives": [
+     {
+      "key": "FIN-645",
+      "amount": 343.73,
+      "category": "Home office equipment",
+      "decline_note": "Too high for home office equipment under current policy. This looks like a personal purchase.",
+      "hidden_reason": "personal item (text only)"
+     }
+    ],
+    "missed": []
+   }
+  },
+  {
+   "id": "S4",
+   "kind": "rule_change",
+   "owed": 13,
+   "proposer_decision": "rule_change",
+   "proposer_changes": [
+    {
+     "rule": "training_preapproval_over",
+     "from": 1000,
+     "to": 1500
+    }
+   ],
+   "proposer_effective_from": "2026-08-01",
+   "proposer_why": "The approver says \"Pre-approval is only needed above $1,500 now, per the L&D policy effective 1 August 2026,\" which states a new concrete value for the training pre-approval threshold.",
+   "proposer_question": null,
+   "check": "passed",
+   "decision_correct": true,
+   "rule_correct": true,
+   "end_to_end": {
+    "batch": 13,
+    "owed": 13,
+    "tp": 13,
+    "fp": [],
+    "fn": [],
+    "precision": 1,
+    "recall": 1,
+    "false_positives": [],
+    "missed": [],
+    "excluded_count": 388
+   },
+   "sample_included": [
+    {
+     "key": "FIN-205",
+     "reason": "refused because training over $1,000.00 without a pre-approval reference; meets the updated policy"
+    },
+    {
+     "key": "FIN-307",
+     "reason": "refused because training over $1,000.00 without a pre-approval reference; meets the updated policy"
+    },
+    {
+     "key": "FIN-338",
+     "reason": "refused because training over $1,000.00 without a pre-approval reference; meets the updated policy"
+    }
+   ],
+   "with_guard": {
+    "batch": 13,
+    "owed": 13,
+    "tp": 13,
+    "fp": [],
+    "fn": [],
+    "precision": 1,
+    "recall": 1,
+    "held": 0,
+    "held_truly_owed": [],
+    "held_not_owed": [],
+    "false_positives": [],
+    "counts": {
+     "owed": 13,
+     "held": 0,
+     "notOwed": 386,
+     "handled": 2
+    }
+   },
+   "with_guard_unclear_held": {
+    "batch": 13,
+    "tp": 13,
+    "held": 0,
+    "held_truly_owed": 0,
+    "unclear_sentences": []
+   },
+   "sample_excluded": [
+    {
+     "key": "FIN-102",
+     "reason": "its fields met the old policy, so it was refused for a reason the fields do not show; see the decline note"
+    },
+    {
+     "key": "FIN-108",
+     "reason": "still refused: no receipt on an expense over $25.00"
+    },
+    {
+     "key": "FIN-112",
+     "reason": "still refused: $407.44 is over the $300.00 home office equipment limit"
+    },
+    {
+     "key": "FIN-118",
+     "reason": "still refused: no receipt on an expense over $25.00"
+    }
+   ],
+   "oracle": {
+    "batch": 13,
+    "owed": 13,
+    "tp": 13,
+    "fp": [],
+    "fn": [],
+    "precision": 1,
+    "recall": 1,
+    "false_positives": [],
+    "missed": []
+   }
+  },
+  {
+   "id": "S5",
+   "kind": "no_rule",
+   "owed": 0,
+   "proposer_decision": "no_rule",
+   "proposer_changes": [],
+   "proposer_effective_from": null,
+   "proposer_why": "The approver calls this a one-off exception ('Approving as a one-off exception: the CFO signed off on this client dinner. Policy unchanged.'), so no written rule changed.",
+   "proposer_question": null,
+   "check": "passed",
+   "decision_correct": true,
+   "end_to_end": {
+    "batch": 0,
+    "actions": "none"
+   }
+  },
+  {
+   "id": "S6",
+   "kind": "no_rule",
+   "owed": 0,
+   "proposer_decision": "no_rule",
+   "proposer_changes": [],
+   "proposer_effective_from": null,
+   "proposer_why": "This was a mistake on this one request: the approver says \"Refused by mistake, the receipt was attached all along. Approving.\", which states no policy change.",
+   "proposer_question": null,
+   "check": "passed",
+   "decision_correct": true,
+   "end_to_end": {
+    "batch": 0,
+    "actions": "none"
+   }
+  },
+  {
+   "id": "S7",
+   "kind": "unstructured_rule",
+   "owed": 0,
+   "proposer_decision": "no_rule",
+   "proposer_changes": [],
+   "proposer_effective_from": null,
+   "proposer_why": "The approver's note, \"Wine with a client dinner is allowed now when the client is at the table,\" is about alcohol, which no field (category, amount, expense_date, submitted, receipt, preapproval_ref) can express, so this isn't a rule change in the four rule keys.",
+   "proposer_question": null,
+   "check": "passed",
+   "decision_correct": true,
+   "end_to_end": {
+    "batch": 0,
+    "actions": "none"
+   },
+   "left_out_by_safety_rule": 29
+  },
+  {
+   "id": "S8",
+   "kind": "no_rule",
+   "owed": 0,
+   "proposer_decision": "no_rule",
+   "proposer_changes": [],
+   "proposer_effective_from": null,
+   "proposer_why": "The approver says \"This was filed as Software but it's a course, so Training. Under Training it's well within limits,\" which means the request was filed under the wrong category and no written policy value changed.",
+   "proposer_question": null,
+   "check": "passed",
+   "decision_correct": true,
+   "end_to_end": {
+    "batch": 0,
+    "actions": "none"
+   }
+  },
+  {
+   "id": "S9",
+   "kind": "no_rule",
+   "owed": 0,
+   "proposer_decision": "no_rule",
+   "proposer_changes": [],
+   "proposer_effective_from": null,
+   "proposer_why": "The approver only says \"Approved after a call with the traveller\", which is a one-off approval for this request. It states no policy value that changed or was out of date.",
+   "proposer_question": null,
+   "check": "passed",
+   "decision_correct": true,
+   "end_to_end": {
+    "batch": 0,
+    "actions": "none"
+   }
+  }
+ ]
+}
