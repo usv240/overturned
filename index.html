@@ -165,7 +165,7 @@
             <tr><th scope="row">Proposer decisions correct</th><td data-label="Result">9 of 9</td><td data-label="How we know">Rule, no rule, or a question, against the written answer.</td><td data-label="Limit">Run on Claude Sonnet 5.5 on Forge LLM, inside the app.</td></tr>
             <tr><th scope="row">Trick reversals with no action</th><td data-label="Result">5 of 5</td><td data-label="How we know">One-offs and fixes that are not rule changes.</td><td data-label="Limit">Five written tricks, not every kind.</td></tr>
             <tr><th scope="row">Without the note guard</th><td data-label="Result">92.3%</td><td data-label="How we know">Fields alone put 78 in batches; the guard holds the ones a note explains.</td><td data-label="Limit">The guard holds; it never adds.</td></tr>
-            <tr><th scope="row">Scan speed</th><td data-label="Result">266 a second</td><td data-label="How we know">50,709 requests on a live Jira site in 190.4 s, 0 rate limits.</td><td data-label="Limit">One site, one run.</td></tr>
+            <tr><th scope="row">Scan speed</th><td data-label="Result">266 a second</td><td data-label="How we know">50,709 issues on a shared live Jira site (every project, not only service requests) in 190.4 s, 0 rate limits.</td><td data-label="Limit">One site, one run.</td></tr>
             <tr><th scope="row">Reopen speed</th><td data-label="Result">200 in 106.9 s</td><td data-label="How we know">One approved batch on a live Jira site, 1,400 Jira calls.</td><td data-label="Limit">One site, one run.</td></tr>
           </tbody>
         </table>
@@ -195,7 +195,7 @@
     <h2 id="b-h">Built on, and why</h2>
     <div class="built-cols" data-rise>
       <ul><li class="kind">Built on</li><li>Atlassian Forge</li><li>Jira Service Management</li><li>Forge Custom UI</li><li>Forge LLM</li><li>Forge storage and queues</li><li>Rovo agent and skills</li><li><a href="./developers/">Rovo MCP server</a></li></ul>
-      <ul><li class="kind">Why it matters</li><li><a href="https://www.consumerfinance.gov/data-research/consumer-complaints/">CFPB Consumer Complaint Database</a></li><li><a href="https://www.handbook.fca.org.uk/handbook/DISP/1/3.html">FCA Handbook DISP 1.3.3 R</a></li><li><a href="https://www.handbook.fca.org.uk/handbook/DISP/1/3.html">FCA Handbook DISP 1.3.6 G</a></li><li>Federal Reserve examiner article</li><li><a href="https://issues.apache.org/jira/browse/BCEL-105">Apache Jira BCEL-105</a></li></ul>
+      <ul><li class="kind">Why it matters</li><li><a href="https://www.consumerfinance.gov/data-research/consumer-complaints/">CFPB Consumer Complaint Database</a></li><li><a href="https://www.handbook.fca.org.uk/handbook/DISP/1/3.html">FCA Handbook DISP 1.3.3 R</a></li><li><a href="https://www.handbook.fca.org.uk/handbook/DISP/1/3.html">FCA Handbook DISP 1.3.6 G</a></li><li><a href="https://issues.apache.org/jira/browse/BCEL-105">Apache Jira BCEL-105</a>: closed Won't Fix in 2015; the same problem was fixed in 2019 as <a href="https://issues.apache.org/jira/browse/BCEL-267">BCEL-267</a>, and BCEL-105 still says Won't Fix</li></ul>
       <ul><li class="kind">Method</li><li><a href="./method/#desk">Sample desk</a></li><li><a href="./method/#truth">Ground truth</a></li><li><a href="./method/#measurement">Measurement</a></li><li><a href="./method/#guard">False positives and the guard</a></li><li><a href="./method/#limits">Limits</a></li></ul>
     </div>
   </section>
