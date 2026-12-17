@@ -1,0 +1,371 @@
+key,requester,category,amount,expense_date,submitted,receipt,preapproval_ref,status,decline_note,description,device_age_months,security_training
+ITR-101,Femi Dunmore,Admin access,0,2026-01-05,2026-01-05,Yes,,Approved,,Temporary admin to set up tooling,,2025-03-11
+ITR-102,Mina Holloway,Monitor,494,2026-01-05,2026-01-05,Yes,,Declined,Declined: monitor requests are capped at $400.,Second monitor,,
+ITR-103,Oona Gallardo,Admin access,0,2026-01-06,2026-01-06,Yes,,Declined,"Declined - 619 days since security training, admin policy requires 365 or fewer.",Local admin for a client demo,,2024-04-27
+ITR-104,Quin Kowalczyk,Laptop refresh,1334,2026-01-07,2026-01-07,Yes,,Declined,"Declined - this laptop's lease is up next quarter and it'll be replaced as part of that, so no need for a separate swap.",Laptop swap for heavier builds,53,
+ITR-105,Uma Achterberg,Admin access,0,2026-01-07,2026-01-07,Yes,,Declined,Declined - request doesn't include when you last completed security training. Add the date and resubmit.,Temporary admin to set up tooling,,
+ITR-106,Ivo Holloway,Monitor,637,2026-01-07,2026-01-07,Yes,,Declined,Declined: monitor requests are capped at $400.,27 inch monitor,,
+ITR-107,Oona Gallardo,Software licence,610,2026-01-08,2026-01-08,Yes,,Declined,Declined: software licence requests are capped at $500.,Profiler licence,,
+ITR-108,Cleo Lindqvist,Laptop refresh,1407,2026-01-09,2026-01-09,Yes,,Declined,"This laptop is 19 months old. Refresh is at 36 months minimum, so declining.",Replacement laptop,19,
+ITR-109,Rhea Quarry,Admin access,0,2026-01-09,2026-01-09,Yes,,Declined,"No admin until security training is current. Last completion 784 days ago, limit 365.",Admin access for the build machine,,2023-11-17
+ITR-110,Dev Everly,Admin access,0,2026-01-11,2026-01-11,Yes,,Approved,,Admin access for the build machine,,2025-06-13
+ITR-111,Wren Ingram,Laptop refresh,1422,2026-01-12,2026-01-12,Yes,,Declined,Closing this. With your departure coming up we don't hand out new equipment; for the record it's also a month shy of the 36 month refresh age (currently 35).,"New laptop, current one is slow",35,
+ITR-112,Sol Kowalczyk,Laptop refresh,1348,2026-01-12,2026-01-12,Yes,,Declined,"Declining, at 24 months this is a full year short of the 36 month refresh age.",Laptop swap for heavier builds,24,
+ITR-113,Tove Marchetti,Admin access,0,2026-01-12,2026-01-12,Yes,,Declined,"Rejected, training out of date (534 days since completion, limit 365).",Local admin on my laptop,,2024-07-27
+ITR-114,Tove Jessup,Monitor,376,2026-01-14,2026-01-14,Yes,,Approved,,Portable monitor,,
+ITR-115,Ivo Castellan,Monitor,622,2026-01-15,2026-01-15,Yes,,Declined,Declined: monitor requests are capped at $400.,Portable monitor,,
+ITR-116,Dev Everly,Software licence,85,2026-01-15,2026-01-15,Yes,,Approved,,Design tool licence,,
+ITR-117,Tove Marchetti,Laptop refresh,1545,2026-01-16,2026-01-16,Yes,,Approved,,Refresh of my work laptop,43,
+ITR-118,Hana Lindqvist,Laptop refresh,2088,2026-01-16,2026-01-16,Yes,,Approved,,"Laptop refresh, battery failing",41,
+ITR-119,Cleo Jessup,Admin access,0,2026-01-17,2026-01-17,Yes,,Approved,,Temporary admin to set up tooling,,2025-09-25
+ITR-120,Rhea Rasmussen,Laptop refresh,1767,2026-01-19,2026-01-19,Yes,,Approved,,"Laptop refresh, battery failing",54,
+ITR-121,Yara Navarro,Laptop refresh,2251,2026-01-19,2026-01-19,Yes,,Declined,"Rejected: contractors aren't eligible for refresh. Machine is also at 34 months, short of the 36 month minimum.",Replacement laptop,34,
+ITR-122,Femi Dunmore,Laptop refresh,1534,2026-01-19,2026-01-19,Yes,,Approved,,Laptop swap for heavier builds,41,
+ITR-123,Cleo Navarro,Admin access,0,2026-01-21,2026-01-21,Yes,,Declined,"Declined, security training last completed 436 days ago. Admin requires it in the past 365 days.",Admin access for the build machine,,2024-11-11
+ITR-124,Nils Marchetti,Laptop refresh,2322,2026-01-22,2026-01-22,Yes,,Approved,,"New laptop, current one is slow",36,
+ITR-125,Cleo Gallardo,Laptop refresh,2444,2026-01-24,2026-01-24,Yes,,Declined,Refresh requests need to come from your line manager rather than from you. Please ask them to raise it.,"Laptop refresh, battery failing",47,
+ITR-126,Tove Marchetti,Laptop refresh,1853,2026-01-24,2026-01-24,Yes,,Declined,"Afraid it's a month too early - 35 months old, threshold is 36. Please re-raise next month.","Laptop refresh, battery failing",35,
+ITR-127,Rhea Rasmussen,Admin access,0,2026-01-24,2026-01-24,Yes,,Declined,Declined. 500 days since your last security training; we need that within 365 before granting admin.,Local admin on my laptop,,2024-09-11
+ITR-128,Mina Quarry,Admin access,0,2026-01-26,2026-01-26,Yes,,Approved,,Local admin on my laptop,,2025-10-05
+ITR-129,Wren Sandoval,Monitor,482,2026-01-26,2026-01-26,Yes,,Declined,Declined: monitor requests are capped at $400.,Portable monitor,,
+ITR-130,Oona Sandoval,Laptop refresh,2223,2026-01-27,2026-01-27,Yes,,Approved,,"Laptop refresh, battery failing",40,
+ITR-131,Gus Everly,Laptop refresh,2429,2026-01-28,2026-01-28,Yes,,Approved,,"New laptop, current one is slow",47,
+ITR-132,Rhea Sandoval,Laptop refresh,1730,2026-01-29,2026-01-29,Yes,,Declined,"Rejected. 29 months old, refresh cycle is 36 months.",Laptop swap for heavier builds,29,
+ITR-133,Tove Kowalczyk,Admin access,0,2026-01-31,2026-01-31,Yes,,Declined,"Declined. Security training was 407 days ago, admin access requires it within the last 365 days.",Local admin for a client demo,,2024-12-20
+ITR-134,Ivo Holloway,Laptop refresh,1192,2026-02-01,2026-02-01,Yes,,Approved,,Refresh of my work laptop,51,
+ITR-135,Rhea Sandoval,Laptop refresh,1938,2026-02-02,2026-02-02,Yes,,Approved,,"Laptop refresh, battery failing",39,
+ITR-136,Tove Jessup,Admin access,0,2026-02-04,2026-02-04,Yes,,Approved,,Admin rights for driver installs,,2025-07-21
+ITR-137,Tove Kowalczyk,Laptop refresh,1539,2026-02-05,2026-02-05,Yes,,Approved,,"New laptop, current one is slow",54,
+ITR-138,Kit Everly,Laptop refresh,1164,2026-02-06,2026-02-06,Yes,,Approved,,"Laptop refresh, battery failing",41,
+ITR-139,Kit Gallardo,Admin access,0,2026-02-06,2026-02-06,Yes,,Approved,,Admin rights for driver installs,,2025-12-14
+ITR-140,Pax Holloway,Monitor,486,2026-02-06,2026-02-06,Yes,,Declined,Declined: monitor requests are capped at $400.,Portable monitor,,
+ITR-141,Kit Dunmore,Laptop refresh,1790,2026-02-07,2026-02-07,Yes,,Declined,"Closing as you already have another open ticket for the same laptop. FYI it's 20 months old, so it wouldn't meet the 36 month refresh rule either.",Replacement laptop,20,
+ITR-142,Rhea Ingram,Monitor,612,2026-02-07,2026-02-07,Yes,,Declined,Declined: monitor requests are capped at $400.,27 inch monitor,,
+ITR-143,Wren Sandoval,Admin access,0,2026-02-08,2026-02-08,Yes,,Declined,"Rejected: departing staff don't get new access, and your security training (486 days ago) is outside the 365 day window too.",Temporary admin to set up tooling,,2024-10-10
+ITR-144,Sol Kowalczyk,Admin access,0,2026-02-09,2026-02-09,Yes,,Approved,,Admin access for the build machine,,2025-06-03
+ITR-145,Mina Holloway,Monitor,507,2026-02-10,2026-02-10,Yes,,Declined,Declined: monitor requests are capped at $400.,Portable monitor,,
+ITR-146,Vik Pellegrini,Monitor,176,2026-02-10,2026-02-10,Yes,,Approved,,Second monitor,,
+ITR-147,Ivo Thorne,Software licence,230,2026-02-10,2026-02-10,Yes,,Approved,,Design tool licence,,
+ITR-148,Jun Dunmore,Software licence,117,2026-02-10,2026-02-10,Yes,,Approved,,Design tool licence,,
+ITR-149,Pax Pellegrini,Monitor,326,2026-02-12,2026-02-12,Yes,,Approved,,Second monitor,,
+ITR-150,Rhea Ingram,Laptop refresh,1756,2026-02-13,2026-02-13,Yes,,Declined,"No - 28 month old laptop, refresh requires at least 36.",Laptop swap for heavier builds,28,
+ITR-151,Quin Everly,Monitor,222,2026-02-14,2026-02-14,Yes,,Approved,,Second monitor,,
+ITR-152,Cleo Lindqvist,Laptop refresh,1867,2026-02-15,2026-02-15,Yes,,Declined,"Hi, the laptop shows as 27 months old on our side and refresh starts at 36 months. Declining for now.",Refresh of my work laptop,27,
+ITR-153,Wren Ingram,Monitor,443,2026-02-15,2026-02-15,Yes,,Declined,Declined: monitor requests are capped at $400.,27 inch monitor,,
+ITR-154,Kit Marchetti,Laptop refresh,1731,2026-02-16,2026-02-16,Yes,,Declined,"Closing. Can't issue a replacement while the current device is reported lost and being investigated; it's 29 months old anyway, under the 36 month minimum.",Refresh of my work laptop,29,
+ITR-155,Ada Quarry,Laptop refresh,1527,2026-02-17,2026-02-17,Yes,,Declined,"Rejected. Laptop is only 21 months old (refresh at 36+), and since you're leaving us shortly no new hardware will be issued.",Refresh of my work laptop,21,
+ITR-156,Gus Dunmore,Admin access,0,2026-02-17,2026-02-17,Yes,,Declined,"Not approving. You're finishing up with us soon so no new access, plus your security training is 452 days old (limit 365).",Admin rights for driver installs,,2024-11-22
+ITR-157,Lior Ingram,Laptop refresh,1950,2026-02-20,2026-02-20,Yes,,Declined,"28 months old, refresh threshold is 36. Declined.","Laptop refresh, battery failing",28,
+ITR-158,Jun Dunmore,Laptop refresh,1378,2026-02-20,2026-02-20,Yes,,Approved,,Laptop swap for heavier builds,46,
+ITR-159,Pax Pellegrini,Admin access,0,2026-02-20,2026-02-20,Yes,,Declined,"Rejected. No new access for leavers, and your security training is 716 days old, well beyond the 365 day requirement.",Admin access for the build machine,,2024-03-06
+ITR-160,Cleo Gallardo,Laptop refresh,2430,2026-02-21,2026-02-21,Yes,,Declined,"Hi, this one doesn't qualify yet: the machine is 32 months old and the refresh policy kicks in at 36. Happy to look again after that.","Laptop refresh, battery failing",32,
+ITR-161,Tove Kowalczyk,Laptop refresh,2410,2026-02-22,2026-02-22,Yes,,Declined,18 months is too early for a refresh. Minimum age is 36 months. Declined.,"Laptop refresh, battery failing",18,
+ITR-162,Ivo Thorne,Monitor,266,2026-02-22,2026-02-22,Yes,,Approved,,Second monitor,,
+ITR-163,Jun Dunmore,Software licence,339,2026-02-22,2026-02-22,Yes,,Approved,,Design tool licence,,
+ITR-164,Esme Pellegrini,Admin access,0,2026-02-24,2026-02-24,Yes,,Approved,,Local admin for a client demo,,2025-06-14
+ITR-165,Yara Navarro,Laptop refresh,1785,2026-02-25,2026-02-25,Yes,,Approved,,Laptop swap for heavier builds,38,
+ITR-166,Jun Dunmore,Admin access,0,2026-02-25,2026-02-25,Yes,,Approved,,Local admin on my laptop,,2025-12-06
+ITR-167,Ada Thorne,Admin access,0,2026-02-25,2026-02-25,Yes,,Approved,,Admin access for the build machine,,2025-10-16
+ITR-168,Uma Achterberg,Monitor,236,2026-02-25,2026-02-25,Yes,,Approved,,Portable monitor,,
+ITR-169,Ada Marchetti,Admin access,0,2026-02-26,2026-02-26,Yes,,Declined,Admin rights require security training within the last 12 months; yours was 583 days ago. Rejected.,Admin access for the build machine,,2024-07-23
+ITR-170,Ivo Castellan,Laptop refresh,2326,2026-02-28,2026-02-28,Yes,,Approved,,Laptop swap for heavier builds,37,
+ITR-171,Nils Marchetti,Laptop refresh,1262,2026-02-28,2026-02-28,Yes,,Approved,,Refresh of my work laptop,37,
+ITR-172,Jun Dunmore,Monitor,231,2026-02-28,2026-02-28,Yes,,Approved,,Second monitor,,
+ITR-173,Pax Everly,Admin access,0,2026-03-01,2026-03-01,Yes,,Approved,,Admin access for the build machine,,2025-03-09
+ITR-174,Femi Dunmore,Monitor,398,2026-03-01,2026-03-01,Yes,,Approved,,Second monitor,,
+ITR-175,Rhea Rasmussen,Laptop refresh,1890,2026-03-02,2026-03-02,Yes,,Approved,,"Laptop refresh, battery failing",38,
+ITR-176,Yara Navarro,Monitor,608,2026-03-02,2026-03-02,Yes,,Declined,Declined: monitor requests are capped at $400.,Portable monitor,,
+ITR-177,Pax Holloway,Software licence,209,2026-03-04,2026-03-04,Yes,,Approved,,Diagramming licence,,
+ITR-178,Gus Dunmore,Laptop refresh,1837,2026-03-05,2026-03-05,Yes,,Approved,,Refresh of my work laptop,45,
+ITR-179,Quin Sandoval,Laptop refresh,1920,2026-03-06,2026-03-06,Yes,,Approved,,"Laptop refresh, battery failing",49,
+ITR-180,Xan Okafor,Laptop refresh,1306,2026-03-07,2026-03-07,Yes,,Declined,"Rejected - 19 months, policy is 36. Raise a hardware fault for the battery.","Laptop refresh, battery failing",19,
+ITR-181,Mina Ingram,Laptop refresh,2287,2026-03-08,2026-03-08,Yes,,Approved,,Replacement laptop,44,
+ITR-182,Ada Thorne,Laptop refresh,1606,2026-03-08,2026-03-08,Yes,,Declined,"Declined per policy. Laptop age 21 months, refresh eligibility from 36.",Laptop swap for heavier builds,21,
+ITR-183,Pax Holloway,Software licence,749,2026-03-08,2026-03-08,Yes,,Declined,Declined: software licence requests are capped at $500.,Diagramming licence,,
+ITR-184,Mina Quarry,Laptop refresh,1269,2026-03-14,2026-03-14,Yes,,Approved,,Replacement laptop,47,
+ITR-185,Lior Ingram,Admin access,0,2026-03-14,2026-03-14,Yes,,Approved,,Local admin on my laptop,,2025-11-02
+ITR-186,Rhea Sandoval,Laptop refresh,2210,2026-03-16,2026-03-16,Yes,,Declined,"Declined, laptop's only 2 years old (24 months); policy needs 36.","New laptop, current one is slow",24,
+ITR-187,Pax Pellegrini,Laptop refresh,2420,2026-03-16,2026-03-16,Yes,,Approved,,Replacement laptop,48,
+ITR-188,Lior Marchetti,Laptop refresh,1517,2026-03-17,2026-03-17,Yes,,Approved,,Laptop swap for heavier builds,46,
+ITR-189,Wren Ingram,Admin access,0,2026-03-17,2026-03-17,Yes,,Declined,Rejected - no last security training date on the request. We need it to check eligibility for admin.,Local admin on my laptop,,
+ITR-190,Quin Kowalczyk,Laptop refresh,2111,2026-03-18,2026-03-18,Yes,,Approved,,"New laptop, current one is slow",54,
+ITR-191,Rhea Sandoval,Monitor,229,2026-03-18,2026-03-18,Yes,,Approved,,27 inch monitor,,
+ITR-192,Pax Everly,Laptop refresh,2171,2026-03-19,2026-03-19,Yes,,Declined,Not eligible. Laptop is just over 2 years old (25 months) and refresh is at 3 years.,"New laptop, current one is slow",25,
+ITR-193,Sol Kowalczyk,Laptop refresh,1303,2026-03-21,2026-03-21,Yes,,Approved,,Laptop swap for heavier builds,36,
+ITR-194,Kit Gallardo,Laptop refresh,1417,2026-03-22,2026-03-22,Yes,,Declined,"Duplicate of a request you already have open, so closing this one. Note the laptop is 32 months old and won't qualify for refresh until 36 regardless.",Laptop swap for heavier builds,32,
+ITR-195,Kit Dunmore,Laptop refresh,1717,2026-03-22,2026-03-22,Yes,,Declined,"Declined - 18 months old, half the 36 month refresh age.",Replacement laptop,18,
+ITR-196,Esme Pellegrini,Admin access,0,2026-03-22,2026-03-22,Yes,,Declined,"Closing. Training is 435 days old, past the 365 day requirement, though mainly we don't grant new access to people about to leave the company.",Local admin for a client demo,,2025-01-11
+ITR-197,Gus Dunmore,Laptop refresh,1721,2026-03-23,2026-03-23,Yes,,Declined,"Rejected - not eligible, laptop is 20 months old and refresh is every 36 months.",Refresh of my work laptop,20,
+ITR-198,Ivo Dunmore,Admin access,0,2026-03-23,2026-03-23,Yes,,Approved,,Local admin on my laptop,,2025-10-02
+ITR-199,Hana Holloway,Admin access,0,2026-03-23,2026-03-23,Yes,,Declined,"Not approved - security training last done 643 days ago, needs to be in the last 365.",Temporary admin to set up tooling,,2024-06-18
+ITR-200,Pax Everly,Laptop refresh,1984,2026-03-25,2026-03-25,Yes,,Approved,,"New laptop, current one is slow",51,
+ITR-201,Jun Dunmore,Software licence,556,2026-03-25,2026-03-25,Yes,,Declined,Declined: software licence requests are capped at $500.,Design tool licence,,
+ITR-202,Pax Everly,Laptop refresh,2449,2026-03-26,2026-03-26,Yes,,Declined,Please include the age of your current laptop. Declining until we have it.,Laptop swap for heavier builds,,
+ITR-203,Tove Jessup,Laptop refresh,1163,2026-03-26,2026-03-26,Yes,,Declined,"Sorry, not eligible yet. The machine is 28 months old and refreshes happen at 36 months.",Replacement laptop,28,
+ITR-204,Pax Pellegrini,Laptop refresh,1573,2026-03-27,2026-03-27,Yes,,Approved,,"Laptop refresh, battery failing",47,
+ITR-205,Gus Everly,Laptop refresh,1385,2026-03-27,2026-03-27,Yes,,Declined,"Declined. Since you're leaving shortly we aren't provisioning new equipment. Laptop age (29 months, needs 36) wouldn't qualify either.",Laptop swap for heavier builds,29,
+ITR-206,Hana Holloway,Software licence,843,2026-03-29,2026-03-29,Yes,,Declined,Declined: software licence requests are capped at $500.,Profiler licence,,
+ITR-207,Quin Sandoval,Laptop refresh,1818,2026-03-30,2026-03-30,Yes,,Approved,,"New laptop, current one is slow",48,
+ITR-208,Uma Achterberg,Laptop refresh,2433,2026-04-01,2026-04-01,Yes,,Declined,"Declined, but only just - it's 35 months old and the policy needs 36. Resubmit next month once it's past the age line.",Laptop swap for heavier builds,35,
+ITR-209,Femi Dunmore,Laptop refresh,1323,2026-04-02,2026-04-02,Yes,,Declined,Rejected. 21 months is well short of the 36 month refresh cycle.,"Laptop refresh, battery failing",21,
+ITR-210,Ada Thorne,Laptop refresh,2341,2026-04-03,2026-04-03,Yes,,Declined,"Declined, your laptop is 24 months old and we only refresh at 36 months. A battery swap can go through a normal hardware repair ticket.","Laptop refresh, battery failing",24,
+ITR-211,Bram Dunmore,Admin access,0,2026-04-07,2026-04-07,Yes,,Declined,"Declined. Security training is 457 days old, needs to be within the last year (365 days).",Local admin for a client demo,,2025-01-05
+ITR-212,Yara Rasmussen,Monitor,212,2026-04-07,2026-04-07,Yes,,Approved,,27 inch monitor,,
+ITR-213,Ivo Holloway,Laptop refresh,1172,2026-04-08,2026-04-08,Yes,,Declined,Closing - how old is the current laptop? That's not in the request and we can't review a refresh without it.,Replacement laptop,,
+ITR-214,Tove Kowalczyk,Laptop refresh,1782,2026-04-09,2026-04-09,Yes,,Declined,"Contractors aren't covered by the laptop refresh program, so declining. It's also only 19 months old, under the 36 month minimum.","Laptop refresh, battery failing",19,
+ITR-215,Ivo Dunmore,Monitor,496,2026-04-10,2026-04-10,Yes,,Declined,Declined: monitor requests are capped at $400.,Portable monitor,,
+ITR-216,Kit Gallardo,Software licence,834,2026-04-10,2026-04-10,Yes,,Declined,Declined: software licence requests are capped at $500.,Diagramming licence,,
+ITR-217,Dev Everly,Monitor,446,2026-04-11,2026-04-11,Yes,,Declined,Declined: monitor requests are capped at $400.,27 inch monitor,,
+ITR-218,Oona Sandoval,Laptop refresh,1868,2026-04-13,2026-04-13,Yes,,Approved,,"Laptop refresh, battery failing",45,
+ITR-219,Lior Ingram,Laptop refresh,1977,2026-04-14,2026-04-14,Yes,,Declined,Not eligible - 24 months against a 36 month refresh policy.,Refresh of my work laptop,24,
+ITR-220,Cleo Navarro,Laptop refresh,1978,2026-04-14,2026-04-14,Yes,,Approved,,Replacement laptop,47,
+ITR-221,Esme Navarro,Laptop refresh,1994,2026-04-15,2026-04-15,Yes,,Declined,"Rejected, no device age given. Need to know how old the current laptop is before this can be considered.",Laptop swap for heavier builds,,
+ITR-222,Rhea Sandoval,Laptop refresh,1969,2026-04-16,2026-04-16,Yes,,Approved,,Laptop swap for heavier builds,43,
+ITR-223,Hana Holloway,Admin access,0,2026-04-16,2026-04-16,Yes,,Declined,"Sorry, your security training expired 11 days ago (376 days since completion, must be within 365). Rejecting for now.",Local admin on my laptop,,2025-04-05
+ITR-224,Rhea Rasmussen,Admin access,0,2026-04-16,2026-04-16,Yes,,Declined,"Can't approve, security training is stale (568 days, must be under 365).",Temporary admin to set up tooling,,2024-09-25
+ITR-225,Kit Marchetti,Admin access,0,2026-04-17,2026-04-17,Yes,,Declined,"Security training lapsed (386 days since last completion, limit is 365). Can't grant local admin until it's renewed.",Local admin for a client demo,,2025-03-27
+ITR-226,Pax Everly,Admin access,0,2026-04-17,2026-04-17,Yes,,Declined,"Rejected - security awareness training not current (761 days, limit 365).",Temporary admin to set up tooling,,2024-03-17
+ITR-227,Ivo Thorne,Software licence,60,2026-04-17,2026-04-17,Yes,,Approved,,Diagramming licence,,
+ITR-228,Lior Marchetti,Monitor,324,2026-04-18,2026-04-18,Yes,,Approved,,Second monitor,,
+ITR-229,Rhea Sandoval,Software licence,230,2026-04-18,2026-04-18,Yes,,Approved,,Design tool licence,,
+ITR-230,Kit Dunmore,Software licence,322,2026-04-19,2026-04-19,Yes,,Approved,,Diagramming licence,,
+ITR-231,Tove Achterberg,Admin access,0,2026-04-22,2026-04-22,Yes,,Declined,No - security training is 697 days old and admin needs it within 365.,Local admin on my laptop,,2024-05-25
+ITR-232,Pax Holloway,Laptop refresh,2225,2026-04-23,2026-04-23,Yes,,Declined,"Declined. Laptop is 24 months old (minimum 36 for refresh) and is currently reported lost, under investigation.",Laptop swap for heavier builds,24,
+ITR-233,Nils Marchetti,Laptop refresh,1697,2026-04-25,2026-04-25,Yes,,Approved,,Refresh of my work laptop,41,
+ITR-234,Gus Everly,Monitor,546,2026-04-27,2026-04-27,Yes,,Declined,Declined: monitor requests are capped at $400.,Second monitor,,
+ITR-235,Quin Everly,Laptop refresh,1456,2026-04-29,2026-04-29,Yes,,Approved,,Refresh of my work laptop,36,
+ITR-236,Gus Everly,Laptop refresh,1313,2026-04-30,2026-04-30,Yes,,Declined,"Laptop was issued 23 months ago and our refresh cycle is 36 months, so this can't go ahead. Log a repair ticket for the battery if it's getting worse.","Laptop refresh, battery failing",23,
+ITR-237,Sol Kowalczyk,Admin access,0,2026-05-01,2026-05-01,Yes,,Declined,"Closing - security training has lapsed (415 days, requirement 365). Resubmit once it's done.",Temporary admin to set up tooling,,2025-03-12
+ITR-238,Quin Sandoval,Software licence,780,2026-05-02,2026-05-02,Yes,,Declined,Declined: software licence requests are capped at $500.,Diagramming licence,,
+ITR-239,Quin Kowalczyk,Admin access,0,2026-05-03,2026-05-03,Yes,,Declined,"Hey, your security training is way out of date (602 days). We need it done within the past 365 days for any admin grant.",Admin rights for driver installs,,2024-09-08
+ITR-240,Yara Navarro,Monitor,264,2026-05-04,2026-05-04,Yes,,Approved,,Second monitor,,
+ITR-241,Oona Sandoval,Software licence,485,2026-05-04,2026-05-04,Yes,,Approved,,Diagramming licence,,
+ITR-242,Cleo Gallardo,Laptop refresh,1253,2026-05-05,2026-05-05,Yes,,Declined,Declined. The laptop is 26 months old; refresh eligibility starts at 36 months.,Replacement laptop,26,
+ITR-243,Sol Navarro,Laptop refresh,1362,2026-05-08,2026-05-08,Yes,,Declined,Unfortunately can't approve. 25 months is short of the 3 years required for a refresh.,Refresh of my work laptop,25,
+ITR-244,Wren Belloc,Admin access,0,2026-05-11,2026-05-11,Yes,,Declined,"Closing as duplicate, you already have another open request for this. Training's also 677 days old, admin needs within 365.",Admin rights for driver installs,,2024-07-03
+ITR-245,Yara Navarro,Laptop refresh,2049,2026-05-12,2026-05-12,Yes,,Declined,Declined. Refreshes are at 36 months and this unit is at 25.,Replacement laptop,25,
+ITR-246,Mina Ingram,Software licence,112,2026-05-12,2026-05-12,Yes,,Approved,,Profiler licence,,
+ITR-247,Femi Dunmore,Laptop refresh,2424,2026-05-13,2026-05-13,Yes,,Declined,"Rejected. That device is currently flagged as lost and under investigation, so nothing moves until that's resolved. Separately, it's 21 months old and wouldn't meet the 36 month refresh rule.",Replacement laptop,21,
+ITR-248,Ivo Holloway,Admin access,0,2026-05-14,2026-05-14,Yes,,Approved,,Local admin on my laptop,,2026-01-02
+ITR-249,Gus Everly,Admin access,0,2026-05-15,2026-05-15,Yes,,Approved,,Admin rights for driver installs,,2025-05-22
+ITR-250,Bram Dunmore,Monitor,610,2026-05-19,2026-05-19,Yes,,Declined,Declined: monitor requests are capped at $400.,27 inch monitor,,
+ITR-251,Cleo Lindqvist,Laptop refresh,1805,2026-05-22,2026-05-22,Yes,,Approved,,Replacement laptop,37,
+ITR-252,Cleo Jessup,Laptop refresh,1917,2026-05-22,2026-05-22,Yes,,Declined,"Closing this as a duplicate, you've got another open request for the same thing. Also worth knowing the laptop is 18 months old and refresh is at 36.","New laptop, current one is slow",18,
+ITR-253,Bram Dunmore,Monitor,286,2026-05-22,2026-05-22,Yes,,Approved,,Portable monitor,,
+ITR-254,Sol Jessup,Laptop refresh,2075,2026-05-24,2026-05-24,Yes,,Declined,"Declined. The lease on this unit runs out next quarter and it gets swapped then anyway; it's also only 26 months old, under the 36 month minimum.",Laptop swap for heavier builds,26,
+ITR-255,Ivo Dunmore,Admin access,0,2026-05-24,2026-05-24,Yes,,Declined,Declined. Please complete your annual security training first; last completion was 473 days ago and admin needs within 365.,Admin rights for driver installs,,2025-02-05
+ITR-256,Tove Achterberg,Laptop refresh,1950,2026-05-27,2026-05-27,Yes,,Declined,"Declining - device age 27 months, refresh at 36.","New laptop, current one is slow",27,
+ITR-257,Dev Everly,Admin access,0,2026-05-28,2026-05-28,Yes,,Approved,,Admin rights for driver installs,,2025-06-08
+ITR-258,Gus Everly,Admin access,0,2026-05-29,2026-05-29,Yes,,Declined,"Can't help with this one until you redo the security course, it's been 812 days and the cutoff for admin is 365.",Admin rights for driver installs,,2024-03-08
+ITR-259,Rhea Quarry,Software licence,605,2026-05-29,2026-05-29,Yes,,Declined,Declined: software licence requests are capped at $500.,Profiler licence,,
+ITR-260,Dev Everly,Laptop refresh,2210,2026-05-30,2026-05-30,Yes,,Approved,,Laptop swap for heavier builds,48,
+ITR-261,Rhea Rasmussen,Laptop refresh,1531,2026-05-30,2026-05-30,Yes,,Declined,Rejected: request is missing the current laptop's age.,Laptop swap for heavier builds,,
+ITR-262,Cleo Jessup,Laptop refresh,2352,2026-05-31,2026-05-31,Yes,,Approved,,"Laptop refresh, battery failing",46,
+ITR-263,Ada Everly,Admin access,0,2026-06-01,2026-06-01,Yes,,Declined,Security training was over two years ago (789 days). Admin access needs it within the last 365 days. Rejected.,Admin access for the build machine,,2024-04-03
+ITR-264,Cleo Lindqvist,Admin access,0,2026-06-01,2026-06-01,Yes,,Declined,"Declining - last security training was 529 days ago, admin requires within 365.",Temporary admin to set up tooling,,2024-12-19
+ITR-265,Tove Kowalczyk,Software licence,135,2026-06-01,2026-06-01,Yes,,Approved,,Diagramming licence,,
+ITR-266,Nils Marchetti,Admin access,0,2026-06-02,2026-06-02,Yes,,Approved,,Admin access for the build machine,,2025-07-11
+ITR-267,Pax Kowalczyk,Admin access,0,2026-06-02,2026-06-02,Yes,,Declined,Security training is out of date at 430 days. Admin needs it within 365. Rejected.,Temporary admin to set up tooling,,2025-03-29
+ITR-268,Yara Rasmussen,Admin access,0,2026-06-02,2026-06-02,Yes,,Declined,"Training lapsed by 18 days (383 vs 365). Declined, resubmit after completing it.",Local admin for a client demo,,2025-05-15
+ITR-269,Cleo Lindqvist,Laptop refresh,1267,2026-06-03,2026-06-03,Yes,,Declined,"Laptop is 30 months old. We refresh at 36, so this is declined for now.",Refresh of my work laptop,30,
+ITR-270,Femi Dunmore,Admin access,0,2026-06-03,2026-06-03,Yes,,Approved,,Temporary admin to set up tooling,,2026-02-16
+ITR-271,Tove Marchetti,Laptop refresh,2224,2026-06-04,2026-06-04,Yes,,Approved,,Refresh of my work laptop,52,
+ITR-272,Oona Sandoval,Monitor,184,2026-06-05,2026-06-05,Yes,,Approved,,Portable monitor,,
+ITR-273,Pax Kowalczyk,Laptop refresh,1195,2026-06-06,2026-06-06,Yes,,Approved,,Replacement laptop,36,
+ITR-274,Tove Marchetti,Monitor,312,2026-06-07,2026-06-07,Yes,,Approved,,Portable monitor,,
+ITR-275,Ivo Holloway,Laptop refresh,2183,2026-06-11,2026-06-11,Yes,,Declined,"Not approved under refresh policy: 25 months, minimum 36.",Replacement laptop,25,
+ITR-276,Mina Holloway,Laptop refresh,1956,2026-06-12,2026-06-12,Yes,,Declined,"Declined - lease expires next quarter so it'll be swapped then. Side note, at 27 months it's under the 36 month refresh age too.",Laptop swap for heavier builds,27,
+ITR-277,Ada Everly,Laptop refresh,1580,2026-06-13,2026-06-13,Yes,,Declined,"Closing - please tell us how old the current machine is and resubmit, it isn't stated anywhere on the ticket.",Replacement laptop,,
+ITR-278,Lior Ingram,Software licence,587,2026-06-13,2026-06-13,Yes,,Declined,Declined: software licence requests are capped at $500.,Profiler licence,,
+ITR-279,Ada Thorne,Monitor,545,2026-06-14,2026-06-14,Yes,,Declined,Declined: monitor requests are capped at $400.,27 inch monitor,,
+ITR-280,Cleo Lindqvist,Laptop refresh,1231,2026-06-16,2026-06-16,Yes,,Approved,,"Laptop refresh, battery failing",48,
+ITR-281,Jun Dunmore,Admin access,0,2026-06-19,2026-06-19,Yes,,Approved,,Temporary admin to set up tooling,,2026-04-19
+ITR-282,Kit Dunmore,Monitor,380,2026-06-19,2026-06-19,Yes,,Approved,,Portable monitor,,
+ITR-283,Tove Marchetti,Laptop refresh,2080,2026-06-20,2026-06-20,Yes,,Approved,,"New laptop, current one is slow",37,
+ITR-284,Esme Pellegrini,Laptop refresh,1216,2026-06-20,2026-06-20,Yes,,Declined,"Declining. Lease on this laptop ends next quarter, which is when it gets swapped out.",Laptop swap for heavier builds,45,
+ITR-285,Sol Navarro,Admin access,0,2026-06-20,2026-06-20,Yes,,Approved,,Temporary admin to set up tooling,,2026-01-21
+ITR-286,Femi Dunmore,Admin access,0,2026-06-20,2026-06-20,Yes,,Declined,"Declined. Your role doesn't call for local admin, and your security training was 796 days ago against the 365 day requirement.",Local admin on my laptop,,2024-04-15
+ITR-287,Gus Everly,Admin access,0,2026-06-20,2026-06-20,Yes,,Declined,Declined. Last security training 707 days ago; admin access needs one within 365.,Temporary admin to set up tooling,,2024-07-13
+ITR-288,Vik Pellegrini,Monitor,498,2026-06-20,2026-06-20,Yes,,Declined,Declined: monitor requests are capped at $400.,Portable monitor,,
+ITR-289,Ivo Holloway,Laptop refresh,1311,2026-06-24,2026-06-24,Yes,,Approved,,Replacement laptop,40,
+ITR-290,Rhea Sandoval,Admin access,0,2026-06-24,2026-06-24,Yes,,Declined,Closing. Last security training: 811 days ago. Requirement for admin: within 365.,Local admin for a client demo,,2024-04-04
+ITR-291,Cleo Navarro,Admin access,0,2026-06-25,2026-06-25,Yes,,Approved,,Admin rights for driver installs,,2026-04-11
+ITR-292,Sol Jessup,Admin access,0,2026-06-25,2026-06-25,Yes,,Declined,"Admin for the build machine needs a current security training record. Yours is 682 days old (limit 365), so rejecting.",Admin access for the build machine,,2024-08-12
+ITR-293,Ada Quarry,Admin access,0,2026-06-26,2026-06-26,Yes,,Declined,"Rejected: security training 395 days ago, 30 days past the 365 limit.",Admin access for the build machine,,2025-05-27
+ITR-294,Quin Everly,Monitor,168,2026-06-26,2026-06-26,Yes,,Approved,,Second monitor,,
+ITR-295,Rhea Sandoval,Laptop refresh,1928,2026-06-29,2026-06-29,Yes,,Declined,"Rejected. Your device is reported lost and that investigation is still open. It's also 27 months old, below the 36 month refresh threshold.",Refresh of my work laptop,27,
+ITR-296,Ada Marchetti,Admin access,0,2026-06-30,2026-06-30,Yes,,Approved,,Temporary admin to set up tooling,,2026-03-05
+ITR-297,Pax Holloway,Software licence,626,2026-06-30,2026-06-30,Yes,,Declined,Declined: software licence requests are capped at $500.,Design tool licence,,
+ITR-298,Mina Ingram,Admin access,0,2026-07-02,2026-07-02,Yes,,Declined,"Rejecting, 717 days since security training. Must be within 365 for admin.",Temporary admin to set up tooling,,2024-07-15
+ITR-299,Pax Holloway,Admin access,0,2026-07-05,2026-07-05,Yes,,Declined,"Rejected. There's a security exception open on your account, and your last security training was 571 days ago (must be within 365).",Local admin for a client demo,,2024-12-11
+ITR-300,Pax Everly,Admin access,0,2026-07-05,2026-07-05,Yes,,Approved,,Admin rights for driver installs,,2025-07-16
+ITR-301,Pax Holloway,Software licence,395,2026-07-06,2026-07-06,Yes,,Approved,,Profiler licence,,
+ITR-302,Jun Dunmore,Laptop refresh,1323,2026-07-09,2026-07-09,Yes,,Declined,We need the age of your current laptop to evaluate a refresh and it's missing from the request. Please resubmit with that.,"New laptop, current one is slow",,
+ITR-303,Rhea Sandoval,Laptop refresh,1744,2026-07-09,2026-07-09,Yes,,Declined,Declining. 30 months is short of the 36 month refresh age.,Laptop swap for heavier builds,30,
+ITR-304,Oona Gallardo,Laptop refresh,1963,2026-07-09,2026-07-09,Yes,,Approved,,"New laptop, current one is slow",39,
+ITR-305,Gus Dunmore,Admin access,0,2026-07-09,2026-07-09,Yes,,Declined,"Can't approve - a security exception is currently open against your account. Also, security training is overdue (466 days, max 365).",Local admin on my laptop,,2025-03-30
+ITR-306,Pax Everly,Laptop refresh,2287,2026-07-10,2026-07-10,Yes,,Approved,,Replacement laptop,51,
+ITR-307,Kit Dunmore,Software licence,167,2026-07-10,2026-07-10,Yes,,Approved,,Profiler licence,,
+ITR-308,Cleo Navarro,Admin access,0,2026-07-11,2026-07-11,Yes,,Declined,"Rejected. Your line manager needs to raise admin requests, not you. Security training is 434 days old as well, past the 365 day limit.",Admin rights for driver installs,,2025-05-03
+ITR-309,Wren Belloc,Admin access,0,2026-07-12,2026-07-12,Yes,,Approved,,Admin access for the build machine,,2026-01-15
+ITR-310,Vik Pellegrini,Laptop refresh,1575,2026-07-13,2026-07-13,Yes,,Approved,,Refresh of my work laptop,48,
+ITR-311,Ivo Holloway,Laptop refresh,1776,2026-07-13,2026-07-13,Yes,,Declined,"This one doesn't meet the refresh policy: current laptop is 30 months old, minimum is 36.",Refresh of my work laptop,30,
+ITR-312,Kit Everly,Laptop refresh,2167,2026-07-14,2026-07-14,Yes,,Declined,"Two months short: laptop is 34 months, refresh is at 36. Declined for now.",Replacement laptop,34,
+ITR-313,Sol Jessup,Laptop refresh,1198,2026-07-15,2026-07-15,Yes,,Declined,"Closing. As you're leaving the company soon we won't be issuing new hardware. The laptop is also 32 months old, under the 36 month refresh line.",Replacement laptop,32,
+ITR-314,Kit Marchetti,Laptop refresh,2448,2026-07-16,2026-07-16,Yes,,Declined,"Sorry, this one's a no for now. Your laptop is 21 months old and we refresh at 36.","Laptop refresh, battery failing",21,
+ITR-315,Jun Dunmore,Laptop refresh,1417,2026-07-17,2026-07-17,Yes,,Declined,Thanks for the request. Unfortunately at 31 months the laptop isn't yet due; refresh eligibility starts at 36 months.,"New laptop, current one is slow",31,
+ITR-316,Wren Ingram,Laptop refresh,2403,2026-07-17,2026-07-17,Yes,,Approved,,Refresh of my work laptop,45,
+ITR-317,Mina Ingram,Monitor,177,2026-07-17,2026-07-17,Yes,,Approved,,27 inch monitor,,
+ITR-318,Lior Marchetti,Software licence,680,2026-07-17,2026-07-17,Yes,,Declined,Declined: software licence requests are capped at $500.,Design tool licence,,
+ITR-319,Ada Gallardo,Laptop refresh,1668,2026-07-18,2026-07-18,Yes,,Declined,Holding off on this: the lease ends next quarter and the machine gets replaced then as standard. Declining the early swap.,Laptop swap for heavier builds,37,
+ITR-320,Nils Fairclough,Admin access,0,2026-07-18,2026-07-18,Yes,,Approved,,Temporary admin to set up tooling,,2026-02-16
+ITR-321,Jun Dunmore,Admin access,0,2026-07-21,2026-07-21,Yes,,Declined,"Rejected: security training expired, last done 623 days ago (needs to be within 365 days).",Admin rights for driver installs,,2024-11-05
+ITR-322,Ada Gallardo,Laptop refresh,1896,2026-07-22,2026-07-22,Yes,,Approved,,"Laptop refresh, battery failing",39,
+ITR-323,Esme Pellegrini,Admin access,0,2026-07-22,2026-07-22,Yes,,Approved,,Temporary admin to set up tooling,,2026-03-23
+ITR-324,Yara Rasmussen,Laptop refresh,1782,2026-07-23,2026-07-23,Yes,,Declined,"Rejected. This needs to be raised by your line manager, not by you directly, and in any case the laptop is 33 months old against a 36 month refresh minimum.",Refresh of my work laptop,33,
+ITR-325,Tove Achterberg,Laptop refresh,2407,2026-07-23,2026-07-23,Yes,,Approved,,"New laptop, current one is slow",45,
+ITR-326,Lior Marchetti,Admin access,0,2026-07-23,2026-07-23,Yes,,Declined,Declined. Your security training record is 813 days old; the admin policy wants 365 days or less.,Admin access for the build machine,,2024-05-01
+ITR-327,Quin Sandoval,Laptop refresh,1363,2026-07-24,2026-07-24,Yes,,Declined,"Rejected, ticket doesn't state the laptop's age. Resubmit with how long you've had it.",Refresh of my work laptop,,
+ITR-328,Sol Navarro,Software licence,320,2026-07-25,2026-07-25,Yes,,Approved,,Diagramming licence,,
+ITR-329,Tove Jessup,Laptop refresh,2445,2026-07-28,2026-07-28,Yes,,Approved,,"Laptop refresh, battery failing",43,
+ITR-330,Mina Holloway,Laptop refresh,2330,2026-07-28,2026-07-28,Yes,,Declined,Too new for a refresh at 24 months (minimum 36). Rejected.,Laptop swap for heavier builds,24,
+ITR-331,Cleo Gallardo,Admin access,0,2026-07-29,2026-07-29,Yes,,Declined,"Rejected - contractors aren't eligible for admin rights. Training's also lapsed, 619 days against the 365 day rule.",Admin rights for driver installs,,2024-11-17
+ITR-332,Ada Everly,Laptop refresh,2180,2026-07-30,2026-07-30,Yes,,Declined,"Close, but not yet: the machine is 34 months old and refresh needs 36. Raise it again in a couple of months.",Refresh of my work laptop,34,
+ITR-333,Jun Dunmore,Laptop refresh,1586,2026-07-30,2026-07-30,Yes,,Declined,"No, sorry. 27 months old, and the refresh policy is 36 months.","New laptop, current one is slow",27,
+ITR-334,Pax Holloway,Admin access,0,2026-07-30,2026-07-30,Yes,,Declined,"Not approved: security training lapsed at 546 days, policy max 365.",Local admin on my laptop,,2025-01-30
+ITR-335,Sol Kowalczyk,Admin access,0,2026-07-30,2026-07-30,Yes,,Declined,Declined. Needs to be raised by your line manager. Also your security training was 592 days ago and admin requires it within 365.,Temporary admin to set up tooling,,2024-12-15
+ITR-336,Nils Marchetti,Admin access,0,2026-07-31,2026-07-31,Yes,,Declined,"Admin requires security training in the past year. Yours is 634 days old, so this is declined.",Admin rights for driver installs,,2024-11-04
+ITR-337,Femi Dunmore,Admin access,0,2026-07-31,2026-07-31,Yes,,Declined,"Can't grant this, security training last completed 479 days ago vs. a 365 day requirement.",Local admin on my laptop,,2025-04-08
+ITR-338,Nils Marchetti,Software licence,818,2026-07-31,2026-07-31,Yes,,Declined,Declined: software licence requests are capped at $500.,Profiler licence,,
+ITR-339,Rhea Sandoval,Laptop refresh,2435,2026-08-01,2026-08-01,Yes,,Declined,"Declined. It's 31 months old so under the 36 month refresh rule, and the lease ends next quarter when it'll be swapped regardless.",Laptop swap for heavier builds,31,
+ITR-340,Nils Marchetti,Laptop refresh,2359,2026-08-02,2026-08-02,Yes,,Approved,,Laptop swap for heavier builds,41,
+ITR-341,Gus Dunmore,Laptop refresh,1228,2026-08-02,2026-08-02,Yes,,Declined,"Declining, device is 31 months old. Policy minimum for refresh is 36 months, so check back in 5 months.",Refresh of my work laptop,31,
+ITR-342,Ivo Castellan,Admin access,0,2026-08-06,2026-08-06,Yes,,Declined,Rejected - your last security training was 446 days ago and admin access requires it within the last year. Complete the course and resubmit.,Local admin for a client demo,,2025-05-17
+ITR-343,Wren Ingram,Laptop refresh,1622,2026-08-08,2026-08-08,Yes,,Declined,"Declined. Only 21 months on this machine, policy requires 36 before a refresh.",Laptop swap for heavier builds,21,
+ITR-344,Jun Dunmore,Software licence,240,2026-08-08,2026-08-08,Yes,,Approved,,Design tool licence,,
+ITR-345,Ada Gallardo,Software licence,201,2026-08-08,2026-08-08,Yes,,Approved,,Profiler licence,,
+ITR-346,Ivo Castellan,Laptop refresh,2053,2026-08-09,2026-08-09,Yes,,Declined,"Not approving. You're on your way out of the company so we aren't issuing new kit, and the laptop is only 27 months old anyway against a 36 month refresh cycle.","Laptop refresh, battery failing",27,
+ITR-347,Kit Marchetti,Software licence,435,2026-08-09,2026-08-09,Yes,,Approved,,Profiler licence,,
+ITR-348,Ada Gallardo,Monitor,510,2026-08-11,2026-08-11,Yes,,Declined,Declined: monitor requests are capped at $400.,27 inch monitor,,
+ITR-349,Dev Everly,Admin access,0,2026-08-13,2026-08-13,Yes,,Approved,,Temporary admin to set up tooling,,2025-12-16
+ITR-350,Ada Thorne,Admin access,0,2026-08-14,2026-08-14,Yes,,Declined,"Declined, security training expired (414 days since completion vs 365 allowed). Redo it and re-raise.",Admin rights for driver installs,,2025-06-26
+ITR-351,Ivo Dunmore,Laptop refresh,1459,2026-08-15,2026-08-15,Yes,,Approved,,"New laptop, current one is slow",54,
+ITR-352,Sol Jessup,Monitor,440,2026-08-15,2026-08-15,Yes,,Declined,Declined: monitor requests are capped at $400.,Portable monitor,,
+ITR-353,Kit Achterberg,Monitor,395,2026-08-15,2026-08-15,Yes,,Approved,,27 inch monitor,,
+ITR-354,Yara Rasmussen,Laptop refresh,2210,2026-08-16,2026-08-16,Yes,,Declined,"Rejected per refresh policy (current device 23 months, minimum 36).","Laptop refresh, battery failing",23,
+ITR-355,Uma Achterberg,Monitor,575,2026-08-16,2026-08-16,Yes,,Declined,Declined: monitor requests are capped at $400.,Second monitor,,
+ITR-356,Pax Kowalczyk,Laptop refresh,1210,2026-08-17,2026-08-17,Yes,,Declined,"Laptop is 32 months old, our policy requires 36. Not approved.",Replacement laptop,32,
+ITR-357,Rhea Rasmussen,Laptop refresh,2449,2026-08-17,2026-08-17,Yes,,Declined,"Hi, laptop is 31 months old and refresh is from 36 months, so declining this one.",Replacement laptop,31,
+ITR-358,Wren Belloc,Laptop refresh,1649,2026-08-19,2026-08-19,Yes,,Declined,"Sorry, declined. 23 month old device; refresh requires 36.",Laptop swap for heavier builds,23,
+ITR-359,Ada Quarry,Laptop refresh,1845,2026-08-19,2026-08-19,Yes,,Approved,,Replacement laptop,40,
+ITR-360,Wren Ingram,Laptop refresh,1547,2026-08-19,2026-08-19,Yes,,Approved,,"New laptop, current one is slow",39,
+ITR-361,Lior Ingram,Laptop refresh,2344,2026-08-19,2026-08-19,Yes,,Approved,,Replacement laptop,50,
+ITR-362,Rhea Sandoval,Laptop refresh,1939,2026-08-21,2026-08-21,Yes,,Declined,"Rejecting: device is 19 months old, refresh policy is 36 months minimum. If it's genuinely slow, open an incident and we'll take a look.","New laptop, current one is slow",19,
+ITR-363,Hana Lindqvist,Admin access,0,2026-08-21,2026-08-21,Yes,,Declined,Not granting this. You're leaving the company soon so no new access is being issued. Your security training is also out of date at 411 days (needs to be within 365).,Temporary admin to set up tooling,,2025-07-06
+ITR-364,Lior Jessup,Admin access,0,2026-08-22,2026-08-22,Yes,,Declined,"Declined: 519 days since your security training, needs to be under 365 for local admin.",Local admin on my laptop,,2025-03-21
+ITR-365,Esme Navarro,Admin access,0,2026-08-24,2026-08-24,Yes,,Declined,"Can't grant admin, security training is 570 days old (max 365).",Admin access for the build machine,,2025-01-31
+ITR-366,Tove Marchetti,Laptop refresh,1727,2026-08-25,2026-08-25,Yes,,Approved,,Laptop swap for heavier builds,50,
+ITR-367,Ada Everly,Laptop refresh,1622,2026-08-25,2026-08-25,Yes,,Approved,,"Laptop refresh, battery failing",54,
+ITR-368,Jun Dunmore,Laptop refresh,1328,2026-08-25,2026-08-25,Yes,,Approved,,Replacement laptop,51,
+ITR-369,Ivo Dunmore,Admin access,0,2026-08-25,2026-08-25,Yes,,Approved,,Temporary admin to set up tooling,,2026-06-20
+ITR-370,Gus Dunmore,Laptop refresh,1854,2026-08-26,2026-08-26,Yes,,Approved,,"New laptop, current one is slow",44,
+ITR-371,Femi Dunmore,Laptop refresh,2140,2026-08-27,2026-08-27,Yes,,Declined,Can't do this one. 29 months old vs. the 36 month refresh requirement.,"New laptop, current one is slow",29,
+ITR-372,Ivo Thorne,Admin access,0,2026-08-27,2026-08-27,Yes,,Approved,,Temporary admin to set up tooling,,2025-12-27
+ITR-373,Rhea Ingram,Laptop refresh,2010,2026-08-28,2026-08-28,Yes,,Declined,"Declined - device is 28 months old (refresh at 36), and it's also currently listed as lost with an investigation open.","Laptop refresh, battery failing",28,
+ITR-374,Kit Gallardo,Laptop refresh,2026,2026-08-28,2026-08-28,Yes,,Approved,,"Laptop refresh, battery failing",37,
+ITR-375,Oona Sandoval,Admin access,0,2026-08-30,2026-08-30,Yes,,Declined,"Declined: security training is 454 days old, admin needs it in the last 365 days.",Admin rights for driver installs,,2025-06-02
+ITR-376,Hana Lindqvist,Laptop refresh,2105,2026-09-01,2026-09-01,Yes,,Declined,"Declining. Contractor accounts aren't eligible for laptop refreshes, and this one's only 22 months old against the 36 month cycle anyway.",Laptop swap for heavier builds,22,
+ITR-377,Ada Thorne,Laptop refresh,2181,2026-09-01,2026-09-01,Yes,,Approved,,Refresh of my work laptop,50,
+ITR-378,Ada Thorne,Admin access,0,2026-09-01,2026-09-01,Yes,,Declined,"Closing as a duplicate of your other open request. Heads up that your security training is 380 days old, just past the 365 day limit, so renew it before re-raising.",Admin access for the build machine,,2025-08-17
+ITR-379,Xan Okafor,Admin access,0,2026-09-01,2026-09-01,Yes,,Declined,"Declining. Admin requests have to come from your line manager. Your security training was also 764 days ago, past the 365 day window.",Temporary admin to set up tooling,,2024-07-29
+ITR-380,Ivo Holloway,Admin access,0,2026-09-02,2026-09-02,Yes,,Declined,"Declined: training completed 710 days ago, policy requires within 365.",Temporary admin to set up tooling,,2024-09-22
+ITR-381,Cleo Jessup,Software licence,362,2026-09-02,2026-09-02,Yes,,Approved,,Profiler licence,,
+ITR-382,Gus Everly,Admin access,0,2026-09-04,2026-09-04,Yes,,Declined,"Sorry, admin access needs security training from the last 12 months and your most recent was 705 days ago. Please complete it and raise a new ticket.",Temporary admin to set up tooling,,2024-09-29
+ITR-383,Gus Dunmore,Laptop refresh,2306,2026-09-07,2026-09-07,Yes,,Declined,"Declined, current laptop 28 months, refresh threshold 36.",Laptop swap for heavier builds,28,
+ITR-384,Ivo Holloway,Monitor,327,2026-09-07,2026-09-07,Yes,,Approved,,27 inch monitor,,
+ITR-385,Ada Everly,Laptop refresh,1737,2026-09-11,2026-09-11,Yes,,Declined,Declined as incomplete - the age of the existing laptop isn't stated anywhere in the request.,"Laptop refresh, battery failing",,
+ITR-386,Xan Okafor,Laptop refresh,1485,2026-09-12,2026-09-12,Yes,,Approved,,Refresh of my work laptop,51,
+ITR-387,Jun Dunmore,Admin access,0,2026-09-14,2026-09-14,Yes,,Approved,,Local admin for a client demo,,2026-08-14
+ITR-388,Oona Gallardo,Laptop refresh,1746,2026-09-15,2026-09-15,Yes,,Approved,,"New laptop, current one is slow",46,
+ITR-389,Bram Dunmore,Admin access,0,2026-09-15,2026-09-15,Yes,,Declined,"Declined, security training out of date: 476 days since last completion, requirement is within 365.",Local admin for a client demo,,2025-05-27
+ITR-390,Tove Marchetti,Admin access,0,2026-09-16,2026-09-16,Yes,,Approved,,Admin access for the build machine,,2026-04-22
+ITR-391,Xan Okafor,Monitor,631,2026-09-16,2026-09-16,Yes,,Declined,Declined: monitor requests are capped at $400.,27 inch monitor,,
+ITR-392,Ivo Holloway,Laptop refresh,1450,2026-09-19,2026-09-19,Yes,,Declined,"32 months old, needs to be 36 for a refresh. Rejected.","New laptop, current one is slow",32,
+ITR-393,Mina Quarry,Laptop refresh,2100,2026-09-20,2026-09-20,Yes,,Approved,,Refresh of my work laptop,36,
+ITR-394,Ada Everly,Laptop refresh,1919,2026-09-21,2026-09-21,Yes,,Approved,,Refresh of my work laptop,54,
+ITR-395,Dev Everly,Admin access,0,2026-09-21,2026-09-21,Yes,,Approved,,Local admin for a client demo,,2025-10-02
+ITR-396,Rhea Ingram,Laptop refresh,1527,2026-09-24,2026-09-24,Yes,,Approved,,Laptop swap for heavier builds,45,
+ITR-397,Pax Pellegrini,Laptop refresh,2000,2026-09-24,2026-09-24,Yes,,Approved,,Refresh of my work laptop,39,
+ITR-398,Yara Rasmussen,Monitor,293,2026-09-26,2026-09-26,Yes,,Approved,,27 inch monitor,,
+ITR-399,Dev Everly,Admin access,0,2026-09-28,2026-09-28,Yes,,Approved,,Admin access for the build machine,,2026-08-18
+ITR-400,Cleo Lindqvist,Laptop refresh,1169,2026-09-29,2026-09-29,Yes,,Declined,"Can't assess this, the ticket doesn't mention how old the current laptop is. Please add the purchase date or age and raise it again.","Laptop refresh, battery failing",,
+ITR-401,Sol Kowalczyk,Laptop refresh,1225,2026-09-29,2026-09-29,Yes,,Declined,"25 months old, so this falls short of the 36-month refresh policy. Declined.",Laptop swap for heavier builds,25,
+ITR-402,Kit Dunmore,Monitor,418,2026-09-30,2026-09-30,Yes,,Declined,Declined: monitor requests are capped at $400.,27 inch monitor,,
+ITR-403,Dev Everly,Monitor,490,2026-09-30,2026-09-30,Yes,,Declined,Declined: monitor requests are capped at $400.,Portable monitor,,
+ITR-404,Dev Everly,Laptop refresh,2146,2026-10-01,2026-10-01,Yes,,Approved,,Laptop swap for heavier builds,47,
+ITR-405,Mina Holloway,Admin access,0,2026-10-01,2026-10-01,Yes,,Declined,This has to be submitted by your line manager. Closing.,Temporary admin to set up tooling,,2026-09-05
+ITR-406,Cleo Lindqvist,Software licence,94,2026-10-02,2026-10-02,Yes,,Approved,,Profiler licence,,
+ITR-407,Rhea Ingram,Admin access,0,2026-10-03,2026-10-03,Yes,,Approved,,Admin access for the build machine,,2026-01-23
+ITR-408,Dev Everly,Laptop refresh,2441,2026-10-04,2026-10-04,Yes,,Declined,"Not due for refresh - 27 months in, needs to be 36.",Laptop swap for heavier builds,27,
+ITR-409,Tove Kowalczyk,Software licence,307,2026-10-04,2026-10-04,Yes,,Approved,,Profiler licence,,
+ITR-410,Cleo Gallardo,Laptop refresh,1166,2026-10-05,2026-10-05,Yes,,Declined,"declined - 21 mo old, policy says 36","Laptop refresh, battery failing",21,
+ITR-411,Ada Thorne,Laptop refresh,2317,2026-10-05,2026-10-05,Yes,,Declined,"Rejected: device is 20 months old, well under the 36-month refresh threshold.","New laptop, current one is slow",20,
+ITR-412,Bram Dunmore,Laptop refresh,1191,2026-10-05,2026-10-05,Yes,,Approved,,"New laptop, current one is slow",38,
+ITR-413,Wren Ingram,Monitor,363,2026-10-05,2026-10-05,Yes,,Approved,,Portable monitor,,
+ITR-414,Nils Marchetti,Laptop refresh,1310,2026-10-06,2026-10-06,Yes,,Approved,,Replacement laptop,47,
+ITR-415,Tove Kowalczyk,Monitor,372,2026-10-06,2026-10-06,Yes,,Approved,,27 inch monitor,,
+ITR-416,Ivo Dunmore,Admin access,0,2026-10-07,2026-10-07,Yes,,Declined,Your security training is 456 days old and needs to be within 365 for admin access. Not approved.,Local admin on my laptop,,2025-07-08
+ITR-417,Tove Marchetti,Laptop refresh,2150,2026-10-10,2026-10-10,Yes,,Declined,Not approved. The current laptop is under two years old (23 months) and refresh starts at 36.,Refresh of my work laptop,23,
+ITR-418,Quin Kowalczyk,Laptop refresh,2408,2026-10-10,2026-10-10,Yes,,Declined,Closing. At 27 months this laptop isn't due for refresh; the cycle is 36 months.,"New laptop, current one is slow",27,
+ITR-419,Tove Achterberg,Software licence,470,2026-10-12,2026-10-12,Yes,,Approved,,Diagramming licence,,
+ITR-420,Gus Everly,Laptop refresh,2429,2026-10-13,2026-10-13,Yes,,Approved,,Replacement laptop,41,
+ITR-421,Pax Kowalczyk,Admin access,0,2026-10-13,2026-10-13,Yes,,Declined,"Declined. There's already an open request for this same access, and your security training was last done 777 days ago; admin needs it within the past 365.",Local admin for a client demo,,2024-08-27
+ITR-422,Esme Navarro,Monitor,412,2026-10-13,2026-10-13,Yes,,Declined,Declined: monitor requests are capped at $400.,Second monitor,,
+ITR-423,Quin Everly,Software licence,799,2026-10-13,2026-10-13,Yes,,Declined,Declined: software licence requests are capped at $500.,Profiler licence,,
+ITR-424,Pax Kowalczyk,Laptop refresh,1874,2026-10-14,2026-10-14,Yes,,Approved,,Refresh of my work laptop,50,
+ITR-425,Kit Dunmore,Laptop refresh,1960,2026-10-17,2026-10-17,Yes,,Approved,,Replacement laptop,46,
+ITR-426,Ada Thorne,Admin access,0,2026-10-21,2026-10-21,Yes,,Declined,"Declined. Security training was 728 days ago (needs within 365), and the request should come from your line manager rather than you.",Local admin on my laptop,,2024-10-23
+ITR-427,Rhea Quarry,Monitor,252,2026-10-21,2026-10-21,Yes,,Approved,,27 inch monitor,,
+ITR-428,Bram Dunmore,Laptop refresh,2183,2026-10-24,2026-10-24,Yes,,Approved,,Laptop swap for heavier builds,45,
+ITR-429,Wren Belloc,Laptop refresh,1164,2026-10-25,2026-10-25,Yes,,Approved,,"New laptop, current one is slow",36,
+ITR-430,Ada Thorne,Monitor,329,2026-10-28,2026-10-28,Yes,,Approved,,27 inch monitor,,
+ITR-431,Quin Everly,Laptop refresh,2432,2026-10-30,2026-10-30,Yes,,Declined,"Rejected - device age is 27 months, policy minimum for a refresh is 36.",Refresh of my work laptop,27,
+ITR-432,Kit Achterberg,Laptop refresh,1608,2026-10-31,2026-10-31,Yes,,Declined,Can't process a refresh while your current device is reported lost and still under investigation. Closing this.,Refresh of my work laptop,36,
+ITR-433,Oona Sandoval,Admin access,0,2026-10-31,2026-10-31,Yes,,Declined,"Rejected. Security training is 797 days old, more than double the 365 day limit.",Local admin on my laptop,,2024-08-25
+ITR-434,Xan Okafor,Admin access,0,2026-11-01,2026-11-01,Yes,,Approved,,Temporary admin to set up tooling,,2026-03-21
+ITR-435,Tove Kowalczyk,Monitor,616,2026-11-01,2026-11-01,Yes,,Declined,Declined: monitor requests are capped at $400.,27 inch monitor,,
+ITR-436,Cleo Lindqvist,Software licence,199,2026-11-01,2026-11-01,Yes,,Approved,,Design tool licence,,
+ITR-437,Wren Ingram,Admin access,0,2026-11-02,2026-11-02,Yes,,Declined,Missed it by a week - security training is 372 days old and the limit is 365. Do the refresher and resubmit.,Local admin for a client demo,,2025-10-26
+ITR-438,Kit Marchetti,Admin access,0,2026-11-02,2026-11-02,Yes,,Declined,"Declined, please renew security training (474 days old, limit 365 days).",Admin access for the build machine,,2025-07-16
+ITR-439,Ivo Dunmore,Laptop refresh,1254,2026-11-03,2026-11-03,Yes,,Approved,,Laptop swap for heavier builds,36,
+ITR-440,Sol Kowalczyk,Admin access,0,2026-11-03,2026-11-03,Yes,,Declined,"Rejected. 737 days since security training, needs to be within 365 for admin rights.",Local admin on my laptop,,2024-10-27
+ITR-441,Lior Marchetti,Software licence,384,2026-11-03,2026-11-03,Yes,,Approved,,Diagramming licence,,
+ITR-442,Kit Gallardo,Software licence,234,2026-11-04,2026-11-04,Yes,,Approved,,Design tool licence,,
+ITR-443,Yara Navarro,Monitor,522,2026-11-05,2026-11-05,Yes,,Declined,Declined: monitor requests are capped at $400.,Second monitor,,
+ITR-444,Ada Gallardo,Admin access,0,2026-11-06,2026-11-06,Yes,,Declined,"Your security training is 18 days overdue (383 days since completion, admin requires 365 or less). Renew it and we can revisit.",Local admin on my laptop,,2025-10-19
+ITR-445,Ivo Dunmore,Laptop refresh,1152,2026-11-07,2026-11-07,Yes,,Approved,,Laptop swap for heavier builds,44,
+ITR-446,Gus Everly,Laptop refresh,1195,2026-11-07,2026-11-07,Yes,,Approved,,Replacement laptop,54,
+ITR-447,Rhea Sandoval,Laptop refresh,1686,2026-11-07,2026-11-07,Yes,,Declined,Can't approve without knowing how old the existing laptop is. Please update and re-raise.,Refresh of my work laptop,,
+ITR-448,Rhea Sandoval,Software licence,650,2026-11-07,2026-11-07,Yes,,Declined,Declined: software licence requests are capped at $500.,Profiler licence,,
+ITR-449,Pax Kowalczyk,Admin access,0,2026-11-09,2026-11-09,Yes,,Declined,Closing - date of last security training missing from the request. Please add it and re-raise.,Admin access for the build machine,,
+ITR-450,Xan Okafor,Laptop refresh,2317,2026-11-12,2026-11-12,Yes,,Approved,,Refresh of my work laptop,47,
+ITR-451,Ada Quarry,Admin access,0,2026-11-12,2026-11-12,Yes,,Declined,"Rejected, training lapsed. 715 days since last security training vs. a 365 day requirement.",Local admin for a client demo,,2024-11-27
+ITR-452,Pax Everly,Admin access,0,2026-11-12,2026-11-12,Yes,,Declined,Rejected. Training is more than two years stale at 753 days; admin access requires completion within 365 days.,Local admin on my laptop,,2024-10-20
+ITR-453,Kit Marchetti,Admin access,0,2026-11-13,2026-11-13,Yes,,Approved,,Admin access for the build machine,,2025-11-15
+ITR-454,Dev Everly,Laptop refresh,1851,2026-11-14,2026-11-14,Yes,,Approved,,Laptop swap for heavier builds,51,
+ITR-455,Cleo Lindqvist,Laptop refresh,1870,2026-11-17,2026-11-17,Yes,,Approved,,"New laptop, current one is slow",37,
+ITR-456,Kit Achterberg,Monitor,538,2026-11-17,2026-11-17,Yes,,Declined,Declined: monitor requests are capped at $400.,27 inch monitor,,
+ITR-457,Rhea Sandoval,Laptop refresh,1275,2026-11-18,2026-11-18,Yes,,Declined,"Sorry, can't approve this one yet. The laptop is at 31 months and refreshes start at the 3 year mark, so resubmit in about 5 months.",Replacement laptop,31,
+ITR-458,Ivo Castellan,Laptop refresh,2310,2026-11-19,2026-11-19,Yes,,Declined,"Rejected for now. It's 35 months old and the refresh line is 36, so you'll clear the age rule in a month.",Laptop swap for heavier builds,35,
+ITR-459,Kit Gallardo,Admin access,0,2026-11-19,2026-11-19,Yes,,Approved,,Local admin on my laptop,,2026-06-28
+ITR-460,Wren Ingram,Admin access,0,2026-11-19,2026-11-19,Yes,,Approved,,Temporary admin to set up tooling,,2026-03-03
+ITR-461,Wren Belloc,Laptop refresh,2110,2026-11-21,2026-11-21,Yes,,Approved,,"Laptop refresh, battery failing",47,
+ITR-462,Sol Navarro,Laptop refresh,2406,2026-11-21,2026-11-21,Yes,,Declined,"Declined, 35 months old vs 36 month requirement. Nearly there, try again next month.","New laptop, current one is slow",35,
+ITR-463,Tove Kowalczyk,Admin access,0,2026-11-21,2026-11-21,Yes,,Declined,Rejected. Last security training was 520 days ago; admin needs it in the past 365.,Local admin on my laptop,,2025-06-19
+ITR-464,Rhea Ingram,Software licence,215,2026-11-21,2026-11-21,Yes,,Approved,,Diagramming licence,,
+ITR-465,Cleo Lindqvist,Software licence,399,2026-11-21,2026-11-21,Yes,,Approved,,Profiler licence,,
+ITR-466,Jun Dunmore,Laptop refresh,2068,2026-11-22,2026-11-22,Yes,,Approved,,Refresh of my work laptop,37,
+ITR-467,Oona Sandoval,Admin access,0,2026-11-22,2026-11-22,Yes,,Approved,,Local admin for a client demo,,2026-04-10
+ITR-468,Cleo Jessup,Software licence,311,2026-11-22,2026-11-22,Yes,,Approved,,Design tool licence,,
+ITR-469,Xan Okafor,Admin access,0,2026-11-24,2026-11-24,Yes,,Declined,"Nope, not until training's renewed - last one was 751 days back and admin needs it inside 365.",Admin rights for driver installs,,2024-11-03
+ITR-470,Vik Pellegrini,Admin access,0,2026-11-24,2026-11-24,Yes,,Approved,,Local admin for a client demo,,2026-09-02

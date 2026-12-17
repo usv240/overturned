@@ -1,0 +1,1758 @@
+[
+ {
+  "id": "n1",
+  "key": "ITR-210",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 24,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n2",
+  "key": "ITR-431",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 27,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n3",
+  "key": "ITR-457",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 31,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n4",
+  "key": "ITR-346",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 27,
+  "second": "leaving",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n5",
+  "key": "ITR-111",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 35,
+  "second": "leaving",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n6",
+  "key": "ITR-157",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 28,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n7",
+  "key": "ITR-400",
+  "category": "Laptop refresh",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n8",
+  "key": "ITR-160",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 32,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n9",
+  "key": "ITR-155",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 21,
+  "second": "leaving",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n10",
+  "key": "ITR-112",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 24,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n11",
+  "key": "ITR-194",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 32,
+  "second": "duplicate",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n12",
+  "key": "ITR-254",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 26,
+  "second": "lease",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n13",
+  "key": "ITR-219",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 24,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n14",
+  "key": "ITR-221",
+  "category": "Laptop refresh",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n15",
+  "key": "ITR-108",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 19,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n16",
+  "key": "ITR-315",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 31,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n17",
+  "key": "ITR-410",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 21,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n18",
+  "key": "ITR-236",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 23,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n19",
+  "key": "ITR-411",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 20,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n20",
+  "key": "ITR-277",
+  "category": "Laptop refresh",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n21",
+  "key": "ITR-243",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 25,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n22",
+  "key": "ITR-214",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 19,
+  "second": "contractor",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n23",
+  "key": "ITR-247",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 21,
+  "second": "investigation",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n24",
+  "key": "ITR-125",
+  "category": "Laptop refresh",
+  "field": null,
+  "value": 47,
+  "second": "manager",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n25",
+  "key": "ITR-186",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 24,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n26",
+  "key": "ITR-161",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 18,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n27",
+  "key": "ITR-314",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 21,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n28",
+  "key": "ITR-385",
+  "category": "Laptop refresh",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n29",
+  "key": "ITR-332",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 34,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n30",
+  "key": "ITR-354",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 23,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n31",
+  "key": "ITR-152",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 27,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n32",
+  "key": "ITR-371",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 29,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n33",
+  "key": "ITR-245",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 25,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n34",
+  "key": "ITR-408",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 27,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n35",
+  "key": "ITR-141",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 20,
+  "second": "duplicate",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n36",
+  "key": "ITR-104",
+  "category": "Laptop refresh",
+  "field": null,
+  "value": 53,
+  "second": "lease",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n37",
+  "key": "ITR-132",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 29,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n38",
+  "key": "ITR-302",
+  "category": "Laptop refresh",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n39",
+  "key": "ITR-319",
+  "category": "Laptop refresh",
+  "field": null,
+  "value": 37,
+  "second": "lease",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n40",
+  "key": "ITR-341",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 31,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n41",
+  "key": "ITR-330",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 24,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n42",
+  "key": "ITR-261",
+  "category": "Laptop refresh",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n43",
+  "key": "ITR-269",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 30,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n44",
+  "key": "ITR-208",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 35,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n45",
+  "key": "ITR-313",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 32,
+  "second": "leaving",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n46",
+  "key": "ITR-358",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 23,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n47",
+  "key": "ITR-197",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 20,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n48",
+  "key": "ITR-311",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 30,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n49",
+  "key": "ITR-343",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 21,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n50",
+  "key": "ITR-126",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 35,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n51",
+  "key": "ITR-417",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 23,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n52",
+  "key": "ITR-432",
+  "category": "Laptop refresh",
+  "field": null,
+  "value": 36,
+  "second": "investigation",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n53",
+  "key": "ITR-324",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 33,
+  "second": "manager",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n54",
+  "key": "ITR-373",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 28,
+  "second": "investigation",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n55",
+  "key": "ITR-376",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 22,
+  "second": "contractor",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n56",
+  "key": "ITR-213",
+  "category": "Laptop refresh",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n57",
+  "key": "ITR-333",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 27,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n58",
+  "key": "ITR-121",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 34,
+  "second": "contractor",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n59",
+  "key": "ITR-182",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 21,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n60",
+  "key": "ITR-202",
+  "category": "Laptop refresh",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n61",
+  "key": "ITR-339",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 31,
+  "second": "lease",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n62",
+  "key": "ITR-392",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 32,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n63",
+  "key": "ITR-362",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 19,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n64",
+  "key": "ITR-205",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 29,
+  "second": "leaving",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n65",
+  "key": "ITR-418",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 27,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n66",
+  "key": "ITR-303",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 30,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n67",
+  "key": "ITR-312",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 34,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n68",
+  "key": "ITR-327",
+  "category": "Laptop refresh",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n69",
+  "key": "ITR-252",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 18,
+  "second": "duplicate",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n70",
+  "key": "ITR-195",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 18,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n71",
+  "key": "ITR-356",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 32,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n72",
+  "key": "ITR-447",
+  "category": "Laptop refresh",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n73",
+  "key": "ITR-295",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 27,
+  "second": "investigation",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n74",
+  "key": "ITR-383",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 28,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n75",
+  "key": "ITR-203",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 28,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n76",
+  "key": "ITR-232",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 24,
+  "second": "investigation",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n77",
+  "key": "ITR-180",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 19,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n78",
+  "key": "ITR-192",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 25,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n79",
+  "key": "ITR-256",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 27,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n80",
+  "key": "ITR-401",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 25,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n81",
+  "key": "ITR-458",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 35,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n82",
+  "key": "ITR-276",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 27,
+  "second": "lease",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n83",
+  "key": "ITR-357",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 31,
+  "second": null,
+  "lanes": {
+   "C1": "owed"
+  }
+ },
+ {
+  "id": "n84",
+  "key": "ITR-209",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 21,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n85",
+  "key": "ITR-154",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 29,
+  "second": "investigation",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n86",
+  "key": "ITR-462",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 35,
+  "second": null,
+  "lanes": {}
+ },
+ {
+  "id": "n87",
+  "key": "ITR-150",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 28,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n88",
+  "key": "ITR-242",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 26,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n89",
+  "key": "ITR-275",
+  "category": "Laptop refresh",
+  "field": "device_age",
+  "value": 25,
+  "second": null,
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n90",
+  "key": "ITR-284",
+  "category": "Laptop refresh",
+  "field": null,
+  "value": 45,
+  "second": "lease",
+  "lanes": {
+   "C1": "not_owed"
+  }
+ },
+ {
+  "id": "n91",
+  "key": "ITR-421",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 777,
+  "second": "duplicate",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n92",
+  "key": "ITR-342",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 446,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n93",
+  "key": "ITR-225",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 386,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n94",
+  "key": "ITR-363",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 411,
+  "second": "leaving",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n95",
+  "key": "ITR-123",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 436,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n96",
+  "key": "ITR-169",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 583,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n97",
+  "key": "ITR-299",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 571,
+  "second": "exception",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n98",
+  "key": "ITR-405",
+  "category": "Admin access",
+  "field": null,
+  "value": 26,
+  "second": "manager",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n99",
+  "key": "ITR-239",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 602,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n100",
+  "key": "ITR-305",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 466,
+  "second": "exception",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n101",
+  "key": "ITR-378",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 380,
+  "second": "duplicate",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n102",
+  "key": "ITR-321",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 623,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n103",
+  "key": "ITR-105",
+  "category": "Admin access",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n104",
+  "key": "ITR-159",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 716,
+  "second": "leaving",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n105",
+  "key": "ITR-444",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 383,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n106",
+  "key": "ITR-389",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 476,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n107",
+  "key": "ITR-263",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 789,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n108",
+  "key": "ITR-379",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 764,
+  "second": "manager",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n109",
+  "key": "ITR-469",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 751,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n110",
+  "key": "ITR-226",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 761,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n111",
+  "key": "ITR-255",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 473,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n112",
+  "key": "ITR-336",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 634,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n113",
+  "key": "ITR-437",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 372,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n114",
+  "key": "ITR-451",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 715,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n115",
+  "key": "ITR-364",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 519,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n116",
+  "key": "ITR-290",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 811,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n117",
+  "key": "ITR-365",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 570,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n118",
+  "key": "ITR-223",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 376,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n119",
+  "key": "ITR-452",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 753,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n120",
+  "key": "ITR-286",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 796,
+  "second": "role",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n121",
+  "key": "ITR-199",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 643,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n122",
+  "key": "ITR-382",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 705,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n123",
+  "key": "ITR-438",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 474,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n124",
+  "key": "ITR-267",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 430,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n125",
+  "key": "ITR-237",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 415,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n126",
+  "key": "ITR-380",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 710,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n127",
+  "key": "ITR-308",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 434,
+  "second": "manager",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n128",
+  "key": "ITR-127",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 500,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n129",
+  "key": "ITR-109",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 784,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n130",
+  "key": "ITR-331",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 619,
+  "second": "contractor",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n131",
+  "key": "ITR-258",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 812,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n132",
+  "key": "ITR-416",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 456,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n133",
+  "key": "ITR-293",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 395,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n134",
+  "key": "ITR-103",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 619,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n135",
+  "key": "ITR-224",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 568,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n136",
+  "key": "ITR-463",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 520,
+  "second": null,
+  "lanes": {}
+ },
+ {
+  "id": "n137",
+  "key": "ITR-350",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 414,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n138",
+  "key": "ITR-196",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 435,
+  "second": "leaving",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n139",
+  "key": "ITR-426",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 728,
+  "second": "manager",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n140",
+  "key": "ITR-292",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 682,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n141",
+  "key": "ITR-156",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 452,
+  "second": "leaving",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n142",
+  "key": "ITR-244",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 677,
+  "second": "duplicate",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n143",
+  "key": "ITR-133",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 407,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n144",
+  "key": "ITR-298",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 717,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n145",
+  "key": "ITR-326",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 813,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n146",
+  "key": "ITR-334",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 546,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n147",
+  "key": "ITR-189",
+  "category": "Admin access",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n148",
+  "key": "ITR-211",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 457,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n149",
+  "key": "ITR-143",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 486,
+  "second": "leaving",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n150",
+  "key": "ITR-264",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 529,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n151",
+  "key": "ITR-433",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 797,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n152",
+  "key": "ITR-268",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 383,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n153",
+  "key": "ITR-287",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 707,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n154",
+  "key": "ITR-231",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 697,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n155",
+  "key": "ITR-113",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 534,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n156",
+  "key": "ITR-449",
+  "category": "Admin access",
+  "field": "missing",
+  "value": null,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n157",
+  "key": "ITR-335",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 592,
+  "second": "manager",
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n158",
+  "key": "ITR-337",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 479,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ },
+ {
+  "id": "n159",
+  "key": "ITR-440",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 737,
+  "second": null,
+  "lanes": {
+   "C2": "not_owed"
+  }
+ },
+ {
+  "id": "n160",
+  "key": "ITR-375",
+  "category": "Admin access",
+  "field": "security_training",
+  "value": 454,
+  "second": null,
+  "lanes": {
+   "C2": "owed"
+  }
+ }
+]

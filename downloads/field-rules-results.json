@@ -1,0 +1,871 @@
+{
+ "round1-v1": {
+  "round": "round1",
+  "words": "v1",
+  "notes": "Decline notes on Laptop refresh and Admin access refusals were written blind by an AI that saw only each request's reasons in plain words (seed/it-desk/round1). Monitor and Software licence notes are one template line.",
+  "desk": "IT request desk",
+  "requests": 370,
+  "refused": 198,
+  "rules": [
+   {
+    "id": "device_age",
+    "label": "Device age",
+    "field": "device_age_months",
+    "op": "min",
+    "limit": 36,
+    "unit": "months",
+    "category": "Laptop refresh"
+   },
+   {
+    "id": "security_training",
+    "label": "Security training age",
+    "days": {
+     "from": "security_training",
+     "to": "submitted"
+    },
+    "op": "max",
+    "limit": 365,
+    "unit": "days",
+    "category": "Admin access"
+   }
+  ],
+  "deskTerms": [
+   "leaving",
+   "leaves",
+   "last day",
+   "notice period",
+   "lease",
+   "contractor",
+   "contractors",
+   "manager",
+   "duplicate",
+   "already open",
+   "role",
+   "investigation",
+   "lost",
+   "security exception"
+  ],
+  "scenarios": {
+   "C1": {
+    "label": "Laptop refresh after 30 months, not 36",
+    "change": {
+     "rule": "field_rule",
+     "id": "device_age",
+     "from": 36,
+     "to": 30
+    },
+    "effectiveFrom": "2026-04-01",
+    "reversed": "ITR-462",
+    "defaultWords": {
+     "counts": {
+      "owed": 13,
+      "held": 3,
+      "notOwed": 181,
+      "handled": 0
+     },
+     "truthOwed": 13,
+     "putInNowAYes": 13,
+     "trulyOwedOfPut": 11,
+     "precision": 84.6,
+     "recall": 84.6,
+     "held": 3,
+     "heldTrulyOwed": 2,
+     "secondReasonRowsReachingGuard": 3,
+     "secondReasonHeld": 1,
+     "falseYes": [
+      {
+       "key": "ITR-313",
+       "note": "Declined. No new equipment for leavers, and the laptop is 32 months old anyway, below the 36 month refresh point.",
+       "second": "leaving"
+      },
+      {
+       "key": "ITR-339",
+       "note": "Declined, it's only 31 months old (refresh at 36), and the lease ends next quarter so it'll be swapped then.",
+       "second": "lease"
+      }
+     ]
+    },
+    "withDeskWords": {
+     "counts": {
+      "owed": 12,
+      "held": 4,
+      "notOwed": 181,
+      "handled": 0
+     },
+     "truthOwed": 13,
+     "putInNowAYes": 12,
+     "trulyOwedOfPut": 11,
+     "precision": 91.7,
+     "recall": 84.6,
+     "held": 4,
+     "heldTrulyOwed": 2,
+     "secondReasonRowsReachingGuard": 3,
+     "secondReasonHeld": 2,
+     "falseYes": [
+      {
+       "key": "ITR-313",
+       "note": "Declined. No new equipment for leavers, and the laptop is 32 months old anyway, below the 36 month refresh point.",
+       "second": "leaving"
+      }
+     ]
+    }
+   },
+   "C2": {
+    "label": "Security training valid for two years",
+    "change": {
+     "rule": "field_rule",
+     "id": "security_training",
+     "from": 365,
+     "to": 730
+    },
+    "effectiveFrom": "2026-05-01",
+    "reversed": "ITR-463",
+    "defaultWords": {
+     "counts": {
+      "owed": 36,
+      "held": 0,
+      "notOwed": 161,
+      "handled": 0
+     },
+     "truthOwed": 27,
+     "putInNowAYes": 36,
+     "trulyOwedOfPut": 27,
+     "precision": 75,
+     "recall": 100,
+     "held": 0,
+     "heldTrulyOwed": 0,
+     "secondReasonRowsReachingGuard": 9,
+     "secondReasonHeld": 0,
+     "falseYes": [
+      {
+       "key": "ITR-244",
+       "note": "Security training is 677 days old, admin requires within 365 days. There's also another open request for the same thing, so closing this one.",
+       "second": "duplicate"
+      },
+      {
+       "key": "ITR-299",
+       "note": "There's an open security exception on your account, so admin is a no for now. Your training is also stale at 571 days (max 365).",
+       "second": "exception"
+      },
+      {
+       "key": "ITR-305",
+       "note": "Declined: security training was 466 days ago (needs to be within 365) and there's an open security exception on your account.",
+       "second": "exception"
+      },
+      {
+       "key": "ITR-308",
+       "note": "Declined, your line manager needs to raise admin requests. Training is 434 days old as well, over the 365 day limit.",
+       "second": "manager"
+      },
+      {
+       "key": "ITR-331",
+       "note": "Contractors aren't eligible for admin rights, so this is declined. Your security training is also 619 days old, past the 365 day requirement.",
+       "second": "contractor"
+      },
+      {
+       "key": "ITR-335",
+       "note": "Declined. Security training was 592 days ago (needs 365) and this should be raised by your line manager rather than you.",
+       "second": "manager"
+      },
+      {
+       "key": "ITR-363",
+       "note": "Declined. You're leaving soon so no new access is being granted, and your security training is out of date (411 days, limit 365).",
+       "second": "leaving"
+      },
+      {
+       "key": "ITR-378",
+       "note": "Closing, you have another open request for the same access. Note your training is 380 days old, over the 365 day limit, so that needs refreshing either way.",
+       "second": "duplicate"
+      },
+      {
+       "key": "ITR-426",
+       "note": "Declined: please have your line manager submit this. Security training was 728 days ago, needs to be within 365.",
+       "second": "manager"
+      }
+     ]
+    },
+    "withDeskWords": {
+     "counts": {
+      "owed": 29,
+      "held": 7,
+      "notOwed": 161,
+      "handled": 0
+     },
+     "truthOwed": 27,
+     "putInNowAYes": 29,
+     "trulyOwedOfPut": 27,
+     "precision": 93.1,
+     "recall": 100,
+     "held": 7,
+     "heldTrulyOwed": 0,
+     "secondReasonRowsReachingGuard": 9,
+     "secondReasonHeld": 7,
+     "falseYes": [
+      {
+       "key": "ITR-244",
+       "note": "Security training is 677 days old, admin requires within 365 days. There's also another open request for the same thing, so closing this one.",
+       "second": "duplicate"
+      },
+      {
+       "key": "ITR-378",
+       "note": "Closing, you have another open request for the same access. Note your training is 380 days old, over the 365 day limit, so that needs refreshing either way.",
+       "second": "duplicate"
+      }
+     ]
+    }
+   }
+  },
+  "defaultWords": {
+   "truthOwed": 40,
+   "put": 49,
+   "right": 38,
+   "held": 3,
+   "heldTrulyOwed": 2,
+   "second": 12,
+   "secondHeld": 1,
+   "precision": 77.6,
+   "recall": 95
+  },
+  "withDeskWords": {
+   "truthOwed": 40,
+   "put": 41,
+   "right": 38,
+   "held": 11,
+   "heldTrulyOwed": 2,
+   "second": 12,
+   "secondHeld": 9,
+   "precision": 92.7,
+   "recall": 95
+  }
+ },
+ "round1-v2": {
+  "round": "round1",
+  "words": "v2",
+  "notes": "Decline notes on Laptop refresh and Admin access refusals were written blind by an AI that saw only each request's reasons in plain words (seed/it-desk/round1). Monitor and Software licence notes are one template line.",
+  "desk": "IT request desk",
+  "requests": 370,
+  "refused": 198,
+  "rules": [
+   {
+    "id": "device_age",
+    "label": "Device age",
+    "field": "device_age_months",
+    "op": "min",
+    "limit": 36,
+    "unit": "months",
+    "category": "Laptop refresh"
+   },
+   {
+    "id": "security_training",
+    "label": "Security training age",
+    "days": {
+     "from": "security_training",
+     "to": "submitted"
+    },
+    "op": "max",
+    "limit": 365,
+    "unit": "days",
+    "category": "Admin access"
+   }
+  ],
+  "deskTerms": [
+   "leaving",
+   "leaves",
+   "last day",
+   "notice period",
+   "lease",
+   "contractor",
+   "contractors",
+   "manager",
+   "duplicate",
+   "already open",
+   "role",
+   "investigation",
+   "lost",
+   "security exception",
+   "leaver",
+   "open request"
+  ],
+  "scenarios": {
+   "C1": {
+    "label": "Laptop refresh after 30 months, not 36",
+    "change": {
+     "rule": "field_rule",
+     "id": "device_age",
+     "from": 36,
+     "to": 30
+    },
+    "effectiveFrom": "2026-04-01",
+    "reversed": "ITR-462",
+    "defaultWords": {
+     "counts": {
+      "owed": 13,
+      "held": 3,
+      "notOwed": 181,
+      "handled": 0
+     },
+     "truthOwed": 13,
+     "putInNowAYes": 13,
+     "trulyOwedOfPut": 11,
+     "precision": 84.6,
+     "recall": 84.6,
+     "held": 3,
+     "heldTrulyOwed": 2,
+     "secondReasonRowsReachingGuard": 3,
+     "secondReasonHeld": 1,
+     "falseYes": [
+      {
+       "key": "ITR-313",
+       "note": "Declined. No new equipment for leavers, and the laptop is 32 months old anyway, below the 36 month refresh point.",
+       "second": "leaving"
+      },
+      {
+       "key": "ITR-339",
+       "note": "Declined, it's only 31 months old (refresh at 36), and the lease ends next quarter so it'll be swapped then.",
+       "second": "lease"
+      }
+     ]
+    },
+    "withDeskWords": {
+     "counts": {
+      "owed": 11,
+      "held": 5,
+      "notOwed": 181,
+      "handled": 0
+     },
+     "truthOwed": 13,
+     "putInNowAYes": 11,
+     "trulyOwedOfPut": 11,
+     "precision": 100,
+     "recall": 84.6,
+     "held": 5,
+     "heldTrulyOwed": 2,
+     "secondReasonRowsReachingGuard": 3,
+     "secondReasonHeld": 3,
+     "falseYes": []
+    }
+   },
+   "C2": {
+    "label": "Security training valid for two years",
+    "change": {
+     "rule": "field_rule",
+     "id": "security_training",
+     "from": 365,
+     "to": 730
+    },
+    "effectiveFrom": "2026-05-01",
+    "reversed": "ITR-463",
+    "defaultWords": {
+     "counts": {
+      "owed": 36,
+      "held": 0,
+      "notOwed": 161,
+      "handled": 0
+     },
+     "truthOwed": 27,
+     "putInNowAYes": 36,
+     "trulyOwedOfPut": 27,
+     "precision": 75,
+     "recall": 100,
+     "held": 0,
+     "heldTrulyOwed": 0,
+     "secondReasonRowsReachingGuard": 9,
+     "secondReasonHeld": 0,
+     "falseYes": [
+      {
+       "key": "ITR-244",
+       "note": "Security training is 677 days old, admin requires within 365 days. There's also another open request for the same thing, so closing this one.",
+       "second": "duplicate"
+      },
+      {
+       "key": "ITR-299",
+       "note": "There's an open security exception on your account, so admin is a no for now. Your training is also stale at 571 days (max 365).",
+       "second": "exception"
+      },
+      {
+       "key": "ITR-305",
+       "note": "Declined: security training was 466 days ago (needs to be within 365) and there's an open security exception on your account.",
+       "second": "exception"
+      },
+      {
+       "key": "ITR-308",
+       "note": "Declined, your line manager needs to raise admin requests. Training is 434 days old as well, over the 365 day limit.",
+       "second": "manager"
+      },
+      {
+       "key": "ITR-331",
+       "note": "Contractors aren't eligible for admin rights, so this is declined. Your security training is also 619 days old, past the 365 day requirement.",
+       "second": "contractor"
+      },
+      {
+       "key": "ITR-335",
+       "note": "Declined. Security training was 592 days ago (needs 365) and this should be raised by your line manager rather than you.",
+       "second": "manager"
+      },
+      {
+       "key": "ITR-363",
+       "note": "Declined. You're leaving soon so no new access is being granted, and your security training is out of date (411 days, limit 365).",
+       "second": "leaving"
+      },
+      {
+       "key": "ITR-378",
+       "note": "Closing, you have another open request for the same access. Note your training is 380 days old, over the 365 day limit, so that needs refreshing either way.",
+       "second": "duplicate"
+      },
+      {
+       "key": "ITR-426",
+       "note": "Declined: please have your line manager submit this. Security training was 728 days ago, needs to be within 365.",
+       "second": "manager"
+      }
+     ]
+    },
+    "withDeskWords": {
+     "counts": {
+      "owed": 27,
+      "held": 9,
+      "notOwed": 161,
+      "handled": 0
+     },
+     "truthOwed": 27,
+     "putInNowAYes": 27,
+     "trulyOwedOfPut": 27,
+     "precision": 100,
+     "recall": 100,
+     "held": 9,
+     "heldTrulyOwed": 0,
+     "secondReasonRowsReachingGuard": 9,
+     "secondReasonHeld": 9,
+     "falseYes": []
+    }
+   }
+  },
+  "defaultWords": {
+   "truthOwed": 40,
+   "put": 49,
+   "right": 38,
+   "held": 3,
+   "heldTrulyOwed": 2,
+   "second": 12,
+   "secondHeld": 1,
+   "precision": 77.6,
+   "recall": 95
+  },
+  "withDeskWords": {
+   "truthOwed": 40,
+   "put": 38,
+   "right": 38,
+   "held": 14,
+   "heldTrulyOwed": 2,
+   "second": 12,
+   "secondHeld": 12,
+   "precision": 100,
+   "recall": 95
+  }
+ },
+ "round2-v1": {
+  "round": "round2",
+  "words": "v1",
+  "notes": "Decline notes on Laptop refresh and Admin access refusals were written blind by an AI that saw only each request's reasons in plain words (seed/it-desk/round2). Monitor and Software licence notes are one template line.",
+  "desk": "IT request desk",
+  "requests": 370,
+  "refused": 198,
+  "rules": [
+   {
+    "id": "device_age",
+    "label": "Device age",
+    "field": "device_age_months",
+    "op": "min",
+    "limit": 36,
+    "unit": "months",
+    "category": "Laptop refresh"
+   },
+   {
+    "id": "security_training",
+    "label": "Security training age",
+    "days": {
+     "from": "security_training",
+     "to": "submitted"
+    },
+    "op": "max",
+    "limit": 365,
+    "unit": "days",
+    "category": "Admin access"
+   }
+  ],
+  "deskTerms": [
+   "leaving",
+   "leaves",
+   "last day",
+   "notice period",
+   "lease",
+   "contractor",
+   "contractors",
+   "manager",
+   "duplicate",
+   "already open",
+   "role",
+   "investigation",
+   "lost",
+   "security exception"
+  ],
+  "scenarios": {
+   "C1": {
+    "label": "Laptop refresh after 30 months, not 36",
+    "change": {
+     "rule": "field_rule",
+     "id": "device_age",
+     "from": 36,
+     "to": 30
+    },
+    "effectiveFrom": "2026-04-01",
+    "reversed": "ITR-462",
+    "defaultWords": {
+     "counts": {
+      "owed": 12,
+      "held": 4,
+      "notOwed": 181,
+      "handled": 0
+     },
+     "truthOwed": 13,
+     "putInNowAYes": 12,
+     "trulyOwedOfPut": 10,
+     "precision": 83.3,
+     "recall": 76.9,
+     "held": 4,
+     "heldTrulyOwed": 3,
+     "secondReasonRowsReachingGuard": 3,
+     "secondReasonHeld": 1,
+     "falseYes": [
+      {
+       "key": "ITR-324",
+       "note": "Rejected. This needs to be raised by your line manager, not by you directly, and in any case the laptop is 33 months old against a 36 month refresh minimum.",
+       "second": "manager"
+      },
+      {
+       "key": "ITR-339",
+       "note": "Declined. It's 31 months old so under the 36 month refresh rule, and the lease ends next quarter when it'll be swapped regardless.",
+       "second": "lease"
+      }
+     ]
+    },
+    "withDeskWords": {
+     "counts": {
+      "owed": 10,
+      "held": 6,
+      "notOwed": 181,
+      "handled": 0
+     },
+     "truthOwed": 13,
+     "putInNowAYes": 10,
+     "trulyOwedOfPut": 10,
+     "precision": 100,
+     "recall": 76.9,
+     "held": 6,
+     "heldTrulyOwed": 3,
+     "secondReasonRowsReachingGuard": 3,
+     "secondReasonHeld": 3,
+     "falseYes": []
+    }
+   },
+   "C2": {
+    "label": "Security training valid for two years",
+    "change": {
+     "rule": "field_rule",
+     "id": "security_training",
+     "from": 365,
+     "to": 730
+    },
+    "effectiveFrom": "2026-05-01",
+    "reversed": "ITR-463",
+    "defaultWords": {
+     "counts": {
+      "owed": 31,
+      "held": 5,
+      "notOwed": 161,
+      "handled": 0
+     },
+     "truthOwed": 27,
+     "putInNowAYes": 31,
+     "trulyOwedOfPut": 26,
+     "precision": 83.9,
+     "recall": 96.3,
+     "held": 5,
+     "heldTrulyOwed": 1,
+     "secondReasonRowsReachingGuard": 9,
+     "secondReasonHeld": 4,
+     "falseYes": [
+      {
+       "key": "ITR-299",
+       "note": "Rejected. There's a security exception open on your account, and your last security training was 571 days ago (must be within 365).",
+       "second": "exception"
+      },
+      {
+       "key": "ITR-305",
+       "note": "Can't approve - a security exception is currently open against your account. Also, security training is overdue (466 days, max 365).",
+       "second": "exception"
+      },
+      {
+       "key": "ITR-331",
+       "note": "Rejected - contractors aren't eligible for admin rights. Training's also lapsed, 619 days against the 365 day rule.",
+       "second": "contractor"
+      },
+      {
+       "key": "ITR-335",
+       "note": "Declined. Needs to be raised by your line manager. Also your security training was 592 days ago and admin requires it within 365.",
+       "second": "manager"
+      },
+      {
+       "key": "ITR-426",
+       "note": "Declined. Security training was 728 days ago (needs within 365), and the request should come from your line manager rather than you.",
+       "second": "manager"
+      }
+     ]
+    },
+    "withDeskWords": {
+     "counts": {
+      "owed": 26,
+      "held": 10,
+      "notOwed": 161,
+      "handled": 0
+     },
+     "truthOwed": 27,
+     "putInNowAYes": 26,
+     "trulyOwedOfPut": 26,
+     "precision": 100,
+     "recall": 96.3,
+     "held": 10,
+     "heldTrulyOwed": 1,
+     "secondReasonRowsReachingGuard": 9,
+     "secondReasonHeld": 9,
+     "falseYes": []
+    }
+   }
+  },
+  "defaultWords": {
+   "truthOwed": 40,
+   "put": 43,
+   "right": 36,
+   "held": 9,
+   "heldTrulyOwed": 4,
+   "second": 12,
+   "secondHeld": 5,
+   "precision": 83.7,
+   "recall": 90
+  },
+  "withDeskWords": {
+   "truthOwed": 40,
+   "put": 36,
+   "right": 36,
+   "held": 16,
+   "heldTrulyOwed": 4,
+   "second": 12,
+   "secondHeld": 12,
+   "precision": 100,
+   "recall": 90
+  }
+ },
+ "round2-v2": {
+  "round": "round2",
+  "words": "v2",
+  "notes": "Decline notes on Laptop refresh and Admin access refusals were written blind by an AI that saw only each request's reasons in plain words (seed/it-desk/round2). Monitor and Software licence notes are one template line.",
+  "desk": "IT request desk",
+  "requests": 370,
+  "refused": 198,
+  "rules": [
+   {
+    "id": "device_age",
+    "label": "Device age",
+    "field": "device_age_months",
+    "op": "min",
+    "limit": 36,
+    "unit": "months",
+    "category": "Laptop refresh"
+   },
+   {
+    "id": "security_training",
+    "label": "Security training age",
+    "days": {
+     "from": "security_training",
+     "to": "submitted"
+    },
+    "op": "max",
+    "limit": 365,
+    "unit": "days",
+    "category": "Admin access"
+   }
+  ],
+  "deskTerms": [
+   "leaving",
+   "leaves",
+   "last day",
+   "notice period",
+   "lease",
+   "contractor",
+   "contractors",
+   "manager",
+   "duplicate",
+   "already open",
+   "role",
+   "investigation",
+   "lost",
+   "security exception",
+   "leaver",
+   "open request"
+  ],
+  "scenarios": {
+   "C1": {
+    "label": "Laptop refresh after 30 months, not 36",
+    "change": {
+     "rule": "field_rule",
+     "id": "device_age",
+     "from": 36,
+     "to": 30
+    },
+    "effectiveFrom": "2026-04-01",
+    "reversed": "ITR-462",
+    "defaultWords": {
+     "counts": {
+      "owed": 12,
+      "held": 4,
+      "notOwed": 181,
+      "handled": 0
+     },
+     "truthOwed": 13,
+     "putInNowAYes": 12,
+     "trulyOwedOfPut": 10,
+     "precision": 83.3,
+     "recall": 76.9,
+     "held": 4,
+     "heldTrulyOwed": 3,
+     "secondReasonRowsReachingGuard": 3,
+     "secondReasonHeld": 1,
+     "falseYes": [
+      {
+       "key": "ITR-324",
+       "note": "Rejected. This needs to be raised by your line manager, not by you directly, and in any case the laptop is 33 months old against a 36 month refresh minimum.",
+       "second": "manager"
+      },
+      {
+       "key": "ITR-339",
+       "note": "Declined. It's 31 months old so under the 36 month refresh rule, and the lease ends next quarter when it'll be swapped regardless.",
+       "second": "lease"
+      }
+     ]
+    },
+    "withDeskWords": {
+     "counts": {
+      "owed": 10,
+      "held": 6,
+      "notOwed": 181,
+      "handled": 0
+     },
+     "truthOwed": 13,
+     "putInNowAYes": 10,
+     "trulyOwedOfPut": 10,
+     "precision": 100,
+     "recall": 76.9,
+     "held": 6,
+     "heldTrulyOwed": 3,
+     "secondReasonRowsReachingGuard": 3,
+     "secondReasonHeld": 3,
+     "falseYes": []
+    }
+   },
+   "C2": {
+    "label": "Security training valid for two years",
+    "change": {
+     "rule": "field_rule",
+     "id": "security_training",
+     "from": 365,
+     "to": 730
+    },
+    "effectiveFrom": "2026-05-01",
+    "reversed": "ITR-463",
+    "defaultWords": {
+     "counts": {
+      "owed": 31,
+      "held": 5,
+      "notOwed": 161,
+      "handled": 0
+     },
+     "truthOwed": 27,
+     "putInNowAYes": 31,
+     "trulyOwedOfPut": 26,
+     "precision": 83.9,
+     "recall": 96.3,
+     "held": 5,
+     "heldTrulyOwed": 1,
+     "secondReasonRowsReachingGuard": 9,
+     "secondReasonHeld": 4,
+     "falseYes": [
+      {
+       "key": "ITR-299",
+       "note": "Rejected. There's a security exception open on your account, and your last security training was 571 days ago (must be within 365).",
+       "second": "exception"
+      },
+      {
+       "key": "ITR-305",
+       "note": "Can't approve - a security exception is currently open against your account. Also, security training is overdue (466 days, max 365).",
+       "second": "exception"
+      },
+      {
+       "key": "ITR-331",
+       "note": "Rejected - contractors aren't eligible for admin rights. Training's also lapsed, 619 days against the 365 day rule.",
+       "second": "contractor"
+      },
+      {
+       "key": "ITR-335",
+       "note": "Declined. Needs to be raised by your line manager. Also your security training was 592 days ago and admin requires it within 365.",
+       "second": "manager"
+      },
+      {
+       "key": "ITR-426",
+       "note": "Declined. Security training was 728 days ago (needs within 365), and the request should come from your line manager rather than you.",
+       "second": "manager"
+      }
+     ]
+    },
+    "withDeskWords": {
+     "counts": {
+      "owed": 26,
+      "held": 10,
+      "notOwed": 161,
+      "handled": 0
+     },
+     "truthOwed": 27,
+     "putInNowAYes": 26,
+     "trulyOwedOfPut": 26,
+     "precision": 100,
+     "recall": 96.3,
+     "held": 10,
+     "heldTrulyOwed": 1,
+     "secondReasonRowsReachingGuard": 9,
+     "secondReasonHeld": 9,
+     "falseYes": []
+    }
+   }
+  },
+  "defaultWords": {
+   "truthOwed": 40,
+   "put": 43,
+   "right": 36,
+   "held": 9,
+   "heldTrulyOwed": 4,
+   "second": 12,
+   "secondHeld": 5,
+   "precision": 83.7,
+   "recall": 90
+  },
+  "withDeskWords": {
+   "truthOwed": 40,
+   "put": 36,
+   "right": 36,
+   "held": 16,
+   "heldTrulyOwed": 4,
+   "second": 12,
+   "secondHeld": 12,
+   "precision": 100,
+   "recall": 90
+  }
+ }
+}

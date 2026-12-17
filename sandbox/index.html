@@ -8,10 +8,10 @@
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a1a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2318bc42' stroke-width='5'/%3E%3C/svg%3E" />
   <script>try{var t=localStorage.getItem('ot-theme');if(t)document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')}catch(e){document.documentElement.classList.add('js')}</script>
-  <script type="module" crossorigin src="../assets/sandbox-Cp5l2J1q.js"></script>
+  <script type="module" crossorigin src="../assets/sandbox-CdTNwBa8.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/common-CI8kew5Y.js">
-  <link rel="modulepreload" crossorigin href="../assets/figures-BMhcr28w.js">
-  <link rel="stylesheet" crossorigin href="../assets/pages-CURWnXEx.css">
+  <link rel="modulepreload" crossorigin href="../assets/figures-DLyWPmzT.js">
+  <link rel="stylesheet" crossorigin href="../assets/pages-vF56uDbN.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -44,15 +44,16 @@
           <legend>Desk</legend>
           <label class="choice"><input type="radio" name="desk" value="sample" checked /> Sample desk, 1,034 requests</label>
           <label class="choice"><input type="radio" name="desk" value="quick" /> Quick desk, 240 requests</label>
+          <label class="choice"><input type="radio" name="desk" value="it" /> IT request desk, 370 requests, rules of its own</label>
           <label class="choice"><input type="radio" name="desk" value="csv" /> Your own CSV file</label>
         </fieldset>
         <label class="field" data-csv hidden>
           <span>CSV file</span>
           <input type="file" accept=".csv,text/csv" data-file />
-          <small>Columns: key, requester, category, amount, expense_date, submitted, receipt, preapproval_ref, status, decline_note, description. Dates as YYYY-MM-DD; status Approved or Declined.</small>
+          <small>Needs key, category, amount, submitted and status. Reads expense_date, requester, receipt, preapproval_ref, decline_note and description when present, and any other number or date column can hold a rule of your own. Dates as YYYY-MM-DD; status Approved or Declined.</small>
         </label>
         <p class="status" data-desk-status aria-live="polite">Loading the sample desk.</p>
-        <p class="note">Downloads: <a href="../downloads/sample-desk.csv" download>sample desk as CSV</a>, <a href="../downloads/sampleDesk.json" download>as JSON</a>, <a href="../downloads/quickDesk.json" download>quick desk</a>.</p>
+        <p class="note">Downloads: <a href="../downloads/sample-desk.csv" download>sample desk as CSV</a>, <a href="../downloads/sampleDesk.json" download>as JSON</a>, <a href="../downloads/quickDesk.json" download>quick desk</a>, <a href="../downloads/it-desk.csv" download>IT request desk as CSV</a>.</p>
         <details>
           <summary>First 20 rows</summary>
           <div class="tbl-wrap" tabindex="0" role="region" aria-label="First 20 rows, scrolls sideways"><table class="tbl" data-preview></table></div>
@@ -62,6 +63,12 @@
       <section class="panel" aria-labelledby="h-policy">
         <h2 id="h-policy">Policy before the change</h2>
         <div class="grid-2" data-policy></div>
+        <div class="own" data-own></div>
+        <label class="field">
+          <span>Other reasons this desk gives</span>
+          <textarea class="terms" rows="2" data-terms spellcheck="false" placeholder="contractor, lease, leaver, line manager, duplicate"></textarea>
+          <small>Words, separated by commas, that mean a request was refused for something its fields do not show. A decline note with one of them is held for a person. The built-in list knows expense reasons, such as alcohol or a corporate card.</small>
+        </label>
       </section>
 
       <section class="panel" aria-labelledby="h-change">

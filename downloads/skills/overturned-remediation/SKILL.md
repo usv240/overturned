@@ -39,9 +39,9 @@ The `change` input is one JSON object. See `references/rule-kinds.md` for each r
 {"rule":"category_limit","category":"Client meals","to":750,"effectiveFrom":"2026-09-01"}
 ```
 
-- `rule` is one of `category_limit`, `receipt_required_over`, `submission_window_days`, `training_preapproval_over`.
+- `rule` is one of `category_limit`, `receipt_required_over`, `submission_window_days`, `training_preapproval_over`, or the id of a rule the desk set itself (for example `device_age`). A tool error lists the ids this desk has.
 - `category` is needed only for `category_limit`, and must be a category on the desk.
-- `to` is the new value, in dollars or days.
+- `to` is the new value, in dollars, days, or the unit of the desk's own rule.
 - `effectiveFrom` is the date the rule took effect. Requests submitted before it are not owed.
 
 Say that a preview changes nothing. To change the rule, a person confirms it on a reversal in the Overturned app.

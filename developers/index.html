@@ -8,9 +8,9 @@
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a1a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2318bc42' stroke-width='5'/%3E%3C/svg%3E" />
   <script>try{var t=localStorage.getItem('ot-theme');if(t)document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')}catch(e){document.documentElement.classList.add('js')}</script>
-  <script type="module" crossorigin src="../assets/developers-CaxWAXyw.js"></script>
+  <script type="module" crossorigin src="../assets/developers-DnZCbFTz.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/common-CI8kew5Y.js">
-  <link rel="stylesheet" crossorigin href="../assets/pages-CURWnXEx.css">
+  <link rel="stylesheet" crossorigin href="../assets/pages-vF56uDbN.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -87,7 +87,7 @@
   <p>Lists refused requests on the Overturned desk whose fields broke a rule, such as a category limit, with the reason and whether the current policy would allow each one.</p>
   <div class="tbl-wrap" tabindex="0" role="region" aria-label="Inputs of find-refused-on-rule"><table class="tbl">
     <thead><tr><th scope="col">Input</th><th scope="col">Type</th><th scope="col">Needed</th><th scope="col">What it takes</th></tr></thead>
-    <tbody><tr><td><code>rule</code></td><td>string</td><td>Yes</td><td>A rule id (category_limit, receipt_required_over, submission_window_days, training_preapproval_over) or plain words such as client meals limit.</td></tr><tr><td><code>category</code></td><td>string</td><td>No</td><td>The expense category for a category limit, for example Client meals.</td></tr><tr><td><code>since</code></td><td>string</td><td>No</td><td>Only requests submitted on or after this date, as YYYY-MM-DD.</td></tr><tr><td><code>limit</code></td><td>integer</td><td>No</td><td>How many rows to return, 1 to 50. Default 25.</td></tr></tbody>
+    <tbody><tr><td><code>rule</code></td><td>string</td><td>Yes</td><td>A rule id (category_limit, receipt_required_over, submission_window_days, training_preapproval_over, or the id of a rule the desk set itself, such as device_age) or plain words such as client meals limit.</td></tr><tr><td><code>category</code></td><td>string</td><td>No</td><td>The expense category for a category limit, for example Client meals.</td></tr><tr><td><code>since</code></td><td>string</td><td>No</td><td>Only requests submitted on or after this date, as YYYY-MM-DD.</td></tr><tr><td><code>limit</code></td><td>integer</td><td>No</td><td>How many rows to return, 1 to 50. Default 25.</td></tr></tbody>
   </table></div>
 </article><article class="tool" id="tool-preview-redecision">
   <h3>Preview a re-decision</h3>
@@ -95,7 +95,7 @@
   <p>Shows what a proposed rule change would re-decide on the Overturned desk, with lane counts and sample rows. Preview only; it changes nothing.</p>
   <div class="tbl-wrap" tabindex="0" role="region" aria-label="Inputs of preview-redecision"><table class="tbl">
     <thead><tr><th scope="col">Input</th><th scope="col">Type</th><th scope="col">Needed</th><th scope="col">What it takes</th></tr></thead>
-    <tbody><tr><td><code>change</code></td><td>string</td><td>Yes</td><td>JSON, for example {&quot;rule&quot;:&quot;category_limit&quot;,&quot;category&quot;:&quot;Client meals&quot;,&quot;to&quot;:750,&quot;effectiveFrom&quot;:&quot;2026-09-01&quot;}.</td></tr><tr><td><code>asOf</code></td><td>string</td><td>No</td><td>Only requests submitted before this date, as YYYY-MM-DD. Default today.</td></tr></tbody>
+    <tbody><tr><td><code>change</code></td><td>string</td><td>Yes</td><td>JSON, for example {&quot;rule&quot;:&quot;category_limit&quot;,&quot;category&quot;:&quot;Client meals&quot;,&quot;to&quot;:750,&quot;effectiveFrom&quot;:&quot;2026-09-01&quot;}. A rule the desk set itself is named by its id, for example {&quot;rule&quot;:&quot;device_age&quot;,&quot;to&quot;:30}.</td></tr><tr><td><code>asOf</code></td><td>string</td><td>No</td><td>Only requests submitted before this date, as YYYY-MM-DD. Default today.</td></tr></tbody>
   </table></div>
 </article><article class="tool" id="tool-get-batch">
   <h3>Get a remediation batch</h3>
