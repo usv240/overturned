@@ -97,7 +97,7 @@
         <li>Requests put in "Now a yes": 72, of which 72 were truly owed. Precision 100%, recall 100%.</li>
         <li>Held for a person: 6, of which 0 were truly owed.</li>
       </ul>
-      <p>The proposer was first measured with Claude Sonnet standing in, because Forge LLM was not yet switched on. On 8 December 2026 the same nine reversals ran through the app's own Forge LLM call (Claude Sonnet 5.5 on Forge LLM, inside the app). All nine decisions and all three rules came back the same, for $0.034 in AI spend. The engine figures on this site are recomputed from the engine every time the site is built, and the build stops if they disagree with the published file.</p>
+      <p>The proposer was first measured with Claude Sonnet standing in, because Forge LLM was not yet switched on. On 8 December 2026 the same nine reversals ran through the app's own Forge LLM call (Claude Sonnet 5.5 on Forge LLM, inside the app). All nine decisions came back the same, and so did all three rules it was asked to write (the fourth rule change starts as a question to the approver, because the note gives no figure), for $0.034 in AI spend. The engine figures on this site are recomputed from the engine every time the site is built, and the build stops if they disagree with the published file.</p>
       <p>File: <a href="../downloads/test5-results.json" download>test5-results.json</a>.</p>
     </div>
   </section>
@@ -105,7 +105,7 @@
   <section class="chapter" id="guard" aria-labelledby="h-guard" data-rise>
     <h2 id="h-guard">False positives and the guard</h2>
     <div class="chapter-body">
-      <p>Fields alone put 78 requests in batches, and 72 of them were owed: a precision of 92.3%. The others had a decline note that gave a second reason, such as alcohol on the bill.</p>
+      <p>Fields alone put 78 requests in batches, and 72 of them were owed: a precision of 92.3%, with none missed. The others had a decline note that gave a second reason, such as alcohol on the bill.</p>
       <figure class="frag-fig">
         <table class="ui ui-lanes" data-ui aria-label="Needs a person">
   <thead><tr><th scope="col">Request</th><th scope="col">Requester</th><th scope="col" class="num">Amount</th><th scope="col">Why</th></tr></thead>
@@ -114,7 +114,7 @@
         <figcaption>Held for a person under the client meals change: each decline note gives a second reason.</figcaption>
       </figure>
       <p>The guard reads each decline note and holds any that gives another reason, or that it cannot read clearly, for a person. It can only hold a request back. A test on every build blanks every note and checks the batch can only grow, on the sample desk and on 300 random desks.</p>
-      <p>The word list and the sample notes share an author, so we also tested it blind. An AI that never saw the list wrote 106 new decline notes; the guard held 39 of the 46 that gave a second reason, and every owed request stayed in Now a yes or Needs a person. The ones it missed said the same thing in other words ("something for yourself"), which is why a person approves every batch with each decline note in view.</p>
+      <p>The word list and the sample notes share an author, so we also tested it blind. An AI that never saw the list wrote 106 new decline notes; the guard held 39 of the 46 that gave a second reason, and sent 9 of the 60 owed requests to a person; every owed request stayed in Now a yes or Needs a person. The ones it missed said the same thing in other words ("something for yourself"), which is why a person approves every batch with each decline note in view.</p>
     </div>
   </section>
 
@@ -123,7 +123,7 @@
     <div class="chapter-body">
       <ul class="plain">
         <li>The data is constructed. Real decline notes will be shorter, vaguer and messier.</li>
-        <li>One desk, one policy shape and nine reversals. A perfect score here is a floor for the method, not a promise for every desk.</li>
+        <li>One desk, one policy shape and nine reversals. A perfect score here is an upper bound for this desk, not a promise for yours.</li>
         <li>The proposer is measured on nine notes. Forge LLM in the app matched all nine; real approver notes will be vaguer, which is why a person confirms every rule.</li>
         <li>Scan and reopen speeds come from one run on one live Jira site: 50,709 requests in 190.4 s, and 200 reopened in 106.9 s, with no rate limits hit.</li>
         <li>The guard's list of other reasons is written in English, and it misses paraphrase: blind, it held 39 of 46 second reasons and sent 9 of 60 owed requests to a person, mostly for a bare "Not approved."</li>
