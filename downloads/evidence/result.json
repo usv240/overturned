@@ -1,0 +1,9 @@
+{
+ "pulled": "2026-12-17",
+ "rows": 84195,
+ "groupsWithBoth": 2365,
+ "paidInThoseGroups": 8269,
+ "closedWithExplanationInThoseGroups": 43372,
+ "definitions": "group = company + issue + sub-issue + month received; paid = \"Closed with monetary relief\"; refused = \"Closed with explanation\" (no money, no other relief)",
+ "caveat": "Shows inconsistent outcomes for similar complaints, not that any one refusal should have been paid."
+}
