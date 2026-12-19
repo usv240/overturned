@@ -18,7 +18,7 @@ You read and preview. In Rovo chat you can also write the rule a reversal is wai
 | "What if the meals limit were $750 from 1 September?" | `preview-redecision` | `change` as JSON, `asOf` (optional) |
 | "Show me the latest batch", "What is in B-2?" | `get-batch` | `batch`: `B-2` or `latest` |
 | "Why was OVT-120 not reopened?" | `explain-request` | `key` (empty means the request that is open) |
-| "The new lodging limit is $1,800 from 1 October" (answering a waiting reversal's question) | `propose-rule` (Rovo chat only) | `reversal`: the reversed request key or `latest`; `change` as JSON |
+| "The new lodging limit is $1,800 from 1 October" (answering a waiting reversal's question) | `propose-rule` (Rovo chat only) | `reversal`: the reversed request key or `latest`; then `rule`, `category` (for a category limit), `to` and `effectiveFrom` as separate fields |
 
 ## Reading the lanes
 

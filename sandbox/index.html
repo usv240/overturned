@@ -7,11 +7,13 @@
   <meta name="description" content="Run Overturned's re-decision engine on the sample desk or your own CSV file. Everything runs in this browser." />
   <meta name="color-scheme" content="light dark" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a1a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2318bc42' stroke-width='5'/%3E%3C/svg%3E" />
-  <script>try{var t=localStorage.getItem('ot-theme');if(t)document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')}catch(e){document.documentElement.classList.add('js')}</script>
-  <script type="module" crossorigin src="../assets/sandbox-CdTNwBa8.js"></script>
-  <link rel="modulepreload" crossorigin href="../assets/common-CI8kew5Y.js">
-  <link rel="modulepreload" crossorigin href="../assets/figures-DLyWPmzT.js">
-  <link rel="stylesheet" crossorigin href="../assets/pages-vF56uDbN.css">
+  <script>try{var q=new URLSearchParams(location.search).get('theme'),t=q==='dark'||q==='light'?q:localStorage.getItem('ot-theme');if(t)document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')}catch(e){document.documentElement.classList.add('js')}</script>
+  <script type="module" crossorigin src="../assets/sandbox-C3KVeH_g.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/common-Ci-iW8Lu.js">
+  <link rel="modulepreload" crossorigin href="../assets/format-CEnQ_L7i.js">
+  <link rel="modulepreload" crossorigin href="../assets/figures-C-9izl8l.js">
+  <link rel="modulepreload" crossorigin href="../assets/policy-Dx30KXSK.js">
+  <link rel="stylesheet" crossorigin href="../assets/pages-YbmoPvwu.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -23,6 +25,7 @@
     <a href="../developers/">Developers</a>
     <a href="../method/">Method</a>
     <button class="bar-theme" type="button" data-theme-toggle aria-pressed="false">Dark</button>
+    <span class="info-wrap"><button type="button" class="info" aria-label="About this site" aria-describedby="i-50" aria-expanded="false" data-info></button></span>
   </nav>
   <a class="bar-action" href="../sandbox/">Try the sandbox</a>
 </header>
@@ -39,45 +42,77 @@
   <div class="sb">
     <div class="sb-inputs">
       <section class="panel" aria-labelledby="h-data">
-        <h2 id="h-data">Data</h2>
-        <fieldset>
-          <legend>Desk</legend>
-          <label class="choice"><input type="radio" name="desk" value="sample" checked /> Sample desk, 1,034 requests</label>
-          <label class="choice"><input type="radio" name="desk" value="quick" /> Quick desk, 240 requests</label>
-          <label class="choice"><input type="radio" name="desk" value="it" /> IT request desk, 370 requests, rules of its own</label>
-          <label class="choice"><input type="radio" name="desk" value="csv" /> Your own CSV file</label>
+        <h2 id="h-data" class="with-info">Data<span class="info-wrap"><button type="button" class="info" aria-label="About the data panel" aria-describedby="i-52" aria-expanded="false" data-info></button></span></h2>
+        <fieldset class="presets">
+          <legend class="with-info">Desk<span class="info-wrap"><button type="button" class="info" aria-label="About the presets" aria-describedby="i-53" aria-expanded="false" data-info></button></span></legend>
+          <div class="preset">
+            <label class="choice"><input type="radio" name="desk" value="sample" checked /> Sample desk, 1,034 constructed expense requests</label>
+            <span class="preset-files"><a href="../downloads/sample-desk.csv" download aria-label="Download the sample desk as CSV">CSV</a><a href="../downloads/sampleDesk.json" download aria-label="Download the sample desk as JSON">JSON</a></span>
+          </div>
+          <div class="preset">
+            <label class="choice"><input type="radio" name="desk" value="quick" /> Quick desk, 240 constructed requests</label>
+            <span class="preset-files"><a href="../downloads/quick-desk.csv" download aria-label="Download the quick desk as CSV">CSV</a><a href="../downloads/quickDesk.json" download aria-label="Download the quick desk as JSON">JSON</a></span>
+          </div>
+          <div class="preset">
+            <label class="choice"><input type="radio" name="desk" value="it" /> IT request desk, 370 constructed requests, rules of its own</label>
+            <span class="preset-files"><a href="../downloads/it-desk.csv" download aria-label="Download the IT request desk as CSV">CSV</a><a href="../downloads/itDesk.json" download aria-label="Download the IT request desk as JSON">JSON</a></span>
+          </div>
+          <div class="preset">
+            <label class="choice"><input type="radio" name="desk" value="csv" /> Your own CSV file</label>
+            <span class="preset-files"><a href="../downloads/overturned-template.csv" download aria-label="Download a CSV template">Template</a></span>
+          </div>
         </fieldset>
-        <label class="field" data-csv hidden>
-          <span>CSV file</span>
-          <input type="file" accept=".csv,text/csv" data-file />
-          <small>Needs key, category, amount, submitted and status. Reads expense_date, requester, receipt, preapproval_ref, decline_note and description when present, and any other number or date column can hold a rule of your own. Dates as YYYY-MM-DD; status Approved or Declined.</small>
-        </label>
+        <div class="field" data-csv hidden>
+          <span class="with-info"><label for="csv-file">CSV file</label><span class="info-wrap"><button type="button" class="info" aria-label="About your own file" aria-describedby="i-54" aria-expanded="false" data-info></button></span></span>
+          <input type="file" id="csv-file" accept=".csv,text/csv" data-file />
+          <small>Needs key, category, amount, submitted and status. The columns are explained below.</small>
+        </div>
         <p class="status" data-desk-status aria-live="polite">Loading the sample desk.</p>
-        <p class="note">Downloads: <a href="../downloads/sample-desk.csv" download>sample desk as CSV</a>, <a href="../downloads/sampleDesk.json" download>as JSON</a>, <a href="../downloads/quickDesk.json" download>quick desk</a>, <a href="../downloads/it-desk.csv" download>IT request desk as CSV</a>.</p>
-        <details>
-          <summary>First 20 rows</summary>
+        <details class="view" data-view>
+          <summary data-view-label>View the sample desk: first 20 rows</summary>
           <div class="tbl-wrap" tabindex="0" role="region" aria-label="First 20 rows, scrolls sideways"><table class="tbl" data-preview></table></div>
+        </details>
+        <details class="view" id="columns">
+          <summary>The columns of your own file, in plain words</summary>
+          <div class="tbl-wrap" tabindex="0" role="region" aria-label="CSV columns, scrolls sideways"><table class="tbl tbl-cols">
+            <thead><tr><th scope="col">Column</th><th scope="col">Needed</th><th scope="col">What it holds</th><th scope="col">Example</th></tr></thead>
+            <tbody>
+              <tr><td><code>key</code></td><td>Yes</td><td>The request's own id, different on every row.</td><td>FIN-101</td></tr>
+              <tr><td><code>category</code></td><td>Yes</td><td>The kind of expense. Each category has its own limit in the policy.</td><td>Client meals</td></tr>
+              <tr><td><code>amount</code></td><td>Yes</td><td>How much was asked for, as a number. A dollar sign and commas are fine.</td><td>640.00</td></tr>
+              <tr><td><code>submitted</code></td><td>Yes</td><td>The day the request was sent, as YYYY-MM-DD.</td><td>2026-09-20</td></tr>
+              <tr><td><code>status</code></td><td>Yes</td><td>Approved, or Declined. Refused and Rejected count as refused too.</td><td>Declined</td></tr>
+              <tr><td><code>requester</code></td><td>No</td><td>Who asked. Shown in the results.</td><td>Noor Rahman</td></tr>
+              <tr><td><code>expense_date</code></td><td>No</td><td>The day the money was spent, as YYYY-MM-DD. The submission window counts from it; when empty, the submitted day is used.</td><td>2026-09-14</td></tr>
+              <tr><td><code>receipt</code></td><td>No</td><td>Yes when a receipt is attached. Anything else counts as no receipt.</td><td>Yes</td></tr>
+              <tr><td><code>preapproval_ref</code></td><td>No</td><td>A pre-approval reference, for training over the threshold.</td><td>PA-2291</td></tr>
+              <tr><td><code>decline_note</code></td><td>No</td><td>The note sent with the refusal. The guard reads it, and holds the request for a person when it gives another reason.</td><td>Over the $500 meals limit.</td></tr>
+              <tr><td><code>description</code></td><td>No</td><td>What the expense was for, in words.</td><td>Client dinner</td></tr>
+              <tr><td>Any other column</td><td>No</td><td>A number or date column can hold a rule of your own, such as a device's age in months.</td><td>41</td></tr>
+            </tbody>
+          </table></div>
+          <p class="note">Headers are matched without regard to case, and spaces count as underscores. <a href="../downloads/overturned-template.csv" download>Download the template</a>: the header and a few constructed rows.</p>
         </details>
       </section>
 
       <section class="panel" aria-labelledby="h-policy">
-        <h2 id="h-policy">Policy before the change</h2>
+        <h2 id="h-policy" class="with-info">Policy before the change<span class="info-wrap"><button type="button" class="info" aria-label="About the policy" aria-describedby="i-55" aria-expanded="false" data-info></button></span></h2>
         <div class="grid-2" data-policy></div>
         <div class="own" data-own></div>
-        <label class="field">
-          <span>Other reasons this desk gives</span>
-          <textarea class="terms" rows="2" data-terms spellcheck="false" placeholder="contractor, lease, leaver, line manager, duplicate"></textarea>
+        <div class="field">
+          <span class="with-info"><label for="terms">Other reasons this desk gives</label><span class="info-wrap"><button type="button" class="info" aria-label="About other reasons" aria-describedby="i-56" aria-expanded="false" data-info></button></span></span>
+          <textarea class="terms" id="terms" rows="2" data-terms spellcheck="false" placeholder="contractor, lease, leaver, line manager, duplicate"></textarea>
           <small>Words, separated by commas, that mean a request was refused for something its fields do not show. A decline note with one of them is held for a person. The built-in list knows expense reasons, such as alcohol or a corporate card.</small>
-        </label>
+        </div>
       </section>
 
       <section class="panel" aria-labelledby="h-change">
-        <h2 id="h-change">Rule change</h2>
-        <label class="field">
-          <span>Start from a reversal</span>
-          <select data-recorded></select>
+        <h2 id="h-change" class="with-info">Rule change<span class="info-wrap"><button type="button" class="info" aria-label="About the rule change" aria-describedby="i-57" aria-expanded="false" data-info></button></span></h2>
+        <div class="field">
+          <span class="with-info"><label for="recorded">Start from a reversal</label><span class="info-wrap"><button type="button" class="info" aria-label="About the recorded reversals" aria-describedby="i-58" aria-expanded="false" data-info></button></span></span>
+          <select id="recorded" data-recorded></select>
           <small>Each is the recorded answer from the measurement for that approver's note.</small>
-        </label>
+        </div>
         <p class="note" data-recorded-why></p>
         <div class="grid-2">
           <label class="field"><span>Rule</span>
@@ -94,18 +129,19 @@
           <label class="field"><span>Reversed on</span><input type="date" data-asof /><small>Only requests submitted before this date are re-decided.</small></label>
           <label class="field"><span>Reversed request</span><input type="text" data-revkey autocomplete="off" /><small>Left out of the batch, as it is already approved.</small></label>
         </div>
-        <button class="btn btn-accent" type="button" data-run>Re-decide</button>
+        <p class="btn-row"><button class="btn btn-accent" type="button" data-run>Re-decide</button><span class="info-wrap"><button type="button" class="info" aria-label="About Re-decide" aria-describedby="i-59" aria-expanded="false" data-info></button></span></p>
       </section>
     </div>
 
     <section class="panel panel-ink sb-result" aria-labelledby="h-result">
-      <h2 id="h-result">Result</h2>
+      <h2 id="h-result" class="with-info">Result<span class="info-wrap"><button type="button" class="info" aria-label="About the result" aria-describedby="i-60" aria-expanded="false" data-info></button></span></h2>
       <p class="status" data-result-status aria-live="polite">The engine runs when the desk has loaded.</p>
       <div class="lanes" role="tablist" aria-label="Lanes" data-lanes></div>
       <div class="tbl-wrap result-table" tabindex="0" role="region" aria-label="Requests in the selected lane" data-result-wrap><table class="tbl" data-result></table></div>
       <div class="copy-row">
         <button class="btn btn-quiet" type="button" data-dl="csv">Download CSV</button>
         <button class="btn btn-quiet" type="button" data-dl="json">Download JSON</button>
+        <span class="info-wrap"><button type="button" class="info" aria-label="About the downloads" aria-describedby="i-61" aria-expanded="false" data-info></button></span>
       </div>
     </section>
   </div>
@@ -120,11 +156,19 @@
     </ul>
     <div class="foot-cols">
       <ul aria-label="Pages"><li><a href="../#how">How it works</a></li><li><a href="../#outputs">What it produces</a></li><li><a href="../#measured">Measured results</a></li><li><a href="../method/#privacy">Privacy</a></li></ul>
-      <ul aria-label="Files"><li><a href="../downloads/sampleDesk.json" download>Sample desk</a></li><li><a href="../downloads/truth.json" download>Ground truth</a></li><li><a href="../downloads/test5-results.json" download>Measurement</a></li><li><a href="../downloads/skills/overturned-remediation/SKILL.md" download>Remediation skill</a></li></ul>
+      <ul aria-label="Files"><li><a href="../downloads/sampleDesk.json" download>Sample desk</a></li><li><a href="../downloads/truth.json" download>Ground truth</a></li><li><a href="../downloads/test5-results.json" download>Measurement</a></li><li><a href="../downloads/skills/overturned-remediation/SKILL.md" download>Remediation skill</a></li><li><a href="../downloads/skills/overturned-hearing/SKILL.md" download>Hearing skill</a></li><li><a href="../downloads/overturned-engine.js" download>Engine module</a></li></ul>
       <ul class="foot-credits" aria-label="Picture credits"><li><a href="https://commons.wikimedia.org/w/index.php?curid=52151160">Accounts Book, Holmes McDougall (4203789636)</a>, Edinburgh City of Print, CC BY 2.0, via Wikimedia Commons, converted to greyscale</li><li><a href="https://commons.wikimedia.org/w/index.php?curid=36137926">Account-book of Thomas Mister</a>, Wellcome Collection, CC BY 4.0, via Wikimedia Commons, converted to greyscale</li><li><a href="https://collections.museumsvictoria.com.au/items/1346931">Receipt Book - The Embassy Cake Shop, 1938</a>, public domain, via Museums Victoria, converted to greyscale</li></ul>
     </div>
   </div>
-  <div class="foot-last"><p>An entry to Codegeist 2026. Built on Atlassian Forge. All sample data is constructed.</p><a href="#top">Back to top</a></div>
-</footer>
+  <section class="foot-stack" aria-labelledby="foot-stack-h">
+    <h2 id="foot-stack-h" class="foot-stack-h">Built with <span class="info-wrap"><button type="button" class="info" aria-label="About the stack" aria-describedby="i-51" aria-expanded="false" data-info></button></span></h2>
+    <div class="foot-stack-cols">
+      <ul aria-label="On Atlassian"><li><span class="foot-tool">Runs on Atlassian</span><span class="foot-tool-line">: every part inside Atlassian</span></li><li><span class="foot-tool">Jira Service Management</span><span class="foot-tool-line">: the desk, its requests and portal</span></li><li><span class="foot-tool">Jira</span><span class="foot-tool-line">: search, transitions and links</span></li><li><span class="foot-tool">Forge Custom UI</span><span class="foot-tool-line">: app pages and an issue panel</span></li><li><span class="foot-tool">Product event trigger</span><span class="foot-tool-line">: notices each reversal</span></li><li><span class="foot-tool">Scheduled triggers</span><span class="foot-tool-line">: hourly sweep, weekly privacy job</span></li><li><span class="foot-tool">Forge queues</span><span class="foot-tool-line">: six background jobs</span></li><li><span class="foot-tool">Forge storage</span><span class="foot-tool-line">: policies, batches, records</span></li><li><span class="foot-tool">Forge LLM</span><span class="foot-tool-line">: rule proposals, $1.00 a day cap</span></li><li><span class="foot-tool">Rovo agent</span><span class="foot-tool-line">: answers, hearings, proposals</span></li><li><span class="foot-tool">Two Rovo skills</span><span class="foot-tool-line">: remediation and hearing</span></li><li><span class="foot-tool">Seven Rovo actions</span><span class="foot-tool-line">: five reads, two confirmed writes</span></li><li><span class="foot-tool"><a href="../developers/">Rovo MCP server</a></span><span class="foot-tool-line">: five tools for your own agents</span></li><li><span class="foot-tool"><a href="../developers/#h-skills">Open SKILL.md files</a></span><span class="foot-tool-line">: both skills, published</span></li><li><span class="foot-tool">Forge privacy API</span><span class="foot-tool-line">: weekly personal data report</span></li></ul>
+      <ul aria-label="The rest of the stack"><li><span class="foot-tool">React</span><span class="foot-tool-line">: the app's screens</span></li><li><span class="foot-tool">TypeScript</span><span class="foot-tool-line">: app screens and this site</span></li><li><span class="foot-tool">Atlaskit</span><span class="foot-tool-line">: Atlassian's design system</span></li><li><span class="foot-tool">Vite</span><span class="foot-tool-line">: builds the app UI and this site</span></li><li><span class="foot-tool"><a href="../developers/#h-engine">One deterministic engine</a></span><span class="foot-tool-line">: shared by app, tests and site</span></li><li><span class="foot-tool"><a href="../sandbox/">Web Worker</a></span><span class="foot-tool-line">: the engine, in this browser</span></li></ul>
+    </div>
+  </section>
+  <div class="foot-last"><p>An entry to Codegeist 2026, in Apps for Business Teams. Runs on Atlassian Forge. All sample data is constructed.</p><a href="#top">Back to top</a></div>
+</footer>
+<div class="info-texts" hidden><span class="info-text" id="i-50" data-title="This site" hidden>Four pages. This one explains Overturned; the sandbox runs its engine on a sample desk or your own file; Developers shows how to connect an agent or call the engine; Method shows how every number was measured. The theme switch changes light and dark, and light is the default.</span><span class="info-text" id="i-52" data-title="Data panel" hidden>Choose a desk to re-decide: one of three constructed presets, or a CSV file of your own. Each preset can be viewed here and downloaded as CSV or JSON.</span><span class="info-text" id="i-53" data-title="Presets" hidden>Three constructed desks, labelled as sample data on every request. Selecting one loads it into the engine and shows its first rows below; the CSV and JSON links download the whole desk.</span><span class="info-text" id="i-54" data-title="Your own file" hidden>Your file is read by this browser and never leaves it. The columns below say what the engine reads; download the template to start from the right shape.</span><span class="info-text" id="i-55" data-title="Policy" hidden>The written rules the earlier requests were decided under. Each preset brings its own; for your own file, set a limit for any category the sample policy does not name. The rule change below is applied on top of this.</span><span class="info-text" id="i-56" data-title="Other reasons" hidden>Words your approvers use when they refuse for something the fields do not show. A decline note with one of them is held for a person instead of reopened. On the IT request desk, 14 such words took the requests put in Now a yes that were owed from 36 of 43 to 36 of 36 on fresh notes.</span><span class="info-text" id="i-57" data-title="Rule change" hidden>The corrected rule a reversal revealed: which rule, its new value, and the day it applies from. In the app Forge LLM proposes it and a person confirms it; here you set it yourself.</span><span class="info-text" id="i-58" data-title="Recorded reversals" hidden>Each one is an approver's note from the measurement, with the answer the proposer gave on Forge LLM. Picking one fills the fields below with that answer.</span><span class="info-text" id="i-59" data-title="Re-decide" hidden>Runs the engine in this browser on every earlier refusal of the loaded desk, under the policy and the rule change above. It takes a few milliseconds and sends nothing anywhere.</span><span class="info-text" id="i-60" data-title="Result" hidden>Every earlier refusal, in four lanes. Now a yes: owed under the new rule. Needs a person: the decline note gives another reason. Not owed: still refused, or before the change applied. Already handled: reopened earlier or paid later. Pick a lane to see its rows and reasons.</span><span class="info-text" id="i-61" data-title="Downloads" hidden>Every re-decided row with its lane and reason. The CSV opens in a spreadsheet; the JSON also holds the policy, the rule change and the words used, so the run can be repeated.</span><span class="info-text" id="i-51" data-title="Stack" hidden>Every Atlassian tool Overturned uses, and the rest of what it is built with. The landing page says what each one does.</span></div>
 </body>
 </html>
