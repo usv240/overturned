@@ -316,7 +316,7 @@ function parseChange(text, policy) {
   if (from === to) bad(`${c.rule} is already ${to}.`);
   return { changes: [{ rule: c.rule, from, to }], effective_from: effective };
 }
-const DEFAULT_COMMENT = "Your request {key} has been reopened under the updated policy: {change}, effective {effectiveFrom}. The finance team will complete it. You do not need to do anything.";
+const DEFAULT_COMMENT = "Your request {key} has been reopened under the updated policy: {change}, effective {effectiveFrom}. The team that handles your request will complete it. You do not need to do anything.";
 const dateWords = (iso) => {
   if (!iso) return "now";
   const d = /* @__PURE__ */ new Date(`${iso}T00:00:00Z`);
