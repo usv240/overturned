@@ -1,9 +1,9 @@
 key,requester,category,amount,expense_date,submitted,receipt,preapproval_ref,status,decline_note,description
-FIN-101,Noor Rahman,Airfare,235.56,2026-05-26,2026-07-09,Yes,,Approved,,Flights for the Wingtip onsite
-FIN-103,Hayden Cole,Client meals,152.27,2026-08-07,2026-08-18,Yes,,Approved,,"Client dinner, Litware account kickoff"
-FIN-104,Tomas Herrera,Client meals,73.02,2026-06-25,2026-07-16,Yes,,Approved,,Working dinner with Wingtip stakeholders
-FIN-102,Casey Nguyen,Client meals,80.38,2026-11-01,2026-11-10,Yes,,Declined,Bar charges are outside policy.,"Working dinner with Litware stakeholders, including wine for the table"
+FIN-101,Noor Rahman,Airfare,235.56,2026-05-26,2026-07-09,Yes,,Approved,,Flights for the Halbrook onsite
+FIN-103,Hayden Cole,Client meals,152.27,2026-08-07,2026-08-18,Yes,,Approved,,"Client dinner, Brackenly account kickoff"
+FIN-104,Tomas Herrera,Client meals,73.02,2026-06-25,2026-07-16,Yes,,Approved,,Working dinner with Halbrook stakeholders
+FIN-102,Casey Nguyen,Client meals,80.38,2026-11-01,2026-11-10,Yes,,Declined,Bar charges are outside policy.,"Working dinner with Brackenly stakeholders, including wine for the table"
 FIN-108,Jamie Rossi,Training,821.82,2026-07-13,2026-08-21,No,,Declined,Receipt needed for anything over $25.,"Leadership workshop, two days"
 FIN-112,Drew Novak,Home office equipment,407.44,2026-07-21,2026-09-18,Yes,,Declined,Declined: $407.44 is above the $300 cap for home office equipment.,Standing desk converter
-FIN-118,Sam Patel,Client meals,255.2,2026-11-02,2026-11-16,No,,Declined,Please attach the receipt and resubmit.,"Client dinner, Litware account kickoff"
+FIN-118,Sam Patel,Client meals,255.2,2026-11-02,2026-11-16,No,,Declined,Please attach the receipt and resubmit.,"Client dinner, Brackenly account kickoff"
 FIN-119,Riley Chen,Lodging,208.91,2026-09-24,2026-10-11,Yes,,Declined,Please resubmit with more detail.,Lodging during Adatum implementation week

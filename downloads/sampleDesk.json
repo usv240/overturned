@@ -22,7 +22,7 @@
    "submitted": "2026-07-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Wingtip onsite",
+   "description": "Flights for the Halbrook onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -35,7 +35,7 @@
    "submitted": "2026-11-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Litware stakeholders, including wine for the table",
+   "description": "Working dinner with Brackenly stakeholders, including wine for the table",
    "status": "Declined",
    "decline_note": "Bar charges are outside policy."
   },
@@ -48,7 +48,7 @@
    "submitted": "2026-08-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Litware account kickoff",
+   "description": "Client dinner, Brackenly account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -61,7 +61,7 @@
    "submitted": "2026-07-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Wingtip stakeholders",
+   "description": "Working dinner with Halbrook stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -100,7 +100,7 @@
    "submitted": "2026-11-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Fabrikam procurement team",
+   "description": "Lunch with the Tamsworth procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -126,7 +126,7 @@
    "submitted": "2026-08-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Litware account kickoff",
+   "description": "Client dinner, Brackenly account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -152,7 +152,7 @@
    "submitted": "2026-11-08",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Litware onsite",
+   "description": "Flights for the Brackenly onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -178,7 +178,7 @@
    "submitted": "2026-09-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Litware procurement team",
+   "description": "Lunch with the Brackenly procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -204,7 +204,7 @@
    "submitted": "2026-11-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Northwind customer summit",
+   "description": "Flight to the Orrindale customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -217,7 +217,7 @@
    "submitted": "2026-09-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Northwind stakeholders",
+   "description": "Working dinner with Orrindale stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -230,7 +230,7 @@
    "submitted": "2026-11-17",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Proseware onsite workshop",
+   "description": "Hotel, 2 nights, Pellingham onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -243,7 +243,7 @@
    "submitted": "2026-11-16",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Client dinner, Litware account kickoff",
+   "description": "Client dinner, Brackenly account kickoff",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit."
   },
@@ -308,7 +308,7 @@
    "submitted": "2026-10-08",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Contoso stakeholders",
+   "description": "Working dinner with Quillmere stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -334,7 +334,7 @@
    "submitted": "2026-08-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Contoso onsite workshop",
+   "description": "Hotel, 1 nights, Quillmere onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -360,7 +360,7 @@
    "submitted": "2026-11-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Wingtip to review the renewal",
+   "description": "Dinner with Halbrook to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -386,7 +386,7 @@
    "submitted": "2026-10-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Contoso onsite workshop",
+   "description": "Hotel, 2 nights, Quillmere onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -438,7 +438,7 @@
    "submitted": "2026-09-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Contoso office",
+   "description": "Return flight to the Quillmere office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -451,7 +451,7 @@
    "submitted": "2026-09-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Wingtip account kickoff",
+   "description": "Client dinner, Halbrook account kickoff",
    "status": "Declined",
    "decline_note": "Past the submission deadline."
   },
@@ -464,7 +464,7 @@
    "submitted": "2026-08-30",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal",
+   "description": "Dinner with Brackenly to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -477,7 +477,7 @@
    "submitted": "2026-08-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Proseware stakeholders",
+   "description": "Working dinner with Pellingham stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -490,7 +490,7 @@
    "submitted": "2026-08-29",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Proseware stakeholders",
+   "description": "Working dinner with Pellingham stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -503,7 +503,7 @@
    "submitted": "2026-10-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Northwind office",
+   "description": "Return flight to the Orrindale office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -529,7 +529,7 @@
    "submitted": "2026-11-03",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Client dinner, Tailspin account kickoff",
+   "description": "Client dinner, Corvale account kickoff",
    "status": "Declined",
    "decline_note": "Receipt needed for anything over $25."
   },
@@ -542,7 +542,7 @@
    "submitted": "2026-10-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Wingtip onsite",
+   "description": "Flights for the Halbrook onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -555,7 +555,7 @@
    "submitted": "2026-08-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Contoso procurement team",
+   "description": "Lunch with the Quillmere procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -568,7 +568,7 @@
    "submitted": "2026-07-18",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Dinner with Contoso to review the renewal",
+   "description": "Dinner with Quillmere to review the renewal",
    "status": "Declined",
    "decline_note": "Receipt needed for anything over $25. Past the submission deadline."
   },
@@ -581,7 +581,7 @@
    "submitted": "2026-09-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Wingtip customer summit",
+   "description": "Flight to the Halbrook customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -633,7 +633,7 @@
    "submitted": "2026-10-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Northwind implementation week",
+   "description": "Lodging during Orrindale implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -646,7 +646,7 @@
    "submitted": "2026-10-29",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Contoso onsite",
+   "description": "Flights for the Quillmere onsite",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -672,7 +672,7 @@
    "submitted": "2026-09-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Northwind office",
+   "description": "Return flight to the Orrindale office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -685,7 +685,7 @@
    "submitted": "2026-07-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal",
+   "description": "Dinner with Brackenly to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -698,7 +698,7 @@
    "submitted": "2026-10-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Wingtip onsite workshop",
+   "description": "Hotel, 4 nights, Halbrook onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -711,7 +711,7 @@
    "submitted": "2026-09-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Proseware quarterly review, 3 nights",
+   "description": "Hotel for the Pellingham quarterly review, 3 nights",
    "status": "Declined",
    "decline_note": "Over the lodging limit of $1200."
   },
@@ -737,7 +737,7 @@
    "submitted": "2026-09-06",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Client dinner, Northwind account kickoff",
+   "description": "Client dinner, Orrindale account kickoff",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category. No receipt attached."
   },
@@ -750,7 +750,7 @@
    "submitted": "2026-08-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy. Bar charges are outside policy."
   },
@@ -763,7 +763,7 @@
    "submitted": "2026-07-17",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff, including wine for the table",
+   "description": "Client dinner, Tamsworth account kickoff, including wine for the table",
    "status": "Declined",
    "decline_note": "We can't cover the wine on this bill."
   },
@@ -802,7 +802,7 @@
    "submitted": "2026-10-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Contoso onsite workshop",
+   "description": "Hotel, 4 nights, Quillmere onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -828,7 +828,7 @@
    "submitted": "2026-07-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Wingtip customer summit",
+   "description": "Flight to the Halbrook customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -893,7 +893,7 @@
    "submitted": "2026-10-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Fabrikam to review the renewal",
+   "description": "Dinner with Tamsworth to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -906,7 +906,7 @@
    "submitted": "2026-07-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Proseware implementation week",
+   "description": "Lodging during Pellingham implementation week",
    "status": "Declined",
    "decline_note": "Over the lodging limit of $1200."
   },
@@ -932,7 +932,7 @@
    "submitted": "2026-07-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Tailspin procurement team",
+   "description": "Lunch with the Corvale procurement team",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -945,7 +945,7 @@
    "submitted": "2026-10-18",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Hotel for the Northwind quarterly review, 1 nights",
+   "description": "Hotel for the Orrindale quarterly review, 1 nights",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -984,7 +984,7 @@
    "submitted": "2026-07-23",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Litware customer summit",
+   "description": "Flight to the Brackenly customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1010,7 +1010,7 @@
    "submitted": "2026-08-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Litware implementation week",
+   "description": "Lodging during Brackenly implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1023,7 +1023,7 @@
    "submitted": "2026-08-03",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Tailspin office",
+   "description": "Return flight to the Corvale office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1049,7 +1049,7 @@
    "submitted": "2026-11-17",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Northwind stakeholders",
+   "description": "Working dinner with Orrindale stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1062,7 +1062,7 @@
    "submitted": "2026-11-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Tailspin onsite",
+   "description": "Flights for the Corvale onsite",
    "status": "Declined",
    "decline_note": "Too late: outside the 60-day submission window."
   },
@@ -1088,7 +1088,7 @@
    "submitted": "2026-11-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -1101,7 +1101,7 @@
    "submitted": "2026-11-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1114,7 +1114,7 @@
    "submitted": "2026-08-07",
    "receipt": "Yes",
    "preapproval_ref": "PA-1390",
-   "description": "Conference ticket: Northwind summit",
+   "description": "Conference ticket: Orrindale summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1127,7 +1127,7 @@
    "submitted": "2026-10-08",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Wingtip quarterly review, 1 nights",
+   "description": "Hotel for the Halbrook quarterly review, 1 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1140,7 +1140,7 @@
    "submitted": "2026-08-31",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1153,7 +1153,7 @@
    "submitted": "2026-09-22",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Litware customer summit",
+   "description": "Flight to the Brackenly customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1179,7 +1179,7 @@
    "submitted": "2026-10-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Litware quarterly review, 3 nights",
+   "description": "Hotel for the Brackenly quarterly review, 3 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1192,7 +1192,7 @@
    "submitted": "2026-07-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Proseware customer summit",
+   "description": "Flight to the Pellingham customer summit",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -1231,7 +1231,7 @@
    "submitted": "2026-07-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Wingtip office",
+   "description": "Return flight to the Halbrook office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1244,7 +1244,7 @@
    "submitted": "2026-08-17",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -1257,7 +1257,7 @@
    "submitted": "2026-07-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Proseware procurement team",
+   "description": "Lunch with the Pellingham procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1270,7 +1270,7 @@
    "submitted": "2026-08-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Fabrikam implementation week",
+   "description": "Lodging during Tamsworth implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1283,7 +1283,7 @@
    "submitted": "2026-11-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Proseware onsite",
+   "description": "Flights for the Pellingham onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1309,7 +1309,7 @@
    "submitted": "2026-07-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Tailspin onsite",
+   "description": "Flights for the Corvale onsite",
    "status": "Declined",
    "decline_note": "Submitted 100 days after the expense; the window is 60 days."
   },
@@ -1335,7 +1335,7 @@
    "submitted": "2026-07-31",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Wingtip onsite",
+   "description": "Flights for the Halbrook onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1348,7 +1348,7 @@
    "submitted": "2026-07-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Wingtip onsite workshop",
+   "description": "Hotel, 1 nights, Halbrook onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1361,7 +1361,7 @@
    "submitted": "2026-11-11",
    "receipt": "Yes",
    "preapproval_ref": "PA-2447",
-   "description": "Conference ticket: Proseware summit",
+   "description": "Conference ticket: Pellingham summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1374,7 +1374,7 @@
    "submitted": "2026-09-19",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Tailspin summit",
+   "description": "Conference ticket: Corvale summit",
    "status": "Declined",
    "decline_note": "Missing pre-approval for this course."
   },
@@ -1387,7 +1387,7 @@
    "submitted": "2026-09-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Northwind customer summit",
+   "description": "Flight to the Orrindale customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1400,7 +1400,7 @@
    "submitted": "2026-07-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal",
+   "description": "Dinner with Brackenly to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1426,7 +1426,7 @@
    "submitted": "2026-07-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Contoso procurement team",
+   "description": "Lunch with the Quillmere procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1452,7 +1452,7 @@
    "submitted": "2026-07-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Litware procurement team",
+   "description": "Lunch with the Brackenly procurement team",
    "status": "Declined",
    "decline_note": "Submitted 68 days after the expense; the window is 60 days."
   },
@@ -1465,7 +1465,7 @@
    "submitted": "2026-10-23",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Conference ticket: Wingtip summit",
+   "description": "Conference ticket: Halbrook summit",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit. No PA reference on a training request this size."
   },
@@ -1478,7 +1478,7 @@
    "submitted": "2026-10-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Northwind to review the renewal",
+   "description": "Dinner with Orrindale to review the renewal",
    "status": "Declined",
    "decline_note": "Declined: $614.83 is above the $500 cap for client meals."
   },
@@ -1504,7 +1504,7 @@
    "submitted": "2026-07-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Contoso quarterly review, 3 nights",
+   "description": "Hotel for the Quillmere quarterly review, 3 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1543,7 +1543,7 @@
    "submitted": "2026-09-03",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Fabrikam office, business class",
+   "description": "Return flight to the Tamsworth office, business class",
    "status": "Declined",
    "decline_note": "Policy covers economy seats only."
   },
@@ -1556,7 +1556,7 @@
    "submitted": "2026-07-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Wingtip onsite workshop",
+   "description": "Hotel, 1 nights, Halbrook onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1582,7 +1582,7 @@
    "submitted": "2026-09-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Contoso onsite workshop",
+   "description": "Hotel, 4 nights, Quillmere onsite workshop",
    "status": "Declined",
    "decline_note": "Too high for lodging under current policy."
   },
@@ -1608,7 +1608,7 @@
    "submitted": "2026-07-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Tailspin customer summit",
+   "description": "Flight to the Corvale customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1647,7 +1647,7 @@
    "submitted": "2026-11-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Fabrikam procurement team",
+   "description": "Lunch with the Tamsworth procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1660,7 +1660,7 @@
    "submitted": "2026-09-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Tailspin procurement team",
+   "description": "Lunch with the Corvale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1673,7 +1673,7 @@
    "submitted": "2026-11-17",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Lunch with the Fabrikam procurement team",
+   "description": "Lunch with the Tamsworth procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1699,7 +1699,7 @@
    "submitted": "2026-08-29",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Lodging during Litware implementation week",
+   "description": "Lodging during Brackenly implementation week",
    "status": "Declined",
    "decline_note": "Receipt needed for anything over $25."
   },
@@ -1738,7 +1738,7 @@
    "submitted": "2026-10-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Wingtip to review the renewal",
+   "description": "Dinner with Halbrook to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1751,7 +1751,7 @@
    "submitted": "2026-09-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Tailspin implementation week",
+   "description": "Lodging during Corvale implementation week",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -1777,7 +1777,7 @@
    "submitted": "2026-09-29",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Proseware onsite workshop",
+   "description": "Hotel, 4 nights, Pellingham onsite workshop",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit."
   },
@@ -1816,7 +1816,7 @@
    "submitted": "2026-07-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Wingtip account kickoff",
+   "description": "Client dinner, Halbrook account kickoff",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -1842,7 +1842,7 @@
    "submitted": "2026-07-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Wingtip stakeholders",
+   "description": "Working dinner with Halbrook stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1855,7 +1855,7 @@
    "submitted": "2026-09-23",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Contoso implementation week",
+   "description": "Lodging during Quillmere implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1868,7 +1868,7 @@
    "submitted": "2026-10-22",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Wingtip summit",
+   "description": "Conference ticket: Halbrook summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1881,7 +1881,7 @@
    "submitted": "2026-07-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1907,7 +1907,7 @@
    "submitted": "2026-10-26",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Client dinner, Contoso account kickoff",
+   "description": "Client dinner, Quillmere account kickoff",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -1920,7 +1920,7 @@
    "submitted": "2026-11-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Wingtip procurement team",
+   "description": "Lunch with the Halbrook procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -1933,7 +1933,7 @@
    "submitted": "2026-08-30",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Northwind office",
+   "description": "Return flight to the Orrindale office",
    "status": "Declined",
    "decline_note": "Too high for airfare under current policy."
   },
@@ -1972,7 +1972,7 @@
    "submitted": "2026-10-08",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Tailspin office",
+   "description": "Return flight to the Corvale office",
    "status": "Declined",
    "decline_note": "Too high for airfare under current policy. Economy only under the travel policy."
   },
@@ -1985,7 +1985,7 @@
    "submitted": "2026-08-31",
    "receipt": "Yes",
    "preapproval_ref": "PA-5638",
-   "description": "Conference ticket: Fabrikam summit",
+   "description": "Conference ticket: Tamsworth summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2011,7 +2011,7 @@
    "submitted": "2026-11-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Litware summit",
+   "description": "Conference ticket: Brackenly summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2089,7 +2089,7 @@
    "submitted": "2026-08-14",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Working dinner with Tailspin stakeholders",
+   "description": "Working dinner with Corvale stakeholders",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -2154,7 +2154,7 @@
    "submitted": "2026-07-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2167,7 +2167,7 @@
    "submitted": "2026-10-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Fabrikam procurement team, including wine for the table",
+   "description": "Lunch with the Tamsworth procurement team, including wine for the table",
    "status": "Declined",
    "decline_note": "Too late: outside the 60-day submission window. Alcohol isn't reimbursable."
   },
@@ -2180,7 +2180,7 @@
    "submitted": "2026-09-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Litware implementation week",
+   "description": "Lodging during Brackenly implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2206,7 +2206,7 @@
    "submitted": "2026-09-22",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Tailspin onsite workshop",
+   "description": "Hotel, 4 nights, Corvale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2219,7 +2219,7 @@
    "submitted": "2026-07-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Fabrikam onsite, business class",
+   "description": "Flights for the Tamsworth onsite, business class",
    "status": "Declined",
    "decline_note": "Economy only under the travel policy."
   },
@@ -2258,7 +2258,7 @@
    "submitted": "2026-07-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Contoso office",
+   "description": "Return flight to the Quillmere office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2271,7 +2271,7 @@
    "submitted": "2026-08-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Fabrikam customer summit",
+   "description": "Flight to the Tamsworth customer summit",
    "status": "Declined",
    "decline_note": "Past the submission deadline."
   },
@@ -2297,7 +2297,7 @@
    "submitted": "2026-11-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Contoso onsite workshop",
+   "description": "Hotel, 1 nights, Quillmere onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2310,7 +2310,7 @@
    "submitted": "2026-10-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2323,7 +2323,7 @@
    "submitted": "2026-10-29",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Tailspin stakeholders",
+   "description": "Working dinner with Corvale stakeholders",
    "status": "Declined",
    "decline_note": "Alcohol isn't reimbursable."
   },
@@ -2349,7 +2349,7 @@
    "submitted": "2026-10-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -2362,7 +2362,7 @@
    "submitted": "2026-07-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2375,7 +2375,7 @@
    "submitted": "2026-07-19",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Litware onsite workshop",
+   "description": "Hotel, 1 nights, Brackenly onsite workshop",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit."
   },
@@ -2388,7 +2388,7 @@
    "submitted": "2026-11-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Northwind account kickoff",
+   "description": "Client dinner, Orrindale account kickoff",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -2401,7 +2401,7 @@
    "submitted": "2026-10-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Litware onsite workshop",
+   "description": "Hotel, 2 nights, Brackenly onsite workshop",
    "status": "Declined",
    "decline_note": "Outside policy."
   },
@@ -2440,7 +2440,7 @@
    "submitted": "2026-09-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Northwind onsite workshop",
+   "description": "Hotel, 2 nights, Orrindale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2518,7 +2518,7 @@
    "submitted": "2026-11-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Fabrikam office",
+   "description": "Return flight to the Tamsworth office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2570,7 +2570,7 @@
    "submitted": "2026-08-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Contoso quarterly review, 2 nights",
+   "description": "Hotel for the Quillmere quarterly review, 2 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2596,7 +2596,7 @@
    "submitted": "2026-08-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Fabrikam quarterly review, 1 nights",
+   "description": "Hotel for the Tamsworth quarterly review, 1 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2609,7 +2609,7 @@
    "submitted": "2026-09-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Northwind stakeholders",
+   "description": "Working dinner with Orrindale stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2635,7 +2635,7 @@
    "submitted": "2026-08-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Fabrikam customer summit",
+   "description": "Flight to the Tamsworth customer summit",
    "status": "Declined",
    "decline_note": "Upgraded fare isn't covered."
   },
@@ -2648,7 +2648,7 @@
    "submitted": "2026-09-22",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Litware implementation week",
+   "description": "Lodging during Brackenly implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2661,7 +2661,7 @@
    "submitted": "2026-10-08",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Proseware account kickoff",
+   "description": "Client dinner, Pellingham account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2700,7 +2700,7 @@
    "submitted": "2026-10-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Proseware summit",
+   "description": "Conference ticket: Pellingham summit",
    "status": "Declined",
    "decline_note": "Missing pre-approval for this course."
   },
@@ -2726,7 +2726,7 @@
    "submitted": "2026-09-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2765,7 +2765,7 @@
    "submitted": "2026-10-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Northwind customer summit",
+   "description": "Flight to the Orrindale customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2778,7 +2778,7 @@
    "submitted": "2026-09-30",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit."
   },
@@ -2817,7 +2817,7 @@
    "submitted": "2026-11-19",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Tailspin onsite",
+   "description": "Flights for the Corvale onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2856,7 +2856,7 @@
    "submitted": "2026-10-31",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Litware customer summit",
+   "description": "Flight to the Brackenly customer summit",
    "status": "Declined",
    "decline_note": "Policy covers economy seats only."
   },
@@ -2869,7 +2869,7 @@
    "submitted": "2026-09-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2882,7 +2882,7 @@
    "submitted": "2026-08-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Proseware account kickoff",
+   "description": "Client dinner, Pellingham account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2895,7 +2895,7 @@
    "submitted": "2026-09-17",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Northwind onsite workshop",
+   "description": "Hotel, 4 nights, Orrindale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -2986,7 +2986,7 @@
    "submitted": "2026-10-29",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Proseware office",
+   "description": "Return flight to the Pellingham office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3012,7 +3012,7 @@
    "submitted": "2026-08-19",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Proseware stakeholders",
+   "description": "Working dinner with Pellingham stakeholders",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -3038,7 +3038,7 @@
    "submitted": "2026-09-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Fabrikam quarterly review, 2 nights",
+   "description": "Hotel for the Tamsworth quarterly review, 2 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3051,7 +3051,7 @@
    "submitted": "2026-08-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal",
+   "description": "Dinner with Brackenly to review the renewal",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -3077,7 +3077,7 @@
    "submitted": "2026-11-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal, bar tab included",
+   "description": "Dinner with Pellingham to review the renewal, bar tab included",
    "status": "Declined",
    "decline_note": "Bar charges are outside policy."
   },
@@ -3129,7 +3129,7 @@
    "submitted": "2026-08-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Proseware office",
+   "description": "Return flight to the Pellingham office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3155,7 +3155,7 @@
    "submitted": "2026-08-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Wingtip onsite",
+   "description": "Flights for the Halbrook onsite",
    "status": "Declined",
    "decline_note": "Economy only under the travel policy."
   },
@@ -3194,7 +3194,7 @@
    "submitted": "2026-10-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Wingtip office",
+   "description": "Return flight to the Halbrook office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3207,7 +3207,7 @@
    "submitted": "2026-07-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Tailspin procurement team",
+   "description": "Lunch with the Corvale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3220,7 +3220,7 @@
    "submitted": "2026-07-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Northwind office",
+   "description": "Return flight to the Orrindale office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3233,7 +3233,7 @@
    "submitted": "2026-08-23",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Tailspin stakeholders",
+   "description": "Working dinner with Corvale stakeholders",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500."
   },
@@ -3259,7 +3259,7 @@
    "submitted": "2026-09-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Tailspin stakeholders",
+   "description": "Working dinner with Corvale stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3272,7 +3272,7 @@
    "submitted": "2026-08-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Northwind account kickoff",
+   "description": "Client dinner, Orrindale account kickoff",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -3311,7 +3311,7 @@
    "submitted": "2026-08-12",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Declined",
    "decline_note": "Receipt needed for anything over $25."
   },
@@ -3324,7 +3324,7 @@
    "submitted": "2026-08-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Wingtip to review the renewal",
+   "description": "Dinner with Halbrook to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3350,7 +3350,7 @@
    "submitted": "2026-07-25",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3363,7 +3363,7 @@
    "submitted": "2026-07-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Litware procurement team",
+   "description": "Lunch with the Brackenly procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3376,7 +3376,7 @@
    "submitted": "2026-08-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Wingtip quarterly review, 1 nights",
+   "description": "Hotel for the Halbrook quarterly review, 1 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3389,7 +3389,7 @@
    "submitted": "2026-09-19",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Northwind onsite workshop",
+   "description": "Hotel, 2 nights, Orrindale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3415,7 +3415,7 @@
    "submitted": "2026-09-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Wingtip quarterly review, 2 nights",
+   "description": "Hotel for the Halbrook quarterly review, 2 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3428,7 +3428,7 @@
    "submitted": "2026-11-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Wingtip account kickoff",
+   "description": "Client dinner, Halbrook account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3441,7 +3441,7 @@
    "submitted": "2026-09-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Tailspin account kickoff",
+   "description": "Client dinner, Corvale account kickoff",
    "status": "Declined",
    "decline_note": "Declined: $793.27 is above the $500 cap for client meals."
   },
@@ -3454,7 +3454,7 @@
    "submitted": "2026-08-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Contoso account kickoff, bar tab included",
+   "description": "Client dinner, Quillmere account kickoff, bar tab included",
    "status": "Declined",
    "decline_note": "Too late: outside the 60-day submission window. Bar charges are outside policy."
   },
@@ -3467,7 +3467,7 @@
    "submitted": "2026-09-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Litware onsite workshop",
+   "description": "Hotel, 4 nights, Brackenly onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3480,7 +3480,7 @@
    "submitted": "2026-11-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Proseware quarterly review, 2 nights",
+   "description": "Hotel for the Pellingham quarterly review, 2 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3545,7 +3545,7 @@
    "submitted": "2026-10-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Northwind account kickoff",
+   "description": "Client dinner, Orrindale account kickoff",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -3558,7 +3558,7 @@
    "submitted": "2026-07-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Contoso onsite",
+   "description": "Flights for the Quillmere onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3571,7 +3571,7 @@
    "submitted": "2026-09-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Litware stakeholders",
+   "description": "Working dinner with Brackenly stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3584,7 +3584,7 @@
    "submitted": "2026-11-08",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Litware procurement team, bar tab included",
+   "description": "Lunch with the Brackenly procurement team, bar tab included",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category. We can't cover the wine on this bill."
   },
@@ -3597,7 +3597,7 @@
    "submitted": "2026-11-23",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team, bar tab included",
+   "description": "Lunch with the Orrindale procurement team, bar tab included",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy. Alcohol isn't reimbursable."
   },
@@ -3610,7 +3610,7 @@
    "submitted": "2026-09-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Tailspin stakeholders",
+   "description": "Working dinner with Corvale stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3675,7 +3675,7 @@
    "submitted": "2026-10-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Tailspin procurement team",
+   "description": "Lunch with the Corvale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3688,7 +3688,7 @@
    "submitted": "2026-11-08",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Contoso office",
+   "description": "Return flight to the Quillmere office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3740,7 +3740,7 @@
    "submitted": "2026-10-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Wingtip quarterly review, 1 nights",
+   "description": "Hotel for the Halbrook quarterly review, 1 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3766,7 +3766,7 @@
    "submitted": "2026-08-23",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3792,7 +3792,7 @@
    "submitted": "2026-08-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Fabrikam onsite workshop",
+   "description": "Hotel, 4 nights, Tamsworth onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3818,7 +3818,7 @@
    "submitted": "2026-08-22",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Working dinner with Contoso stakeholders",
+   "description": "Working dinner with Quillmere stakeholders",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -3831,7 +3831,7 @@
    "submitted": "2026-07-30",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Wingtip account kickoff",
+   "description": "Client dinner, Halbrook account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3844,7 +3844,7 @@
    "submitted": "2026-10-12",
    "receipt": "Yes",
    "preapproval_ref": "PA-7124",
-   "description": "Conference ticket: Litware summit",
+   "description": "Conference ticket: Brackenly summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3870,7 +3870,7 @@
    "submitted": "2026-11-17",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Proseware onsite workshop",
+   "description": "Hotel, 2 nights, Pellingham onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -3922,7 +3922,7 @@
    "submitted": "2026-08-23",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Contoso procurement team, including wine for the table",
+   "description": "Lunch with the Quillmere procurement team, including wine for the table",
    "status": "Declined",
    "decline_note": "Bar charges are outside policy."
   },
@@ -3961,7 +3961,7 @@
    "submitted": "2026-07-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Contoso stakeholders, including wine for the table",
+   "description": "Working dinner with Quillmere stakeholders, including wine for the table",
    "status": "Declined",
    "decline_note": "Bar charges are outside policy."
   },
@@ -4026,7 +4026,7 @@
    "submitted": "2026-11-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Wingtip to review the renewal",
+   "description": "Dinner with Halbrook to review the renewal",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -4039,7 +4039,7 @@
    "submitted": "2026-09-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Litware onsite workshop",
+   "description": "Hotel, 2 nights, Brackenly onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4091,7 +4091,7 @@
    "submitted": "2026-11-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Contoso onsite",
+   "description": "Flights for the Quillmere onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4104,7 +4104,7 @@
    "submitted": "2026-10-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Contoso to review the renewal",
+   "description": "Dinner with Quillmere to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4117,7 +4117,7 @@
    "submitted": "2026-11-05",
    "receipt": "Yes",
    "preapproval_ref": "PA-6327",
-   "description": "Conference ticket: Fabrikam summit",
+   "description": "Conference ticket: Tamsworth summit",
    "status": "Declined",
    "decline_note": "Too high for training under current policy."
   },
@@ -4182,7 +4182,7 @@
    "submitted": "2026-10-19",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Northwind onsite",
+   "description": "Flights for the Orrindale onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4208,7 +4208,7 @@
    "submitted": "2026-09-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Northwind onsite workshop",
+   "description": "Hotel, 1 nights, Orrindale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4221,7 +4221,7 @@
    "submitted": "2026-08-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Litware quarterly review, 4 nights",
+   "description": "Hotel for the Brackenly quarterly review, 4 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4247,7 +4247,7 @@
    "submitted": "2026-08-22",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Fabrikam implementation week",
+   "description": "Lodging during Tamsworth implementation week",
    "status": "Declined",
    "decline_note": "Too high for lodging under current policy. Submitted 111 days after the expense; the window is 60 days."
   },
@@ -4260,7 +4260,7 @@
    "submitted": "2026-07-22",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4273,7 +4273,7 @@
    "submitted": "2026-11-03",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal",
+   "description": "Dinner with Brackenly to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4286,7 +4286,7 @@
    "submitted": "2026-08-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Litware onsite",
+   "description": "Flights for the Brackenly onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4299,7 +4299,7 @@
    "submitted": "2026-07-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Tailspin account kickoff",
+   "description": "Client dinner, Corvale account kickoff",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -4312,7 +4312,7 @@
    "submitted": "2026-11-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Fabrikam customer summit",
+   "description": "Flight to the Tamsworth customer summit",
    "status": "Declined",
    "decline_note": "Too high for airfare under current policy. Policy covers economy seats only."
   },
@@ -4338,7 +4338,7 @@
    "submitted": "2026-10-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Tailspin to review the renewal",
+   "description": "Dinner with Corvale to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4364,7 +4364,7 @@
    "submitted": "2026-07-30",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Proseware customer summit",
+   "description": "Flight to the Pellingham customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4390,7 +4390,7 @@
    "submitted": "2026-07-19",
    "receipt": "Yes",
    "preapproval_ref": "PA-9820",
-   "description": "Conference ticket: Wingtip summit",
+   "description": "Conference ticket: Halbrook summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4403,7 +4403,7 @@
    "submitted": "2026-10-19",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Wingtip quarterly review, 1 nights",
+   "description": "Hotel for the Halbrook quarterly review, 1 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4416,7 +4416,7 @@
    "submitted": "2026-11-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Fabrikam to review the renewal",
+   "description": "Dinner with Tamsworth to review the renewal",
    "status": "Declined",
    "decline_note": "Outside policy."
   },
@@ -4442,7 +4442,7 @@
    "submitted": "2026-08-30",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Litware quarterly review, 4 nights",
+   "description": "Hotel for the Brackenly quarterly review, 4 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4455,7 +4455,7 @@
    "submitted": "2026-10-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Northwind account kickoff",
+   "description": "Client dinner, Orrindale account kickoff",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -4494,7 +4494,7 @@
    "submitted": "2026-07-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Fabrikam onsite workshop",
+   "description": "Hotel, 2 nights, Tamsworth onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4507,7 +4507,7 @@
    "submitted": "2026-10-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Fabrikam onsite",
+   "description": "Flights for the Tamsworth onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4520,7 +4520,7 @@
    "submitted": "2026-10-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Wingtip to review the renewal",
+   "description": "Dinner with Halbrook to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4533,7 +4533,7 @@
    "submitted": "2026-08-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Tailspin office",
+   "description": "Return flight to the Corvale office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4559,7 +4559,7 @@
    "submitted": "2026-08-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Contoso account kickoff",
+   "description": "Client dinner, Quillmere account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4585,7 +4585,7 @@
    "submitted": "2026-11-25",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Proseware procurement team, bar tab included",
+   "description": "Lunch with the Pellingham procurement team, bar tab included",
    "status": "Declined",
    "decline_note": "We can't cover the wine on this bill."
   },
@@ -4611,7 +4611,7 @@
    "submitted": "2026-09-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Wingtip account kickoff",
+   "description": "Client dinner, Halbrook account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4650,7 +4650,7 @@
    "submitted": "2026-07-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Proseware customer summit",
+   "description": "Flight to the Pellingham customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4663,7 +4663,7 @@
    "submitted": "2026-07-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Proseware account kickoff",
+   "description": "Client dinner, Pellingham account kickoff",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -4676,7 +4676,7 @@
    "submitted": "2026-11-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Northwind summit",
+   "description": "Conference ticket: Orrindale summit",
    "status": "Declined",
    "decline_note": "No PA reference on a training request this size."
   },
@@ -4728,7 +4728,7 @@
    "submitted": "2026-10-08",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Proseware stakeholders",
+   "description": "Working dinner with Pellingham stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4741,7 +4741,7 @@
    "submitted": "2026-07-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Proseware stakeholders",
+   "description": "Working dinner with Pellingham stakeholders",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500. Too late: outside the 60-day submission window."
   },
@@ -4754,7 +4754,7 @@
    "submitted": "2026-07-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Tailspin quarterly review, 2 nights",
+   "description": "Hotel for the Corvale quarterly review, 2 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4780,7 +4780,7 @@
    "submitted": "2026-10-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -4793,7 +4793,7 @@
    "submitted": "2026-09-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4819,7 +4819,7 @@
    "submitted": "2026-10-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Northwind to review the renewal",
+   "description": "Dinner with Orrindale to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4832,7 +4832,7 @@
    "submitted": "2026-08-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Northwind onsite",
+   "description": "Flights for the Orrindale onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4845,7 +4845,7 @@
    "submitted": "2026-09-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4858,7 +4858,7 @@
    "submitted": "2026-08-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Litware customer summit",
+   "description": "Flight to the Brackenly customer summit",
    "status": "Declined",
    "decline_note": "Too high for airfare under current policy."
   },
@@ -4871,7 +4871,7 @@
    "submitted": "2026-09-17",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4910,7 +4910,7 @@
    "submitted": "2026-08-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Tailspin onsite",
+   "description": "Flights for the Corvale onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4923,7 +4923,7 @@
    "submitted": "2026-11-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Wingtip account kickoff",
+   "description": "Client dinner, Halbrook account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4936,7 +4936,7 @@
    "submitted": "2026-11-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Wingtip customer summit",
+   "description": "Flight to the Halbrook customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -4962,7 +4962,7 @@
    "submitted": "2026-08-02",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Hotel for the Contoso quarterly review, 2 nights",
+   "description": "Hotel for the Quillmere quarterly review, 2 nights",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category. No receipt attached."
   },
@@ -5014,7 +5014,7 @@
    "submitted": "2026-09-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -5027,7 +5027,7 @@
    "submitted": "2026-07-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Litware quarterly review, 3 nights",
+   "description": "Hotel for the Brackenly quarterly review, 3 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5040,7 +5040,7 @@
    "submitted": "2026-11-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 3 nights, Northwind onsite workshop",
+   "description": "Hotel, 3 nights, Orrindale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5053,7 +5053,7 @@
    "submitted": "2026-10-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Tailspin quarterly review, 4 nights",
+   "description": "Hotel for the Corvale quarterly review, 4 nights",
    "status": "Declined",
    "decline_note": "Over the lodging limit of $1200."
   },
@@ -5079,7 +5079,7 @@
    "submitted": "2026-10-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Fabrikam quarterly review, 4 nights",
+   "description": "Hotel for the Tamsworth quarterly review, 4 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5092,7 +5092,7 @@
    "submitted": "2026-07-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Wingtip stakeholders",
+   "description": "Working dinner with Halbrook stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5105,7 +5105,7 @@
    "submitted": "2026-11-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Litware stakeholders",
+   "description": "Working dinner with Brackenly stakeholders",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy. Alcohol isn't reimbursable."
   },
@@ -5118,7 +5118,7 @@
    "submitted": "2026-07-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Northwind quarterly review, 4 nights",
+   "description": "Hotel for the Orrindale quarterly review, 4 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5131,7 +5131,7 @@
    "submitted": "2026-10-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Proseware implementation week",
+   "description": "Lodging during Pellingham implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5144,7 +5144,7 @@
    "submitted": "2026-09-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Fabrikam to review the renewal",
+   "description": "Dinner with Tamsworth to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5157,7 +5157,7 @@
    "submitted": "2026-07-14",
    "receipt": "Yes",
    "preapproval_ref": "PA-3776",
-   "description": "Conference ticket: Northwind summit",
+   "description": "Conference ticket: Orrindale summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5170,7 +5170,7 @@
    "submitted": "2026-11-17",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Contoso procurement team, bar tab included",
+   "description": "Lunch with the Quillmere procurement team, bar tab included",
    "status": "Declined",
    "decline_note": "Alcohol isn't reimbursable."
   },
@@ -5183,7 +5183,7 @@
    "submitted": "2026-10-01",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Conference ticket: Contoso summit",
+   "description": "Conference ticket: Quillmere summit",
    "status": "Declined",
    "decline_note": "Receipt needed for anything over $25."
   },
@@ -5196,7 +5196,7 @@
    "submitted": "2026-10-12",
    "receipt": "Yes",
    "preapproval_ref": "PA-8270",
-   "description": "Conference ticket: Contoso summit",
+   "description": "Conference ticket: Quillmere summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5222,7 +5222,7 @@
    "submitted": "2026-11-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Contoso procurement team",
+   "description": "Lunch with the Quillmere procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5248,7 +5248,7 @@
    "submitted": "2026-11-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Proseware office",
+   "description": "Return flight to the Pellingham office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5261,7 +5261,7 @@
    "submitted": "2026-08-13",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Fabrikam onsite workshop",
+   "description": "Hotel, 1 nights, Tamsworth onsite workshop",
    "status": "Declined",
    "decline_note": "Past the submission deadline."
   },
@@ -5287,7 +5287,7 @@
    "submitted": "2026-07-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Northwind onsite workshop",
+   "description": "Hotel, 1 nights, Orrindale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5313,7 +5313,7 @@
    "submitted": "2026-09-30",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Tailspin office",
+   "description": "Return flight to the Corvale office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5352,7 +5352,7 @@
    "submitted": "2026-09-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Tailspin account kickoff",
+   "description": "Client dinner, Corvale account kickoff",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500. Submitted 68 days after the expense; the window is 60 days."
   },
@@ -5378,7 +5378,7 @@
    "submitted": "2026-10-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 3 nights, Tailspin onsite workshop",
+   "description": "Hotel, 3 nights, Corvale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5404,7 +5404,7 @@
    "submitted": "2026-11-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Proseware stakeholders",
+   "description": "Working dinner with Pellingham stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5430,7 +5430,7 @@
    "submitted": "2026-07-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Fabrikam stakeholders",
+   "description": "Working dinner with Tamsworth stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5456,7 +5456,7 @@
    "submitted": "2026-08-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Proseware onsite, business class",
+   "description": "Flights for the Pellingham onsite, business class",
    "status": "Declined",
    "decline_note": "Economy only under the travel policy."
   },
@@ -5469,7 +5469,7 @@
    "submitted": "2026-10-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Fabrikam to review the renewal",
+   "description": "Dinner with Tamsworth to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5482,7 +5482,7 @@
    "submitted": "2026-10-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Fabrikam to review the renewal, including wine for the table",
+   "description": "Dinner with Tamsworth to review the renewal, including wine for the table",
    "status": "Declined",
    "decline_note": "Alcohol isn't reimbursable."
   },
@@ -5495,7 +5495,7 @@
    "submitted": "2026-11-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Tailspin stakeholders",
+   "description": "Working dinner with Corvale stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5508,7 +5508,7 @@
    "submitted": "2026-11-23",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -5547,7 +5547,7 @@
    "submitted": "2026-08-03",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Wingtip stakeholders",
+   "description": "Working dinner with Halbrook stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5612,7 +5612,7 @@
    "submitted": "2026-08-17",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Dinner with Northwind to review the renewal, including wine for the table",
+   "description": "Dinner with Orrindale to review the renewal, including wine for the table",
    "status": "Declined",
    "decline_note": "Declined: $575.57 is above the $500 cap for client meals. Please attach the receipt and resubmit. Alcohol isn't reimbursable."
   },
@@ -5638,7 +5638,7 @@
    "submitted": "2026-07-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5677,7 +5677,7 @@
    "submitted": "2026-07-03",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team, including wine for the table",
+   "description": "Lunch with the Orrindale procurement team, including wine for the table",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category. Alcohol isn't reimbursable."
   },
@@ -5703,7 +5703,7 @@
    "submitted": "2026-08-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Contoso stakeholders",
+   "description": "Working dinner with Quillmere stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5742,7 +5742,7 @@
    "submitted": "2026-09-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Proseware onsite workshop",
+   "description": "Hotel, 1 nights, Pellingham onsite workshop",
    "status": "Declined",
    "decline_note": "Too late: outside the 60-day submission window."
   },
@@ -5755,7 +5755,7 @@
    "submitted": "2026-10-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Contoso account kickoff",
+   "description": "Client dinner, Quillmere account kickoff",
    "status": "Declined",
    "decline_note": "Submitted 63 days after the expense; the window is 60 days."
   },
@@ -5820,7 +5820,7 @@
    "submitted": "2026-09-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Contoso office",
+   "description": "Return flight to the Quillmere office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5833,7 +5833,7 @@
    "submitted": "2026-10-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Fabrikam stakeholders",
+   "description": "Working dinner with Tamsworth stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5846,7 +5846,7 @@
    "submitted": "2026-09-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Wingtip account kickoff",
+   "description": "Client dinner, Halbrook account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5872,7 +5872,7 @@
    "submitted": "2026-08-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Tailspin procurement team",
+   "description": "Lunch with the Corvale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5885,7 +5885,7 @@
    "submitted": "2026-11-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Tailspin quarterly review, 1 nights",
+   "description": "Hotel for the Corvale quarterly review, 1 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5911,7 +5911,7 @@
    "submitted": "2026-10-31",
    "receipt": "Yes",
    "preapproval_ref": "PA-9916",
-   "description": "Conference ticket: Proseware summit",
+   "description": "Conference ticket: Pellingham summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -5963,7 +5963,7 @@
    "submitted": "2026-10-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Litware summit",
+   "description": "Conference ticket: Brackenly summit",
    "status": "Declined",
    "decline_note": "Missing pre-approval for this course."
   },
@@ -6015,7 +6015,7 @@
    "submitted": "2026-11-23",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Contoso account kickoff, bar tab included",
+   "description": "Client dinner, Quillmere account kickoff, bar tab included",
    "status": "Declined",
    "decline_note": "We can't cover the wine on this bill."
   },
@@ -6067,7 +6067,7 @@
    "submitted": "2026-09-04",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Lunch with the Contoso procurement team",
+   "description": "Lunch with the Quillmere procurement team",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit."
   },
@@ -6080,7 +6080,7 @@
    "submitted": "2026-10-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Northwind onsite workshop",
+   "description": "Hotel, 4 nights, Orrindale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6106,7 +6106,7 @@
    "submitted": "2026-09-08",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Lodging during Tailspin implementation week",
+   "description": "Lodging during Corvale implementation week",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit. Submitted 90 days after the expense; the window is 60 days."
   },
@@ -6119,7 +6119,7 @@
    "submitted": "2026-07-29",
    "receipt": "Yes",
    "preapproval_ref": "PA-3803",
-   "description": "Conference ticket: Wingtip summit",
+   "description": "Conference ticket: Halbrook summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6184,7 +6184,7 @@
    "submitted": "2026-07-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Tailspin procurement team",
+   "description": "Lunch with the Corvale procurement team",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -6210,7 +6210,7 @@
    "submitted": "2026-08-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Fabrikam stakeholders",
+   "description": "Working dinner with Tamsworth stakeholders",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -6223,7 +6223,7 @@
    "submitted": "2026-09-05",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Client dinner, Litware account kickoff",
+   "description": "Client dinner, Brackenly account kickoff",
    "status": "Declined",
    "decline_note": "Receipt needed for anything over $25."
   },
@@ -6249,7 +6249,7 @@
    "submitted": "2026-08-23",
    "receipt": "Yes",
    "preapproval_ref": "PA-8222",
-   "description": "Conference ticket: Fabrikam summit",
+   "description": "Conference ticket: Tamsworth summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6288,7 +6288,7 @@
    "submitted": "2026-08-31",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Proseware onsite",
+   "description": "Flights for the Pellingham onsite",
    "status": "Declined",
    "decline_note": "Declined: $961.39 is above the $900 cap for airfare."
   },
@@ -6301,7 +6301,7 @@
    "submitted": "2026-08-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6314,7 +6314,7 @@
    "submitted": "2026-08-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Tailspin account kickoff",
+   "description": "Client dinner, Corvale account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6353,7 +6353,7 @@
    "submitted": "2026-07-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Contoso procurement team, including wine for the table",
+   "description": "Lunch with the Quillmere procurement team, including wine for the table",
    "status": "Declined",
    "decline_note": "Alcohol isn't reimbursable."
   },
@@ -6379,7 +6379,7 @@
    "submitted": "2026-11-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Wingtip summit",
+   "description": "Conference ticket: Halbrook summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6418,7 +6418,7 @@
    "submitted": "2026-08-09",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Return flight to the Tailspin office",
+   "description": "Return flight to the Corvale office",
    "status": "Declined",
    "decline_note": "Receipt needed for anything over $25."
   },
@@ -6431,7 +6431,7 @@
    "submitted": "2026-11-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Contoso account kickoff",
+   "description": "Client dinner, Quillmere account kickoff",
    "status": "Declined",
    "decline_note": "Declined: $692.51 is above the $500 cap for client meals. Alcohol isn't reimbursable."
   },
@@ -6457,7 +6457,7 @@
    "submitted": "2026-07-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Northwind to review the renewal",
+   "description": "Dinner with Orrindale to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6470,7 +6470,7 @@
    "submitted": "2026-10-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Tailspin onsite workshop",
+   "description": "Hotel, 2 nights, Corvale onsite workshop",
    "status": "Declined",
    "decline_note": "Over the lodging limit of $1200."
   },
@@ -6483,7 +6483,7 @@
    "submitted": "2026-10-22",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Northwind stakeholders",
+   "description": "Working dinner with Orrindale stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6509,7 +6509,7 @@
    "submitted": "2026-09-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal",
+   "description": "Dinner with Brackenly to review the renewal",
    "status": "Declined",
    "decline_note": "Declined: $609.41 is above the $500 cap for client meals. Submitted 116 days after the expense; the window is 60 days."
   },
@@ -6535,7 +6535,7 @@
    "submitted": "2026-10-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Contoso customer summit",
+   "description": "Flight to the Quillmere customer summit",
    "status": "Declined",
    "decline_note": "Declined: $1302.34 is above the $900 cap for airfare."
   },
@@ -6548,7 +6548,7 @@
    "submitted": "2026-09-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Tailspin summit",
+   "description": "Conference ticket: Corvale summit",
    "status": "Declined",
    "decline_note": "No PA reference on a training request this size."
   },
@@ -6587,7 +6587,7 @@
    "submitted": "2026-08-12",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Northwind onsite workshop",
+   "description": "Hotel, 1 nights, Orrindale onsite workshop",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -6613,7 +6613,7 @@
    "submitted": "2026-08-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Proseware office",
+   "description": "Return flight to the Pellingham office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6639,7 +6639,7 @@
    "submitted": "2026-08-08",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Return flight to the Northwind office",
+   "description": "Return flight to the Orrindale office",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit."
   },
@@ -6652,7 +6652,7 @@
    "submitted": "2026-10-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Contoso to review the renewal, including wine for the table",
+   "description": "Dinner with Quillmere to review the renewal, including wine for the table",
    "status": "Declined",
    "decline_note": "Alcohol isn't reimbursable."
   },
@@ -6665,7 +6665,7 @@
    "submitted": "2026-10-31",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Proseware stakeholders, bar tab included",
+   "description": "Working dinner with Pellingham stakeholders, bar tab included",
    "status": "Declined",
    "decline_note": "We can't cover the wine on this bill."
   },
@@ -6678,7 +6678,7 @@
    "submitted": "2026-09-14",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Client dinner, Northwind account kickoff",
+   "description": "Client dinner, Orrindale account kickoff",
    "status": "Declined",
    "decline_note": "Receipt needed for anything over $25."
   },
@@ -6704,7 +6704,7 @@
    "submitted": "2026-09-22",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6717,7 +6717,7 @@
    "submitted": "2026-09-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Tailspin summit",
+   "description": "Conference ticket: Corvale summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6730,7 +6730,7 @@
    "submitted": "2026-07-22",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Tailspin stakeholders",
+   "description": "Working dinner with Corvale stakeholders",
    "status": "Declined",
    "decline_note": "Submitted 67 days after the expense; the window is 60 days."
   },
@@ -6743,7 +6743,7 @@
    "submitted": "2026-11-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6756,7 +6756,7 @@
    "submitted": "2026-10-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Wingtip quarterly review, 3 nights",
+   "description": "Hotel for the Halbrook quarterly review, 3 nights",
    "status": "Declined",
    "decline_note": "Over the lodging limit of $1200."
   },
@@ -6782,7 +6782,7 @@
    "submitted": "2026-11-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Contoso stakeholders",
+   "description": "Working dinner with Quillmere stakeholders",
    "status": "Declined",
    "decline_note": "Declined: $1037.19 is above the $500 cap for client meals."
   },
@@ -6821,7 +6821,7 @@
    "submitted": "2026-07-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 3 nights, Tailspin onsite workshop",
+   "description": "Hotel, 3 nights, Corvale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6834,7 +6834,7 @@
    "submitted": "2026-09-25",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6847,7 +6847,7 @@
    "submitted": "2026-10-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Proseware account kickoff",
+   "description": "Client dinner, Pellingham account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6860,7 +6860,7 @@
    "submitted": "2026-08-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Tailspin onsite workshop",
+   "description": "Hotel, 1 nights, Corvale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6873,7 +6873,7 @@
    "submitted": "2026-07-30",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Northwind office",
+   "description": "Return flight to the Orrindale office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6886,7 +6886,7 @@
    "submitted": "2026-07-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Wingtip to review the renewal",
+   "description": "Dinner with Halbrook to review the renewal",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -6925,7 +6925,7 @@
    "submitted": "2026-08-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Tailspin stakeholders",
+   "description": "Working dinner with Corvale stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6964,7 +6964,7 @@
    "submitted": "2026-10-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Contoso quarterly review, 1 nights",
+   "description": "Hotel for the Quillmere quarterly review, 1 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6977,7 +6977,7 @@
    "submitted": "2026-07-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Wingtip to review the renewal",
+   "description": "Dinner with Halbrook to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -6990,7 +6990,7 @@
    "submitted": "2026-10-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Northwind office",
+   "description": "Return flight to the Orrindale office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7029,7 +7029,7 @@
    "submitted": "2026-07-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Northwind customer summit",
+   "description": "Flight to the Orrindale customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7055,7 +7055,7 @@
    "submitted": "2026-07-03",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -7120,7 +7120,7 @@
    "submitted": "2026-08-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Fabrikam to review the renewal",
+   "description": "Dinner with Tamsworth to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7133,7 +7133,7 @@
    "submitted": "2026-10-08",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Wingtip quarterly review, 2 nights",
+   "description": "Hotel for the Halbrook quarterly review, 2 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7146,7 +7146,7 @@
    "submitted": "2026-10-25",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Contoso account kickoff",
+   "description": "Client dinner, Quillmere account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7185,7 +7185,7 @@
    "submitted": "2026-11-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Fabrikam to review the renewal",
+   "description": "Dinner with Tamsworth to review the renewal",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -7198,7 +7198,7 @@
    "submitted": "2026-08-17",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Tailspin implementation week",
+   "description": "Lodging during Corvale implementation week",
    "status": "Declined",
    "decline_note": "Too high for lodging under current policy."
   },
@@ -7211,7 +7211,7 @@
    "submitted": "2026-07-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Northwind summit",
+   "description": "Conference ticket: Orrindale summit",
    "status": "Declined",
    "decline_note": "Missing pre-approval for this course."
   },
@@ -7250,7 +7250,7 @@
    "submitted": "2026-10-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Wingtip account kickoff",
+   "description": "Client dinner, Halbrook account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7276,7 +7276,7 @@
    "submitted": "2026-07-03",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Wingtip stakeholders",
+   "description": "Working dinner with Halbrook stakeholders",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500."
   },
@@ -7289,7 +7289,7 @@
    "submitted": "2026-10-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Fabrikam procurement team",
+   "description": "Lunch with the Tamsworth procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7302,7 +7302,7 @@
    "submitted": "2026-11-03",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Proseware procurement team",
+   "description": "Lunch with the Pellingham procurement team",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -7393,7 +7393,7 @@
    "submitted": "2026-11-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Litware procurement team",
+   "description": "Lunch with the Brackenly procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7419,7 +7419,7 @@
    "submitted": "2026-09-30",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Tailspin office",
+   "description": "Return flight to the Corvale office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7445,7 +7445,7 @@
    "submitted": "2026-07-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Litware office",
+   "description": "Return flight to the Brackenly office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7458,7 +7458,7 @@
    "submitted": "2026-10-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff, including wine for the table",
+   "description": "Client dinner, Tamsworth account kickoff, including wine for the table",
    "status": "Declined",
    "decline_note": "We can't cover the wine on this bill."
   },
@@ -7471,7 +7471,7 @@
    "submitted": "2026-07-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Fabrikam onsite workshop",
+   "description": "Hotel, 2 nights, Tamsworth onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7510,7 +7510,7 @@
    "submitted": "2026-10-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Proseware stakeholders, bar tab included",
+   "description": "Working dinner with Pellingham stakeholders, bar tab included",
    "status": "Declined",
    "decline_note": "We can't cover the wine on this bill."
   },
@@ -7523,7 +7523,7 @@
    "submitted": "2026-07-13",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Hotel for the Northwind quarterly review, 1 nights",
+   "description": "Hotel for the Orrindale quarterly review, 1 nights",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -7549,7 +7549,7 @@
    "submitted": "2026-09-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Wingtip customer summit, upgraded seat",
+   "description": "Flight to the Halbrook customer summit, upgraded seat",
    "status": "Declined",
    "decline_note": "Policy covers economy seats only."
   },
@@ -7562,7 +7562,7 @@
    "submitted": "2026-07-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Wingtip procurement team",
+   "description": "Lunch with the Halbrook procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7575,7 +7575,7 @@
    "submitted": "2026-08-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Proseware onsite, business class",
+   "description": "Flights for the Pellingham onsite, business class",
    "status": "Declined",
    "decline_note": "Upgraded fare isn't covered."
   },
@@ -7588,7 +7588,7 @@
    "submitted": "2026-07-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Contoso implementation week",
+   "description": "Lodging during Quillmere implementation week",
    "status": "Declined",
    "decline_note": "Too late: outside the 60-day submission window."
   },
@@ -7601,7 +7601,7 @@
    "submitted": "2026-07-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Northwind to review the renewal",
+   "description": "Dinner with Orrindale to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7627,7 +7627,7 @@
    "submitted": "2026-09-25",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Lodging during Litware implementation week",
+   "description": "Lodging during Brackenly implementation week",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -7640,7 +7640,7 @@
    "submitted": "2026-08-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Northwind office",
+   "description": "Return flight to the Orrindale office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7666,7 +7666,7 @@
    "submitted": "2026-11-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 3 nights, Fabrikam onsite workshop",
+   "description": "Hotel, 3 nights, Tamsworth onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7692,7 +7692,7 @@
    "submitted": "2026-08-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Wingtip to review the renewal",
+   "description": "Dinner with Halbrook to review the renewal",
    "status": "Declined",
    "decline_note": "Alcohol isn't reimbursable."
   },
@@ -7718,7 +7718,7 @@
    "submitted": "2026-11-03",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Working dinner with Contoso stakeholders",
+   "description": "Working dinner with Quillmere stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7731,7 +7731,7 @@
    "submitted": "2026-10-25",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7757,7 +7757,7 @@
    "submitted": "2026-11-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Tailspin implementation week",
+   "description": "Lodging during Corvale implementation week",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -7770,7 +7770,7 @@
    "submitted": "2026-10-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Proseware stakeholders",
+   "description": "Working dinner with Pellingham stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7809,7 +7809,7 @@
    "submitted": "2026-07-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Wingtip stakeholders",
+   "description": "Working dinner with Halbrook stakeholders",
    "status": "Declined",
    "decline_note": "Submitted 66 days after the expense; the window is 60 days."
   },
@@ -7822,7 +7822,7 @@
    "submitted": "2026-09-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Contoso onsite workshop",
+   "description": "Hotel, 1 nights, Quillmere onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7835,7 +7835,7 @@
    "submitted": "2026-08-25",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Contoso onsite workshop",
+   "description": "Hotel, 1 nights, Quillmere onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7848,7 +7848,7 @@
    "submitted": "2026-07-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Proseware summit",
+   "description": "Conference ticket: Pellingham summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7861,7 +7861,7 @@
    "submitted": "2026-07-29",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Litware stakeholders, including wine for the table",
+   "description": "Working dinner with Brackenly stakeholders, including wine for the table",
    "status": "Declined",
    "decline_note": "Bar charges are outside policy."
   },
@@ -7874,7 +7874,7 @@
    "submitted": "2026-08-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Tailspin to review the renewal",
+   "description": "Dinner with Corvale to review the renewal",
    "status": "Declined",
    "decline_note": "Declined: $545.17 is above the $500 cap for client meals."
   },
@@ -7887,7 +7887,7 @@
    "submitted": "2026-07-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Litware procurement team",
+   "description": "Lunch with the Brackenly procurement team",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -7900,7 +7900,7 @@
    "submitted": "2026-10-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Fabrikam onsite workshop",
+   "description": "Hotel, 4 nights, Tamsworth onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -7939,7 +7939,7 @@
    "submitted": "2026-11-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Contoso to review the renewal",
+   "description": "Dinner with Quillmere to review the renewal",
    "status": "Declined",
    "decline_note": "Declined: $978.89 is above the $500 cap for client meals."
   },
@@ -7991,7 +7991,7 @@
    "submitted": "2026-10-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Contoso onsite workshop",
+   "description": "Hotel, 2 nights, Quillmere onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8004,7 +8004,7 @@
    "submitted": "2026-11-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Wingtip stakeholders",
+   "description": "Working dinner with Halbrook stakeholders",
    "status": "Declined",
    "decline_note": "Bar charges are outside policy."
   },
@@ -8017,7 +8017,7 @@
    "submitted": "2026-09-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Proseware stakeholders",
+   "description": "Working dinner with Pellingham stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8030,7 +8030,7 @@
    "submitted": "2026-10-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Proseware stakeholders",
+   "description": "Working dinner with Pellingham stakeholders",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -8043,7 +8043,7 @@
    "submitted": "2026-07-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Fabrikam stakeholders, bar tab included",
+   "description": "Working dinner with Tamsworth stakeholders, bar tab included",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8056,7 +8056,7 @@
    "submitted": "2026-10-30",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Fabrikam customer summit, upgraded seat",
+   "description": "Flight to the Tamsworth customer summit, upgraded seat",
    "status": "Declined",
    "decline_note": "Over the airfare limit of $900. Policy covers economy seats only."
   },
@@ -8082,7 +8082,7 @@
    "submitted": "2026-10-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Proseware onsite",
+   "description": "Flights for the Pellingham onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8134,7 +8134,7 @@
    "submitted": "2026-09-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Northwind to review the renewal",
+   "description": "Dinner with Orrindale to review the renewal",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500."
   },
@@ -8147,7 +8147,7 @@
    "submitted": "2026-07-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8160,7 +8160,7 @@
    "submitted": "2026-08-23",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Northwind onsite workshop",
+   "description": "Hotel, 2 nights, Orrindale onsite workshop",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -8186,7 +8186,7 @@
    "submitted": "2026-07-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Contoso customer summit, business class",
+   "description": "Flight to the Quillmere customer summit, business class",
    "status": "Declined",
    "decline_note": "Economy only under the travel policy."
   },
@@ -8199,7 +8199,7 @@
    "submitted": "2026-07-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Fabrikam customer summit",
+   "description": "Flight to the Tamsworth customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8251,7 +8251,7 @@
    "submitted": "2026-08-11",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Hotel, 3 nights, Contoso onsite workshop",
+   "description": "Hotel, 3 nights, Quillmere onsite workshop",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit."
   },
@@ -8303,7 +8303,7 @@
    "submitted": "2026-08-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Tailspin stakeholders, including wine for the table",
+   "description": "Working dinner with Corvale stakeholders, including wine for the table",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8355,7 +8355,7 @@
    "submitted": "2026-10-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Northwind to review the renewal",
+   "description": "Dinner with Orrindale to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8394,7 +8394,7 @@
    "submitted": "2026-07-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8407,7 +8407,7 @@
    "submitted": "2026-11-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Northwind account kickoff",
+   "description": "Client dinner, Orrindale account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8485,7 +8485,7 @@
    "submitted": "2026-11-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Proseware office",
+   "description": "Return flight to the Pellingham office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8498,7 +8498,7 @@
    "submitted": "2026-11-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Litware stakeholders",
+   "description": "Working dinner with Brackenly stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8511,7 +8511,7 @@
    "submitted": "2026-08-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Litware stakeholders",
+   "description": "Working dinner with Brackenly stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8524,7 +8524,7 @@
    "submitted": "2026-07-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Northwind onsite workshop",
+   "description": "Hotel, 4 nights, Orrindale onsite workshop",
    "status": "Declined",
    "decline_note": "Submitted 63 days after the expense; the window is 60 days."
   },
@@ -8537,7 +8537,7 @@
    "submitted": "2026-08-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 3 nights, Northwind onsite workshop",
+   "description": "Hotel, 3 nights, Orrindale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8550,7 +8550,7 @@
    "submitted": "2026-11-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Wingtip summit",
+   "description": "Conference ticket: Halbrook summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8576,7 +8576,7 @@
    "submitted": "2026-10-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Litware onsite",
+   "description": "Flights for the Brackenly onsite",
    "status": "Declined",
    "decline_note": "Economy only under the travel policy."
   },
@@ -8589,7 +8589,7 @@
    "submitted": "2026-09-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8602,7 +8602,7 @@
    "submitted": "2026-10-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Northwind to review the renewal",
+   "description": "Dinner with Orrindale to review the renewal",
    "status": "Declined",
    "decline_note": "Alcohol isn't reimbursable."
   },
@@ -8615,7 +8615,7 @@
    "submitted": "2026-07-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Contoso quarterly review, 1 nights",
+   "description": "Hotel for the Quillmere quarterly review, 1 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8628,7 +8628,7 @@
    "submitted": "2026-08-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Northwind onsite",
+   "description": "Flights for the Orrindale onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8654,7 +8654,7 @@
    "submitted": "2026-07-19",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Proseware procurement team",
+   "description": "Lunch with the Pellingham procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8680,7 +8680,7 @@
    "submitted": "2026-11-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Proseware office",
+   "description": "Return flight to the Pellingham office",
    "status": "Declined",
    "decline_note": "Over the airfare limit of $900."
   },
@@ -8745,7 +8745,7 @@
    "submitted": "2026-11-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Contoso stakeholders",
+   "description": "Working dinner with Quillmere stakeholders",
    "status": "Declined",
    "decline_note": "Declined: $606.33 is above the $500 cap for client meals."
   },
@@ -8758,7 +8758,7 @@
    "submitted": "2026-07-30",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Wingtip customer summit",
+   "description": "Flight to the Halbrook customer summit",
    "status": "Declined",
    "decline_note": "Policy covers economy seats only."
   },
@@ -8771,7 +8771,7 @@
    "submitted": "2026-11-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Tailspin procurement team",
+   "description": "Lunch with the Corvale procurement team",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -8784,7 +8784,7 @@
    "submitted": "2026-07-08",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -8797,7 +8797,7 @@
    "submitted": "2026-10-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Contoso customer summit, business class",
+   "description": "Flight to the Quillmere customer summit, business class",
    "status": "Declined",
    "decline_note": "Policy covers economy seats only."
   },
@@ -8823,7 +8823,7 @@
    "submitted": "2026-07-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Contoso customer summit",
+   "description": "Flight to the Quillmere customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8862,7 +8862,7 @@
    "submitted": "2026-11-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Tailspin stakeholders",
+   "description": "Working dinner with Corvale stakeholders",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500."
   },
@@ -8875,7 +8875,7 @@
    "submitted": "2026-09-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Tailspin to review the renewal",
+   "description": "Dinner with Corvale to review the renewal",
    "status": "Declined",
    "decline_note": "Too late: outside the 60-day submission window."
   },
@@ -8888,7 +8888,7 @@
    "submitted": "2026-07-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Northwind stakeholders",
+   "description": "Working dinner with Orrindale stakeholders",
    "status": "Declined",
    "decline_note": "Declined: $584.41 is above the $500 cap for client meals. We can't cover the wine on this bill."
   },
@@ -8927,7 +8927,7 @@
    "submitted": "2026-11-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Litware office",
+   "description": "Return flight to the Brackenly office",
    "status": "Declined",
    "decline_note": "Submitted 68 days after the expense; the window is 60 days."
   },
@@ -8966,7 +8966,7 @@
    "submitted": "2026-08-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Litware implementation week",
+   "description": "Lodging during Brackenly implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -8992,7 +8992,7 @@
    "submitted": "2026-08-22",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Tailspin account kickoff",
+   "description": "Client dinner, Corvale account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9044,7 +9044,7 @@
    "submitted": "2026-11-12",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Return flight to the Tailspin office",
+   "description": "Return flight to the Corvale office",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit."
   },
@@ -9070,7 +9070,7 @@
    "submitted": "2026-10-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Tailspin stakeholders",
+   "description": "Working dinner with Corvale stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9096,7 +9096,7 @@
    "submitted": "2026-09-17",
    "receipt": "Yes",
    "preapproval_ref": "PA-5059",
-   "description": "Conference ticket: Litware summit",
+   "description": "Conference ticket: Brackenly summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9122,7 +9122,7 @@
    "submitted": "2026-08-17",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Wingtip stakeholders",
+   "description": "Working dinner with Halbrook stakeholders",
    "status": "Declined",
    "decline_note": "Too late: outside the 60-day submission window."
   },
@@ -9135,7 +9135,7 @@
    "submitted": "2026-07-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Fabrikam to review the renewal",
+   "description": "Dinner with Tamsworth to review the renewal",
    "status": "Declined",
    "decline_note": "Past the submission deadline."
   },
@@ -9148,7 +9148,7 @@
    "submitted": "2026-11-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Tailspin implementation week",
+   "description": "Lodging during Corvale implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9200,7 +9200,7 @@
    "submitted": "2026-10-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9226,7 +9226,7 @@
    "submitted": "2026-10-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Contoso account kickoff",
+   "description": "Client dinner, Quillmere account kickoff",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500."
   },
@@ -9278,7 +9278,7 @@
    "submitted": "2026-10-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9291,7 +9291,7 @@
    "submitted": "2026-08-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Northwind account kickoff",
+   "description": "Client dinner, Orrindale account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9304,7 +9304,7 @@
    "submitted": "2026-08-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Fabrikam quarterly review, 2 nights",
+   "description": "Hotel for the Tamsworth quarterly review, 2 nights",
    "status": "Declined",
    "decline_note": "Too high for lodging under current policy."
   },
@@ -9317,7 +9317,7 @@
    "submitted": "2026-11-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Contoso implementation week",
+   "description": "Lodging during Quillmere implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9369,7 +9369,7 @@
    "submitted": "2026-11-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Northwind stakeholders, including wine for the table",
+   "description": "Working dinner with Orrindale stakeholders, including wine for the table",
    "status": "Declined",
    "decline_note": "Declined: $562.76 is above the $500 cap for client meals. Bar charges are outside policy."
   },
@@ -9382,7 +9382,7 @@
    "submitted": "2026-11-03",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Wingtip onsite",
+   "description": "Flights for the Halbrook onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9395,7 +9395,7 @@
    "submitted": "2026-10-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Fabrikam to review the renewal",
+   "description": "Dinner with Tamsworth to review the renewal",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -9408,7 +9408,7 @@
    "submitted": "2026-08-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Wingtip onsite workshop",
+   "description": "Hotel, 4 nights, Halbrook onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9421,7 +9421,7 @@
    "submitted": "2026-08-22",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Contoso onsite workshop",
+   "description": "Hotel, 1 nights, Quillmere onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9434,7 +9434,7 @@
    "submitted": "2026-10-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Fabrikam stakeholders",
+   "description": "Working dinner with Tamsworth stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9460,7 +9460,7 @@
    "submitted": "2026-11-02",
    "receipt": "Yes",
    "preapproval_ref": "PA-9176",
-   "description": "Conference ticket: Northwind summit",
+   "description": "Conference ticket: Orrindale summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9473,7 +9473,7 @@
    "submitted": "2026-11-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Litware stakeholders",
+   "description": "Working dinner with Brackenly stakeholders",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category. Bar charges are outside policy."
   },
@@ -9486,7 +9486,7 @@
    "submitted": "2026-10-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Contoso customer summit",
+   "description": "Flight to the Quillmere customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9499,7 +9499,7 @@
    "submitted": "2026-09-30",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Contoso office",
+   "description": "Return flight to the Quillmere office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9525,7 +9525,7 @@
    "submitted": "2026-07-21",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Hotel for the Litware quarterly review, 1 nights",
+   "description": "Hotel for the Brackenly quarterly review, 1 nights",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit."
   },
@@ -9538,7 +9538,7 @@
    "submitted": "2026-08-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Litware onsite, business class",
+   "description": "Flights for the Brackenly onsite, business class",
    "status": "Declined",
    "decline_note": "Economy only under the travel policy."
   },
@@ -9551,7 +9551,7 @@
    "submitted": "2026-10-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9603,7 +9603,7 @@
    "submitted": "2026-08-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Contoso procurement team",
+   "description": "Lunch with the Quillmere procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9629,7 +9629,7 @@
    "submitted": "2026-07-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Litware implementation week",
+   "description": "Lodging during Brackenly implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9642,7 +9642,7 @@
    "submitted": "2026-09-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Tailspin summit",
+   "description": "Conference ticket: Corvale summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9720,7 +9720,7 @@
    "submitted": "2026-07-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Proseware onsite",
+   "description": "Flights for the Pellingham onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9746,7 +9746,7 @@
    "submitted": "2026-09-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Proseware account kickoff",
+   "description": "Client dinner, Pellingham account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9772,7 +9772,7 @@
    "submitted": "2026-11-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Litware summit",
+   "description": "Conference ticket: Brackenly summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9785,7 +9785,7 @@
    "submitted": "2026-09-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9798,7 +9798,7 @@
    "submitted": "2026-11-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Fabrikam onsite",
+   "description": "Flights for the Tamsworth onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9811,7 +9811,7 @@
    "submitted": "2026-11-19",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Litware quarterly review, 4 nights",
+   "description": "Hotel for the Brackenly quarterly review, 4 nights",
    "status": "Declined",
    "decline_note": "Too high for lodging under current policy."
   },
@@ -9824,7 +9824,7 @@
    "submitted": "2026-07-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Proseware account kickoff, including wine for the table",
+   "description": "Client dinner, Pellingham account kickoff, including wine for the table",
    "status": "Declined",
    "decline_note": "We can't cover the wine on this bill."
   },
@@ -9837,7 +9837,7 @@
    "submitted": "2026-10-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Northwind to review the renewal",
+   "description": "Dinner with Orrindale to review the renewal",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500."
   },
@@ -9850,7 +9850,7 @@
    "submitted": "2026-11-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Northwind to review the renewal",
+   "description": "Dinner with Orrindale to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9876,7 +9876,7 @@
    "submitted": "2026-07-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Declined",
    "decline_note": "Over the lodging limit of $1200."
   },
@@ -9902,7 +9902,7 @@
    "submitted": "2026-11-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Tailspin onsite",
+   "description": "Flights for the Corvale onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9915,7 +9915,7 @@
    "submitted": "2026-10-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Fabrikam office",
+   "description": "Return flight to the Tamsworth office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9928,7 +9928,7 @@
    "submitted": "2026-11-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Fabrikam customer summit",
+   "description": "Flight to the Tamsworth customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9941,7 +9941,7 @@
    "submitted": "2026-10-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Wingtip to review the renewal",
+   "description": "Dinner with Halbrook to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9954,7 +9954,7 @@
    "submitted": "2026-11-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Tailspin office",
+   "description": "Return flight to the Corvale office",
    "status": "Declined",
    "decline_note": "Declined: $1273.42 is above the $900 cap for airfare."
   },
@@ -9967,7 +9967,7 @@
    "submitted": "2026-07-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal",
+   "description": "Dinner with Brackenly to review the renewal",
    "status": "Declined",
    "decline_note": "Declined: $643.71 is above the $500 cap for client meals."
   },
@@ -9980,7 +9980,7 @@
    "submitted": "2026-09-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Litware implementation week",
+   "description": "Lodging during Brackenly implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -9993,7 +9993,7 @@
    "submitted": "2026-07-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Tailspin onsite",
+   "description": "Flights for the Corvale onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10006,7 +10006,7 @@
    "submitted": "2026-10-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Tailspin customer summit",
+   "description": "Flight to the Corvale customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10019,7 +10019,7 @@
    "submitted": "2026-10-31",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Contoso office",
+   "description": "Return flight to the Quillmere office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10032,7 +10032,7 @@
    "submitted": "2026-09-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Proseware customer summit",
+   "description": "Flight to the Pellingham customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10045,7 +10045,7 @@
    "submitted": "2026-09-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Contoso to review the renewal",
+   "description": "Dinner with Quillmere to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10058,7 +10058,7 @@
    "submitted": "2026-08-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week",
+   "description": "Lodging during Halbrook implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10071,7 +10071,7 @@
    "submitted": "2026-09-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Contoso quarterly review, 4 nights",
+   "description": "Hotel for the Quillmere quarterly review, 4 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10084,7 +10084,7 @@
    "submitted": "2026-11-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Tailspin procurement team",
+   "description": "Lunch with the Corvale procurement team",
    "status": "Declined",
    "decline_note": "Declined: $715.33 is above the $500 cap for client meals."
   },
@@ -10097,7 +10097,7 @@
    "submitted": "2026-10-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Proseware customer summit",
+   "description": "Flight to the Pellingham customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10149,7 +10149,7 @@
    "submitted": "2026-09-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Contoso stakeholders",
+   "description": "Working dinner with Quillmere stakeholders",
    "status": "Declined",
    "decline_note": "Past the submission deadline."
   },
@@ -10201,7 +10201,7 @@
    "submitted": "2026-09-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Tailspin procurement team",
+   "description": "Lunch with the Corvale procurement team",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -10214,7 +10214,7 @@
    "submitted": "2026-08-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal",
+   "description": "Dinner with Brackenly to review the renewal",
    "status": "Declined",
    "decline_note": "Outside policy."
   },
@@ -10240,7 +10240,7 @@
    "submitted": "2026-11-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Wingtip onsite workshop",
+   "description": "Hotel, 4 nights, Halbrook onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10253,7 +10253,7 @@
    "submitted": "2026-07-23",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Contoso implementation week",
+   "description": "Lodging during Quillmere implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10279,7 +10279,7 @@
    "submitted": "2026-10-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Northwind stakeholders",
+   "description": "Working dinner with Orrindale stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10331,7 +10331,7 @@
    "submitted": "2026-07-29",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Litware implementation week",
+   "description": "Lodging during Brackenly implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10344,7 +10344,7 @@
    "submitted": "2026-07-25",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy."
   },
@@ -10357,7 +10357,7 @@
    "submitted": "2026-08-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Litware account kickoff",
+   "description": "Client dinner, Brackenly account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10396,7 +10396,7 @@
    "submitted": "2026-08-23",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Fabrikam quarterly review, 3 nights",
+   "description": "Hotel for the Tamsworth quarterly review, 3 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10409,7 +10409,7 @@
    "submitted": "2026-09-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Litware procurement team",
+   "description": "Lunch with the Brackenly procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10487,7 +10487,7 @@
    "submitted": "2026-07-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Proseware implementation week",
+   "description": "Lodging during Pellingham implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10500,7 +10500,7 @@
    "submitted": "2026-09-25",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Northwind customer summit",
+   "description": "Flight to the Orrindale customer summit",
    "status": "Declined",
    "decline_note": "Too late: outside the 60-day submission window."
   },
@@ -10591,7 +10591,7 @@
    "submitted": "2026-11-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Contoso to review the renewal",
+   "description": "Dinner with Quillmere to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10604,7 +10604,7 @@
    "submitted": "2026-10-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Tailspin procurement team, bar tab included",
+   "description": "Lunch with the Corvale procurement team, bar tab included",
    "status": "Declined",
    "decline_note": "Bar charges are outside policy."
   },
@@ -10617,7 +10617,7 @@
    "submitted": "2026-08-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Fabrikam stakeholders",
+   "description": "Working dinner with Tamsworth stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10643,7 +10643,7 @@
    "submitted": "2026-10-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Proseware implementation week",
+   "description": "Lodging during Pellingham implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10669,7 +10669,7 @@
    "submitted": "2026-09-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Litware customer summit",
+   "description": "Flight to the Brackenly customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10682,7 +10682,7 @@
    "submitted": "2026-07-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Proseware office",
+   "description": "Return flight to the Pellingham office",
    "status": "Declined",
    "decline_note": "Too high for airfare under current policy. Too late: outside the 60-day submission window."
   },
@@ -10708,7 +10708,7 @@
    "submitted": "2026-07-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Tailspin stakeholders",
+   "description": "Working dinner with Corvale stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10760,7 +10760,7 @@
    "submitted": "2026-10-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Proseware account kickoff",
+   "description": "Client dinner, Pellingham account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10773,7 +10773,7 @@
    "submitted": "2026-11-07",
    "receipt": "Yes",
    "preapproval_ref": "PA-7192",
-   "description": "Conference ticket: Fabrikam summit",
+   "description": "Conference ticket: Tamsworth summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10786,7 +10786,7 @@
    "submitted": "2026-07-26",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Dinner with Contoso to review the renewal",
+   "description": "Dinner with Quillmere to review the renewal",
    "status": "Declined",
    "decline_note": "Receipt needed for anything over $25."
   },
@@ -10799,7 +10799,7 @@
    "submitted": "2026-07-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Contoso office",
+   "description": "Return flight to the Quillmere office",
    "status": "Declined",
    "decline_note": "Upgraded fare isn't covered."
   },
@@ -10812,7 +10812,7 @@
    "submitted": "2026-09-19",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Proseware procurement team",
+   "description": "Lunch with the Pellingham procurement team",
    "status": "Declined",
    "decline_note": "We can't cover the wine on this bill."
   },
@@ -10864,7 +10864,7 @@
    "submitted": "2026-08-09",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Hotel for the Tailspin quarterly review, 1 nights",
+   "description": "Hotel for the Corvale quarterly review, 1 nights",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit."
   },
@@ -10942,7 +10942,7 @@
    "submitted": "2026-10-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10955,7 +10955,7 @@
    "submitted": "2026-10-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 2 nights, Fabrikam onsite workshop",
+   "description": "Hotel, 2 nights, Tamsworth onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -10981,7 +10981,7 @@
    "submitted": "2026-09-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Litware quarterly review, 4 nights",
+   "description": "Hotel for the Brackenly quarterly review, 4 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11020,7 +11020,7 @@
    "submitted": "2026-08-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Tailspin procurement team",
+   "description": "Lunch with the Corvale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11033,7 +11033,7 @@
    "submitted": "2026-07-25",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Litware office",
+   "description": "Return flight to the Brackenly office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11046,7 +11046,7 @@
    "submitted": "2026-08-25",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Tailspin office",
+   "description": "Return flight to the Corvale office",
    "status": "Declined",
    "decline_note": "Declined: $1249.69 is above the $900 cap for airfare."
   },
@@ -11059,7 +11059,7 @@
    "submitted": "2026-08-25",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Flights for the Contoso onsite",
+   "description": "Flights for the Quillmere onsite",
    "status": "Declined",
    "decline_note": "Receipt needed for anything over $25."
   },
@@ -11072,7 +11072,7 @@
    "submitted": "2026-11-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Litware summit",
+   "description": "Conference ticket: Brackenly summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11085,7 +11085,7 @@
    "submitted": "2026-07-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Tailspin onsite, business class",
+   "description": "Flights for the Corvale onsite, business class",
    "status": "Declined",
    "decline_note": "Over the airfare limit of $900. Economy only under the travel policy."
   },
@@ -11111,7 +11111,7 @@
    "submitted": "2026-10-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Litware stakeholders, including wine for the table",
+   "description": "Working dinner with Brackenly stakeholders, including wine for the table",
    "status": "Declined",
    "decline_note": "Alcohol isn't reimbursable."
   },
@@ -11137,7 +11137,7 @@
    "submitted": "2026-07-21",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Contoso onsite workshop",
+   "description": "Hotel, 1 nights, Quillmere onsite workshop",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -11189,7 +11189,7 @@
    "submitted": "2026-11-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Litware quarterly review, 1 nights",
+   "description": "Hotel for the Brackenly quarterly review, 1 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11202,7 +11202,7 @@
    "submitted": "2026-10-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11228,7 +11228,7 @@
    "submitted": "2026-10-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Contoso onsite",
+   "description": "Flights for the Quillmere onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11241,7 +11241,7 @@
    "submitted": "2026-09-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Declined",
    "decline_note": "Declined: $669.17 is above the $500 cap for client meals."
   },
@@ -11254,7 +11254,7 @@
    "submitted": "2026-10-06",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Lunch with the Wingtip procurement team",
+   "description": "Lunch with the Halbrook procurement team",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -11280,7 +11280,7 @@
    "submitted": "2026-11-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Contoso stakeholders",
+   "description": "Working dinner with Quillmere stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11319,7 +11319,7 @@
    "submitted": "2026-08-07",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11345,7 +11345,7 @@
    "submitted": "2026-10-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Northwind onsite",
+   "description": "Flights for the Orrindale onsite",
    "status": "Declined",
    "decline_note": "Declined: $1120.33 is above the $900 cap for airfare."
   },
@@ -11358,7 +11358,7 @@
    "submitted": "2026-07-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Northwind onsite workshop",
+   "description": "Hotel, 1 nights, Orrindale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11371,7 +11371,7 @@
    "submitted": "2026-09-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Northwind onsite workshop",
+   "description": "Hotel, 1 nights, Orrindale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11384,7 +11384,7 @@
    "submitted": "2026-09-18",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal, including wine for the table",
+   "description": "Dinner with Brackenly to review the renewal, including wine for the table",
    "status": "Declined",
    "decline_note": "No receipt attached."
   },
@@ -11397,7 +11397,7 @@
    "submitted": "2026-08-31",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Litware stakeholders",
+   "description": "Working dinner with Brackenly stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11449,7 +11449,7 @@
    "submitted": "2026-07-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Contoso summit",
+   "description": "Conference ticket: Quillmere summit",
    "status": "Declined",
    "decline_note": "Too high for training under current policy. Missing pre-approval for this course."
   },
@@ -11475,7 +11475,7 @@
    "submitted": "2026-10-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Tailspin office",
+   "description": "Return flight to the Corvale office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11501,7 +11501,7 @@
    "submitted": "2026-09-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Tailspin to review the renewal",
+   "description": "Dinner with Corvale to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11514,7 +11514,7 @@
    "submitted": "2026-07-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Proseware account kickoff",
+   "description": "Client dinner, Pellingham account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11527,7 +11527,7 @@
    "submitted": "2026-07-19",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Fabrikam procurement team",
+   "description": "Lunch with the Tamsworth procurement team",
    "status": "Declined",
    "decline_note": "Past the submission deadline."
   },
@@ -11540,7 +11540,7 @@
    "submitted": "2026-11-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Northwind onsite, upgraded seat",
+   "description": "Flights for the Orrindale onsite, upgraded seat",
    "status": "Declined",
    "decline_note": "Policy covers economy seats only."
   },
@@ -11553,7 +11553,7 @@
    "submitted": "2026-07-31",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Dinner with Fabrikam to review the renewal",
+   "description": "Dinner with Tamsworth to review the renewal",
    "status": "Declined",
    "decline_note": "Receipt needed for anything over $25."
   },
@@ -11592,7 +11592,7 @@
    "submitted": "2026-10-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Contoso procurement team",
+   "description": "Lunch with the Quillmere procurement team",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500."
   },
@@ -11618,7 +11618,7 @@
    "submitted": "2026-10-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11631,7 +11631,7 @@
    "submitted": "2026-10-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Contoso procurement team",
+   "description": "Lunch with the Quillmere procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11644,7 +11644,7 @@
    "submitted": "2026-11-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Proseware stakeholders",
+   "description": "Working dinner with Pellingham stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11657,7 +11657,7 @@
    "submitted": "2026-09-16",
    "receipt": "Yes",
    "preapproval_ref": "PA-7666",
-   "description": "Conference ticket: Contoso summit",
+   "description": "Conference ticket: Quillmere summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11696,7 +11696,7 @@
    "submitted": "2026-07-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal",
+   "description": "Dinner with Pellingham to review the renewal",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500."
   },
@@ -11709,7 +11709,7 @@
    "submitted": "2026-07-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Litware procurement team, bar tab included",
+   "description": "Lunch with the Brackenly procurement team, bar tab included",
    "status": "Declined",
    "decline_note": "Alcohol isn't reimbursable."
   },
@@ -11722,7 +11722,7 @@
    "submitted": "2026-09-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Northwind onsite",
+   "description": "Flights for the Orrindale onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11735,7 +11735,7 @@
    "submitted": "2026-08-20",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Return flight to the Litware office",
+   "description": "Return flight to the Brackenly office",
    "status": "Declined",
    "decline_note": "Receipt needed for anything over $25."
   },
@@ -11748,7 +11748,7 @@
    "submitted": "2026-08-10",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team",
+   "description": "Lunch with the Orrindale procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11761,7 +11761,7 @@
    "submitted": "2026-08-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal",
+   "description": "Dinner with Brackenly to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11774,7 +11774,7 @@
    "submitted": "2026-09-25",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Fabrikam summit",
+   "description": "Conference ticket: Tamsworth summit",
    "status": "Declined",
    "decline_note": "No PA reference on a training request this size."
   },
@@ -11800,7 +11800,7 @@
    "submitted": "2026-10-28",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Litware stakeholders",
+   "description": "Working dinner with Brackenly stakeholders",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11826,7 +11826,7 @@
    "submitted": "2026-08-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Northwind to review the renewal",
+   "description": "Dinner with Orrindale to review the renewal",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -11839,7 +11839,7 @@
    "submitted": "2026-09-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11917,7 +11917,7 @@
    "submitted": "2026-09-20",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Wingtip to review the renewal, bar tab included",
+   "description": "Dinner with Halbrook to review the renewal, bar tab included",
    "status": "Declined",
    "decline_note": "Bar charges are outside policy."
   },
@@ -11930,7 +11930,7 @@
    "submitted": "2026-08-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Fabrikam customer summit",
+   "description": "Flight to the Tamsworth customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -11956,7 +11956,7 @@
    "submitted": "2026-07-29",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Northwind stakeholders, including wine for the table",
+   "description": "Working dinner with Orrindale stakeholders, including wine for the table",
    "status": "Declined",
    "decline_note": "Alcohol isn't reimbursable."
   },
@@ -12008,7 +12008,7 @@
    "submitted": "2026-09-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Tailspin customer summit",
+   "description": "Flight to the Corvale customer summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12034,7 +12034,7 @@
    "submitted": "2026-07-19",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Northwind onsite",
+   "description": "Flights for the Orrindale onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12073,7 +12073,7 @@
    "submitted": "2026-07-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12086,7 +12086,7 @@
    "submitted": "2026-08-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 4 nights, Litware onsite workshop",
+   "description": "Hotel, 4 nights, Brackenly onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12125,7 +12125,7 @@
    "submitted": "2026-11-03",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Litware account kickoff",
+   "description": "Client dinner, Brackenly account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12138,7 +12138,7 @@
    "submitted": "2026-10-19",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal",
+   "description": "Dinner with Brackenly to review the renewal",
    "status": "Declined",
    "decline_note": "Please attach the receipt and resubmit."
   },
@@ -12151,7 +12151,7 @@
    "submitted": "2026-10-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Tailspin onsite",
+   "description": "Flights for the Corvale onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12190,7 +12190,7 @@
    "submitted": "2026-10-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Declined",
    "decline_note": "Submitted 87 days after the expense; the window is 60 days."
   },
@@ -12229,7 +12229,7 @@
    "submitted": "2026-07-03",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Northwind onsite workshop",
+   "description": "Hotel, 1 nights, Orrindale onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12242,7 +12242,7 @@
    "submitted": "2026-11-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Proseware office",
+   "description": "Return flight to the Pellingham office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12255,7 +12255,7 @@
    "submitted": "2026-10-05",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Tailspin office",
+   "description": "Return flight to the Corvale office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12281,7 +12281,7 @@
    "submitted": "2026-07-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Return flight to the Wingtip office",
+   "description": "Return flight to the Halbrook office",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12333,7 +12333,7 @@
    "submitted": "2026-07-08",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Tailspin onsite",
+   "description": "Flights for the Corvale onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12372,7 +12372,7 @@
    "submitted": "2026-09-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Northwind to review the renewal",
+   "description": "Dinner with Orrindale to review the renewal",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12385,7 +12385,7 @@
    "submitted": "2026-11-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Contoso procurement team",
+   "description": "Lunch with the Quillmere procurement team",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500."
   },
@@ -12398,7 +12398,7 @@
    "submitted": "2026-07-12",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Northwind implementation week",
+   "description": "Lodging during Orrindale implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12424,7 +12424,7 @@
    "submitted": "2026-08-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Tailspin quarterly review, 4 nights",
+   "description": "Hotel for the Corvale quarterly review, 4 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12450,7 +12450,7 @@
    "submitted": "2026-09-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Northwind onsite",
+   "description": "Flights for the Orrindale onsite",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12463,7 +12463,7 @@
    "submitted": "2026-08-31",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Tailspin to review the renewal, including wine for the table",
+   "description": "Dinner with Corvale to review the renewal, including wine for the table",
    "status": "Declined",
    "decline_note": "Alcohol isn't reimbursable."
   },
@@ -12489,7 +12489,7 @@
    "submitted": "2026-09-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff",
+   "description": "Client dinner, Tamsworth account kickoff",
    "status": "Declined",
    "decline_note": "Too high for client meals under current policy. Past the submission deadline."
   },
@@ -12502,7 +12502,7 @@
    "submitted": "2026-08-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Fabrikam summit",
+   "description": "Conference ticket: Tamsworth summit",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12515,7 +12515,7 @@
    "submitted": "2026-10-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Litware quarterly review, 3 nights",
+   "description": "Hotel for the Brackenly quarterly review, 3 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12528,7 +12528,7 @@
    "submitted": "2026-08-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Wingtip account kickoff, bar tab included",
+   "description": "Client dinner, Halbrook account kickoff, bar tab included",
    "status": "Declined",
    "decline_note": "Bar charges are outside policy."
   },
@@ -12541,7 +12541,7 @@
    "submitted": "2026-11-17",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Wingtip account kickoff",
+   "description": "Client dinner, Halbrook account kickoff",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500."
   },
@@ -12554,7 +12554,7 @@
    "submitted": "2026-10-26",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Fabrikam stakeholders",
+   "description": "Working dinner with Tamsworth stakeholders",
    "status": "Declined",
    "decline_note": "Too late: outside the 60-day submission window."
   },
@@ -12567,7 +12567,7 @@
    "submitted": "2026-11-02",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Northwind implementation week",
+   "description": "Lodging during Orrindale implementation week",
    "status": "Declined",
    "decline_note": "Too high for lodging under current policy."
   },
@@ -12580,7 +12580,7 @@
    "submitted": "2026-08-13",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel, 1 nights, Proseware onsite workshop",
+   "description": "Hotel, 1 nights, Pellingham onsite workshop",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12632,7 +12632,7 @@
    "submitted": "2026-07-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Wingtip account kickoff",
+   "description": "Client dinner, Halbrook account kickoff",
    "status": "Declined",
    "decline_note": "Declined: $521.49 is above the $500 cap for client meals."
   },
@@ -12645,7 +12645,7 @@
    "submitted": "2026-09-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Litware quarterly review, 1 nights",
+   "description": "Hotel for the Brackenly quarterly review, 1 nights",
    "status": "Declined",
    "decline_note": "Declined: $1608.62 is above the $1200 cap for lodging."
   },
@@ -12658,7 +12658,7 @@
    "submitted": "2026-09-01",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Tailspin to review the renewal, including wine for the table",
+   "description": "Dinner with Corvale to review the renewal, including wine for the table",
    "status": "Declined",
    "decline_note": "We can't cover the wine on this bill."
   },
@@ -12684,7 +12684,7 @@
    "submitted": "2026-07-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Contoso procurement team",
+   "description": "Lunch with the Quillmere procurement team",
    "status": "Declined",
    "decline_note": "Too late: outside the 60-day submission window."
   },
@@ -12749,7 +12749,7 @@
    "submitted": "2026-09-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Fabrikam to review the renewal",
+   "description": "Dinner with Tamsworth to review the renewal",
    "status": "Declined",
    "decline_note": "Over the client meals limit of $500."
   },
@@ -12775,7 +12775,7 @@
    "submitted": "2026-09-15",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Contoso quarterly review, 4 nights",
+   "description": "Hotel for the Quillmere quarterly review, 4 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12788,7 +12788,7 @@
    "submitted": "2026-10-27",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Contoso to review the renewal, including wine for the table",
+   "description": "Dinner with Quillmere to review the renewal, including wine for the table",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12801,7 +12801,7 @@
    "submitted": "2026-07-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Litware onsite",
+   "description": "Flights for the Brackenly onsite",
    "status": "Declined",
    "decline_note": "Submitted 70 days after the expense; the window is 60 days."
   },
@@ -12827,7 +12827,7 @@
    "submitted": "2026-10-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Tailspin implementation week",
+   "description": "Lodging during Corvale implementation week",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12853,7 +12853,7 @@
    "submitted": "2026-08-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Fabrikam stakeholders",
+   "description": "Working dinner with Tamsworth stakeholders",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   },
@@ -12866,7 +12866,7 @@
    "submitted": "2026-08-23",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Litware procurement team",
+   "description": "Lunch with the Brackenly procurement team",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12892,7 +12892,7 @@
    "submitted": "2026-09-17",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Hotel for the Fabrikam quarterly review, 3 nights",
+   "description": "Hotel for the Tamsworth quarterly review, 3 nights",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12918,7 +12918,7 @@
    "submitted": "2026-11-07",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Client dinner, Proseware account kickoff",
+   "description": "Client dinner, Pellingham account kickoff",
    "status": "Approved",
    "decline_note": ""
   },
@@ -12931,7 +12931,7 @@
    "submitted": "2026-09-04",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Conference ticket: Tailspin summit",
+   "description": "Conference ticket: Corvale summit",
    "status": "Declined",
    "decline_note": "Past the submission deadline."
   },
@@ -13022,7 +13022,7 @@
    "submitted": "2026-10-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff (resubmitted)",
+   "description": "Client dinner, Tamsworth account kickoff (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13035,7 +13035,7 @@
    "submitted": "2026-09-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Proseware to review the renewal (resubmitted)",
+   "description": "Dinner with Pellingham to review the renewal (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13048,7 +13048,7 @@
    "submitted": "2026-10-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Wingtip implementation week (resubmitted)",
+   "description": "Lodging during Halbrook implementation week (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13087,7 +13087,7 @@
    "submitted": "2026-10-10",
    "receipt": "Yes",
    "preapproval_ref": "PA-8904",
-   "description": "Conference ticket: Contoso summit (resubmitted)",
+   "description": "Conference ticket: Quillmere summit (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13113,7 +13113,7 @@
    "submitted": "2026-10-09",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Contoso to review the renewal, including wine for the table (resubmitted)",
+   "description": "Dinner with Quillmere to review the renewal, including wine for the table (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13152,7 +13152,7 @@
    "submitted": "2026-09-29",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal (resubmitted)",
+   "description": "Dinner with Brackenly to review the renewal (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13165,7 +13165,7 @@
    "submitted": "2026-08-07",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Northwind stakeholders, including wine for the table (resubmitted)",
+   "description": "Working dinner with Orrindale stakeholders, including wine for the table (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13178,7 +13178,7 @@
    "submitted": "2026-08-31",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flights for the Contoso onsite (resubmitted)",
+   "description": "Flights for the Quillmere onsite (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13191,7 +13191,7 @@
    "submitted": "2026-09-16",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Northwind account kickoff (resubmitted)",
+   "description": "Client dinner, Orrindale account kickoff (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13230,7 +13230,7 @@
    "submitted": "2026-09-24",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Northwind procurement team (resubmitted)",
+   "description": "Lunch with the Orrindale procurement team (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13243,7 +13243,7 @@
    "submitted": "2026-07-14",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Tailspin procurement team (resubmitted)",
+   "description": "Lunch with the Corvale procurement team (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13256,7 +13256,7 @@
    "submitted": "2026-09-29",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lunch with the Proseware procurement team (resubmitted)",
+   "description": "Lunch with the Pellingham procurement team (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13295,7 +13295,7 @@
    "submitted": "2026-10-21",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Client dinner, Fabrikam account kickoff, including wine for the table (resubmitted)",
+   "description": "Client dinner, Tamsworth account kickoff, including wine for the table (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13321,7 +13321,7 @@
    "submitted": "2026-09-11",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Lodging during Tailspin implementation week (resubmitted)",
+   "description": "Lodging during Corvale implementation week (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13334,7 +13334,7 @@
    "submitted": "2026-11-19",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Working dinner with Northwind stakeholders, including wine for the table (resubmitted)",
+   "description": "Working dinner with Orrindale stakeholders, including wine for the table (resubmitted)",
    "status": "Approved",
    "decline_note": ""
   },
@@ -13347,7 +13347,7 @@
    "submitted": "2026-11-03",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Litware to review the renewal",
+   "description": "Dinner with Brackenly to review the renewal",
    "status": "Declined",
    "decline_note": "Declined: $640.00 is above the $500 cap for client meals."
   },
@@ -13399,7 +13399,7 @@
    "submitted": "2026-11-12",
    "receipt": "No",
    "preapproval_ref": "",
-   "description": "Lunch with the Wingtip procurement team",
+   "description": "Lunch with the Halbrook procurement team",
    "status": "Declined",
    "decline_note": "Declined: $820.00 is above the $500 cap for client meals. No receipt attached."
   },
@@ -13425,7 +13425,7 @@
    "submitted": "2026-11-18",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Dinner with Wingtip to review the renewal, bar tab included",
+   "description": "Dinner with Halbrook to review the renewal, bar tab included",
    "status": "Declined",
    "decline_note": "Alcohol isn't reimbursable."
   },
@@ -13451,7 +13451,7 @@
    "submitted": "2026-11-06",
    "receipt": "Yes",
    "preapproval_ref": "",
-   "description": "Flight to the Contoso customer summit",
+   "description": "Flight to the Quillmere customer summit",
    "status": "Declined",
    "decline_note": "Exceeds policy maximum for this category."
   }
