@@ -55,7 +55,7 @@ On **Setup**, under **Use your own desk**, press **Choose a service project** an
 
 ## 8. MCP (optional)
 
-A site admin turns on the app's tools once in Atlassian Administration. Then add `https://mcp.atlassian.com/forge/7e4ee02b-1b7f-492c-8081-08848afc96ac` to any MCP client that takes a remote server, sign in when it asks, and choose your site. The Developers tab in the app lists the five tools and runs each one live.
+A site or organization admin turns on the app's tools once in **Atlassian Administration: Apps, Sites, your site, Connected apps, Overturned**. Then add `https://mcp.atlassian.com/forge/7e4ee02b-1b7f-492c-8081-08848afc96ac` to any MCP client that takes a remote server, sign in when it asks, and choose your site. The Developers tab in the app lists the five tools and runs each one live.
 
 ## Public site
 
