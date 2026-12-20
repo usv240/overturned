@@ -1,6 +1,6 @@
 # Overturned: public site
 
-The public site for Overturned, a Jira Service Management app for expense desks. When an approver reverses one refused request, Overturned finds the earlier requests the corrected rule now approves, shows why each one is now a yes, and reopens them after one person approves.
+The public site for Overturned, a Jira Service Management app for any desk that decides against written rules, with an expense desk as the worked example. When an approver reverses one refused request, Overturned finds the earlier requests the corrected rule now approves, shows why each one is now a yes, and reopens them after one person approves.
 
 This repository holds the built site only. It has four pages:
 

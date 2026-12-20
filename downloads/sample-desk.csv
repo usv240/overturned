@@ -17,7 +17,7 @@ FIN-115,Quinn Harper,Airfare,553.79,2026-11-24,2026-11-26,Yes,,Approved,,Flight 
 FIN-116,Jordan Lee,Client meals,354.62,2026-07-29,2026-09-06,Yes,,Approved,,Working dinner with Orrindale stakeholders
 FIN-117,Morgan Diaz,Lodging,1037.64,2026-11-08,2026-11-17,Yes,,Approved,,"Hotel, 2 nights, Pellingham onsite workshop"
 FIN-118,Sam Patel,Client meals,255.2,2026-11-02,2026-11-16,No,,Declined,Please attach the receipt and resubmit.,"Client dinner, Brackenly account kickoff"
-FIN-119,Riley Chen,Lodging,208.91,2026-09-24,2026-10-11,Yes,,Declined,Please resubmit with more detail.,Lodging during Adatum implementation week
+FIN-119,Riley Chen,Lodging,208.91,2026-09-24,2026-10-11,Yes,,Declined,Please resubmit with more detail.,Lodging during Kestrelby implementation week
 FIN-120,Alex Kim,Home office equipment,401.49,2026-09-15,2026-10-21,Yes,,Declined,Over the home office equipment limit of $300.,Standing desk converter
 FIN-121,Casey Nguyen,Training,1861.26,2026-06-25,2026-08-07,Yes,,Declined,No PA reference on a training request this size.,Cloud architecture course
 FIN-122,Sasha Ivanova,Home office equipment,259.36,2026-06-26,2026-07-01,Yes,,Declined,Personal-use items aren't covered.,Webcam and microphone for my partner's home office
@@ -60,7 +60,7 @@ FIN-158,Emerson Park,Client meals,471.45,2026-06-23,2026-07-17,Yes,,Declined,We 
 FIN-159,Hayden Cole,Home office equipment,210.61,2026-10-08,2026-11-11,Yes,,Approved,,Webcam and microphone
 FIN-160,Skyler Haddad,Home office equipment,273.11,2026-07-02,2026-07-12,Yes,,Approved,,Standing desk converter
 FIN-161,Hayden Cole,Lodging,831.24,2026-10-07,2026-10-18,Yes,,Approved,,"Hotel, 4 nights, Quillmere onsite workshop"
-FIN-162,Sam Patel,Lodging,436.35,2026-07-16,2026-08-06,Yes,,Approved,,"Hotel, 3 nights, Adatum onsite workshop"
+FIN-162,Sam Patel,Lodging,436.35,2026-07-16,2026-08-06,Yes,,Approved,,"Hotel, 3 nights, Kestrelby onsite workshop"
 FIN-163,Reese Romero,Airfare,617.18,2026-06-11,2026-07-21,Yes,,Approved,,Flight to the Halbrook customer summit
 FIN-164,Tomas Herrera,Software,17.74,2026-08-07,2026-09-07,Yes,,Approved,,Password manager team seat
 FIN-165,Avery Brooks,Home office equipment,417.68,2026-07-18,2026-08-17,Yes,,Declined,Too high for home office equipment under current policy.,Webcam and microphone
@@ -90,7 +90,7 @@ FIN-188,Elliot Brandt,Airfare,161.21,2026-09-01,2026-09-22,Yes,,Approved,,Flight
 FIN-189,Riley Chen,Training,1841.2,2026-11-08,2026-11-27,Yes,,Declined,No PA reference on a training request this size.,Data analysis certification
 FIN-190,Morgan Diaz,Lodging,589.34,2026-08-28,2026-10-02,Yes,,Approved,,"Hotel for the Brackenly quarterly review, 3 nights"
 FIN-191,Dakota Mensah,Airfare,1357.2,2026-07-01,2026-07-15,Yes,,Declined,Exceeds policy maximum for this category.,Flight to the Pellingham customer summit
-FIN-192,Emerson Park,Lodging,1349.09,2026-09-06,2026-11-07,Yes,,Declined,Over the lodging limit of $1200.,Lodging during Adatum implementation week
+FIN-192,Emerson Park,Lodging,1349.09,2026-09-06,2026-11-07,Yes,,Declined,Over the lodging limit of $1200.,Lodging during Kestrelby implementation week
 FIN-193,Skyler Haddad,Software,34.02,2026-11-13,2026-11-28,Yes,,Approved,,Annual diagram tool licence
 FIN-194,Parker Moreau,Airfare,391.52,2026-05-31,2026-07-15,Yes,,Approved,,Return flight to the Halbrook office
 FIN-195,Drew Novak,Client meals,566.9,2026-07-07,2026-08-17,Yes,,Declined,Exceeds policy maximum for this category.,"Client dinner, Tamsworth account kickoff"
@@ -108,7 +108,7 @@ FIN-206,Reese Romero,Airfare,158.12,2026-07-29,2026-09-14,Yes,,Approved,,Flight 
 FIN-207,Alex Kim,Client meals,170.95,2026-07-18,2026-07-28,Yes,,Approved,,Dinner with Brackenly to review the renewal
 FIN-208,Sasha Ivanova,Home office equipment,86.59,2026-07-27,2026-08-31,No,,Approved,,External monitor for home office
 FIN-209,Morgan Diaz,Client meals,411.46,2026-06-12,2026-07-02,Yes,,Approved,,Lunch with the Quillmere procurement team
-FIN-210,Sasha Ivanova,Client meals,653.35,2026-07-06,2026-07-14,Yes,,Declined,Over the client meals limit of $500.,Lunch with the Adatum procurement team
+FIN-210,Sasha Ivanova,Client meals,653.35,2026-07-06,2026-07-14,Yes,,Declined,Over the client meals limit of $500.,Lunch with the Kestrelby procurement team
 FIN-211,Sam Patel,Client meals,137.03,2026-05-06,2026-07-13,Yes,,Declined,Submitted 68 days after the expense; the window is 60 days.,Lunch with the Brackenly procurement team
 FIN-212,Casey Nguyen,Training,1536.93,2026-10-15,2026-10-23,No,,Declined,Please attach the receipt and resubmit. No PA reference on a training request this size.,Conference ticket: Halbrook summit
 FIN-213,Taylor Okafor,Client meals,614.83,2026-10-16,2026-10-24,Yes,,Declined,Declined: $614.83 is above the $500 cap for client meals.,Dinner with Orrindale to review the renewal
@@ -127,40 +127,40 @@ FIN-225,Taylor Okafor,Home office equipment,416.31,2026-08-31,2026-09-12,Yes,,De
 FIN-226,Elliot Brandt,Client meals,466.66,2026-09-24,2026-11-02,Yes,,Approved,,Lunch with the Tamsworth procurement team
 FIN-227,Skyler Haddad,Client meals,191.54,2026-08-28,2026-09-02,Yes,,Approved,,Lunch with the Corvale procurement team
 FIN-228,Lena Fischer,Client meals,426.83,2026-09-23,2026-11-17,No,,Approved,,Lunch with the Tamsworth procurement team
-FIN-229,Lena Fischer,Airfare,798.84,2026-09-28,2026-10-06,Yes,,Approved,,Flights for the Adatum onsite
+FIN-229,Lena Fischer,Airfare,798.84,2026-09-28,2026-10-06,Yes,,Approved,,Flights for the Kestrelby onsite
 FIN-230,Skyler Haddad,Lodging,1008.15,2026-08-10,2026-08-29,No,,Declined,Receipt needed for anything over $25.,Lodging during Brackenly implementation week
 FIN-231,Parker Moreau,Home office equipment,145.86,2026-08-20,2026-09-24,Yes,,Declined,Personal-use items aren't covered.,Ergonomic chair
 FIN-232,Rowan Silva,Home office equipment,485.6,2026-07-30,2026-09-15,Yes,,Declined,Over the home office equipment limit of $300.,Ergonomic chair
 FIN-233,Emerson Park,Client meals,53.81,2026-09-14,2026-10-07,Yes,,Approved,,Dinner with Halbrook to review the renewal
 FIN-234,Riley Chen,Lodging,1253.63,2026-08-23,2026-09-21,Yes,,Declined,Exceeds policy maximum for this category.,Lodging during Corvale implementation week
-FIN-235,Parker Moreau,Client meals,324.7,2026-10-15,2026-11-08,Yes,,Declined,Bar charges are outside policy.,"Lunch with the Adatum procurement team, including wine for the table"
+FIN-235,Parker Moreau,Client meals,324.7,2026-10-15,2026-11-08,Yes,,Declined,Bar charges are outside policy.,"Lunch with the Kestrelby procurement team, including wine for the table"
 FIN-236,Avery Brooks,Lodging,442.5,2026-09-20,2026-09-29,No,,Declined,Please attach the receipt and resubmit.,"Hotel, 4 nights, Pellingham onsite workshop"
 FIN-237,Alex Kim,Software,286.74,2026-08-08,2026-08-19,Yes,,Declined,Exceeds policy maximum for this category.,PDF editor licence
-FIN-238,Dakota Mensah,Airfare,468.27,2026-06-14,2026-07-14,Yes,,Approved,,Return flight to the Adatum office
+FIN-238,Dakota Mensah,Airfare,468.27,2026-06-14,2026-07-14,Yes,,Approved,,Return flight to the Kestrelby office
 FIN-239,Jordan Lee,Client meals,871.13,2026-06-01,2026-07-13,Yes,,Declined,Exceeds policy maximum for this category.,"Client dinner, Halbrook account kickoff"
 FIN-240,Quinn Harper,Training,427.28,2026-09-26,2026-10-08,No,,Declined,Receipt needed for anything over $25.,"Leadership workshop, two days"
 FIN-241,Hayden Cole,Client meals,82.22,2026-07-13,2026-07-28,Yes,,Approved,,Working dinner with Halbrook stakeholders
 FIN-242,Morgan Diaz,Lodging,884.89,2026-08-10,2026-09-23,Yes,,Approved,,Lodging during Quillmere implementation week
 FIN-243,Morgan Diaz,Training,747.23,2026-10-21,2026-10-22,Yes,,Approved,,Conference ticket: Halbrook summit
 FIN-244,Sasha Ivanova,Client meals,104.71,2026-06-24,2026-07-04,Yes,,Approved,,Dinner with Pellingham to review the renewal
-FIN-245,Hayden Cole,Lodging,937.07,2026-11-18,2026-11-20,Yes,,Approved,,"Hotel for the Adatum quarterly review, 4 nights"
+FIN-245,Hayden Cole,Lodging,937.07,2026-11-18,2026-11-20,Yes,,Approved,,"Hotel for the Kestrelby quarterly review, 4 nights"
 FIN-246,Hayden Cole,Client meals,130.72,2026-10-05,2026-10-26,No,,Declined,No receipt attached.,"Client dinner, Quillmere account kickoff"
 FIN-247,Kai Tanaka,Client meals,348.35,2026-11-07,2026-11-20,Yes,,Approved,,Lunch with the Halbrook procurement team
 FIN-248,Kai Tanaka,Airfare,1126.11,2026-07-26,2026-08-30,Yes,,Declined,Too high for airfare under current policy.,Return flight to the Orrindale office
-FIN-249,Alex Kim,Airfare,343.78,2026-06-24,2026-08-03,Yes,,Approved,,Flights for the Adatum onsite
-FIN-250,Reese Romero,Client meals,255.95,2026-07-27,2026-09-02,Yes,,Approved,,"Client dinner, Adatum account kickoff"
+FIN-249,Alex Kim,Airfare,343.78,2026-06-24,2026-08-03,Yes,,Approved,,Flights for the Kestrelby onsite
+FIN-250,Reese Romero,Client meals,255.95,2026-07-27,2026-09-02,Yes,,Approved,,"Client dinner, Kestrelby account kickoff"
 FIN-251,Emerson Park,Airfare,1376.3,2026-09-11,2026-10-08,Yes,,Declined,Too high for airfare under current policy. Economy only under the travel policy.,Return flight to the Corvale office
 FIN-252,Reese Romero,Training,440.94,2026-07-22,2026-08-31,Yes,PA-5638,Approved,,Conference ticket: Tamsworth summit
 FIN-253,Dakota Mensah,Home office equipment,294.87,2026-11-06,2026-11-14,Yes,,Approved,,External monitor for home office
 FIN-254,Jamie Rossi,Training,622.26,2026-10-01,2026-11-14,Yes,,Approved,,Conference ticket: Brackenly summit
 FIN-255,Hayden Cole,Software,102.84,2026-10-13,2026-11-11,Yes,,Approved,,"Screen recording tool, 12 months"
-FIN-256,Jordan Lee,Airfare,305.21,2026-08-14,2026-08-16,Yes,,Approved,,Flight to the Adatum customer summit
+FIN-256,Jordan Lee,Airfare,305.21,2026-08-14,2026-08-16,Yes,,Approved,,Flight to the Kestrelby customer summit
 FIN-257,Kai Tanaka,Training,2358.56,2026-10-20,2026-11-08,Yes,PA-7162,Declined,Declined: $2358.56 is above the $2000 cap for training.,Data analysis certification
 FIN-258,Jordan Lee,Software,151.48,2026-08-27,2026-09-16,Yes,,Declined,Please resubmit with more detail.,Annual diagram tool licence
-FIN-259,Drew Novak,Airfare,269.13,2026-06-28,2026-07-04,Yes,,Approved,,Flight to the Adatum customer summit
+FIN-259,Drew Novak,Airfare,269.13,2026-06-28,2026-07-04,Yes,,Approved,,Flight to the Kestrelby customer summit
 FIN-260,Casey Nguyen,Client meals,361.9,2026-07-19,2026-08-14,No,,Declined,No receipt attached.,Working dinner with Corvale stakeholders
 FIN-261,Dakota Mensah,Home office equipment,39.61,2026-08-18,2026-08-31,Yes,,Approved,,Docking station and cables
-FIN-262,Dakota Mensah,Training,377.64,2026-10-26,2026-11-06,Yes,,Approved,,Conference ticket: Adatum summit
+FIN-262,Dakota Mensah,Training,377.64,2026-10-26,2026-11-06,Yes,,Approved,,Conference ticket: Kestrelby summit
 FIN-263,Casey Nguyen,Software,324.74,2026-08-31,2026-10-02,Yes,,Declined,Exceeds policy maximum for this category.,Password manager team seat
 FIN-264,Jamie Rossi,Software,343.9,2026-10-16,2026-10-18,Yes,,Declined,Declined: $343.90 is above the $200 cap for software.,PDF editor licence
 FIN-265,Lena Fischer,Client meals,165.6,2026-05-14,2026-07-12,Yes,,Approved,,Dinner with Pellingham to review the renewal
@@ -169,8 +169,8 @@ FIN-267,Morgan Diaz,Lodging,478.98,2026-09-05,2026-09-28,Yes,,Approved,,Lodging 
 FIN-268,Riley Chen,Software,32.17,2026-09-18,2026-09-20,No,,Declined,Receipt needed for anything over $25.,PDF editor licence
 FIN-269,Jamie Rossi,Lodging,458.91,2026-08-09,2026-09-22,Yes,,Approved,,"Hotel, 4 nights, Corvale onsite workshop"
 FIN-270,Tomas Herrera,Airfare,291.6,2026-06-09,2026-07-04,Yes,,Declined,Economy only under the travel policy.,"Flights for the Tamsworth onsite, business class"
-FIN-271,Rowan Silva,Client meals,328.07,2026-08-18,2026-08-31,Yes,,Declined,Bar charges are outside policy.,"Client dinner, Adatum account kickoff"
-FIN-272,Alex Kim,Client meals,1073.03,2026-08-01,2026-08-21,Yes,,Declined,Declined: $1073.03 is above the $500 cap for client meals.,Dinner with Adatum to review the renewal
+FIN-271,Rowan Silva,Client meals,328.07,2026-08-18,2026-08-31,Yes,,Declined,Bar charges are outside policy.,"Client dinner, Kestrelby account kickoff"
+FIN-272,Alex Kim,Client meals,1073.03,2026-08-01,2026-08-21,Yes,,Declined,Declined: $1073.03 is above the $500 cap for client meals.,Dinner with Kestrelby to review the renewal
 FIN-273,Alex Kim,Airfare,551.56,2026-06-04,2026-07-06,Yes,,Approved,,Return flight to the Quillmere office
 FIN-274,Casey Nguyen,Airfare,854.5,2026-05-30,2026-08-28,Yes,,Declined,Past the submission deadline.,Flight to the Tamsworth customer summit
 FIN-275,Emerson Park,Home office equipment,217.4,2026-09-19,2026-10-19,Yes,,Approved,,Webcam and microphone
@@ -187,10 +187,10 @@ FIN-285,Sam Patel,Home office equipment,418.03,2026-10-12,2026-10-28,Yes,,Declin
 FIN-286,Riley Chen,Home office equipment,131.52,2026-10-28,2026-11-19,No,,Declined,Please attach the receipt and resubmit.,Docking station and cables
 FIN-287,Taylor Okafor,Lodging,1142.48,2026-08-26,2026-09-05,Yes,,Approved,,"Hotel, 2 nights, Orrindale onsite workshop"
 FIN-288,Quinn Harper,Training,1754.47,2026-09-06,2026-10-15,Yes,,Declined,Missing pre-approval for this course.,"Leadership workshop, two days"
-FIN-289,Lena Fischer,Airfare,618.2,2026-03-31,2026-07-06,Yes,,Declined,Economy only under the travel policy.,"Flights for the Adatum onsite, upgraded seat"
+FIN-289,Lena Fischer,Airfare,618.2,2026-03-31,2026-07-06,Yes,,Declined,Economy only under the travel policy.,"Flights for the Kestrelby onsite, upgraded seat"
 FIN-290,Elliot Brandt,Training,552.82,2026-06-24,2026-07-10,Yes,,Approved,,"Leadership workshop, two days"
-FIN-291,Sam Patel,Lodging,1341.23,2026-08-12,2026-09-22,Yes,,Declined,Over the lodging limit of $1200.,Lodging during Adatum implementation week
-FIN-292,Noor Rahman,Lodging,719.38,2026-09-02,2026-09-19,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-291,Sam Patel,Lodging,1341.23,2026-08-12,2026-09-22,Yes,,Declined,Over the lodging limit of $1200.,Lodging during Kestrelby implementation week
+FIN-292,Noor Rahman,Lodging,719.38,2026-09-02,2026-09-19,Yes,,Approved,,Lodging during Kestrelby implementation week
 FIN-293,Casey Nguyen,Airfare,626.99,2026-10-03,2026-11-15,Yes,,Approved,,Return flight to the Tamsworth office
 FIN-294,Jamie Rossi,Home office equipment,697.36,2026-06-25,2026-08-12,Yes,,Declined,Too high for home office equipment under current policy.,Ergonomic chair
 FIN-295,Morgan Diaz,Home office equipment,238.77,2026-06-04,2026-08-01,Yes,,Approved,,Webcam and microphone
@@ -203,7 +203,7 @@ FIN-301,Tomas Herrera,Training,974.64,2026-06-28,2026-08-27,Yes,,Approved,,"Lead
 FIN-302,Taylor Okafor,Airfare,816.89,2026-07-15,2026-08-10,Yes,,Declined,Upgraded fare isn't covered.,Flight to the Tamsworth customer summit
 FIN-303,Lena Fischer,Lodging,558.37,2026-08-24,2026-09-22,Yes,,Approved,,Lodging during Brackenly implementation week
 FIN-304,Skyler Haddad,Client meals,453.87,2026-09-10,2026-10-08,Yes,,Approved,,"Client dinner, Pellingham account kickoff"
-FIN-305,Jordan Lee,Client meals,1038.97,2026-06-20,2026-07-05,Yes,,Declined,Declined: $1038.97 is above the $500 cap for client meals. Bar charges are outside policy.,"Working dinner with Adatum stakeholders, bar tab included"
+FIN-305,Jordan Lee,Client meals,1038.97,2026-06-20,2026-07-05,Yes,,Declined,Declined: $1038.97 is above the $500 cap for client meals. Bar charges are outside policy.,"Working dinner with Kestrelby stakeholders, bar tab included"
 FIN-306,Emerson Park,Software,75.56,2026-07-08,2026-08-05,Yes,,Approved,,"Screen recording tool, 12 months"
 FIN-307,Jordan Lee,Training,1317.01,2026-10-14,2026-10-16,Yes,,Declined,Missing pre-approval for this course.,Conference ticket: Pellingham summit
 FIN-308,Quinn Harper,Home office equipment,249.43,2026-09-14,2026-10-02,Yes,,Declined,Personal-use items aren't covered.,External monitor for home office
@@ -215,7 +215,7 @@ FIN-313,Dakota Mensah,Lodging,738.65,2026-08-30,2026-09-30,No,,Declined,Please a
 FIN-314,Elliot Brandt,Software,53.96,2026-09-29,2026-10-25,No,,Approved,,Password manager team seat
 FIN-315,Casey Nguyen,Home office equipment,100.33,2026-09-13,2026-10-20,Yes,,Approved,,Webcam and microphone
 FIN-316,Alex Kim,Airfare,788.2,2026-11-07,2026-11-19,Yes,,Approved,,Flights for the Corvale onsite
-FIN-317,Sam Patel,Lodging,190.89,2026-07-06,2026-08-13,Yes,,Approved,,"Hotel, 4 nights, Adatum onsite workshop"
+FIN-317,Sam Patel,Lodging,190.89,2026-07-06,2026-08-13,Yes,,Approved,,"Hotel, 4 nights, Kestrelby onsite workshop"
 FIN-318,Casey Nguyen,Home office equipment,343.46,2026-10-29,2026-11-14,Yes,,Declined,Too high for home office equipment under current policy.,Docking station and cables
 FIN-319,Emerson Park,Airfare,856.85,2026-10-30,2026-10-31,Yes,,Declined,Policy covers economy seats only.,Flight to the Brackenly customer summit
 FIN-320,Alex Kim,Client meals,329.43,2026-09-08,2026-09-09,Yes,,Approved,,Dinner with Pellingham to review the renewal
@@ -224,7 +224,7 @@ FIN-322,Morgan Diaz,Lodging,448.93,2026-09-09,2026-09-17,Yes,,Approved,,"Hotel, 
 FIN-323,Skyler Haddad,Software,134.75,2026-06-11,2026-07-23,Yes,,Approved,,Annual diagram tool licence
 FIN-324,Dakota Mensah,Training,2463.69,2026-06-20,2026-08-03,Yes,,Declined,Declined: $2463.69 is above the $2000 cap for training. Missing pre-approval for this course.,Data analysis certification
 FIN-325,Kai Tanaka,Training,1448.54,2026-08-11,2026-08-16,No,,Declined,Receipt needed for anything over $25. No PA reference on a training request this size.,Cloud architecture course
-FIN-326,Drew Novak,Lodging,1001.58,2026-05-31,2026-07-05,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-326,Drew Novak,Lodging,1001.58,2026-05-31,2026-07-05,Yes,,Approved,,Lodging during Kestrelby implementation week
 FIN-327,Tomas Herrera,Software,36.29,2026-09-16,2026-09-28,Yes,,Approved,,PDF editor licence
 FIN-328,Morgan Diaz,Software,38.76,2026-07-16,2026-07-26,Yes,,Approved,,PDF editor licence
 FIN-329,Rowan Silva,Airfare,740.72,2026-10-06,2026-10-29,Yes,,Approved,,Return flight to the Pellingham office
@@ -247,7 +247,7 @@ FIN-345,Morgan Diaz,Airfare,784.68,2026-09-28,2026-10-27,Yes,,Approved,,Return f
 FIN-346,Hayden Cole,Client meals,252.06,2026-06-23,2026-07-21,Yes,,Approved,,Lunch with the Corvale procurement team
 FIN-347,Reese Romero,Airfare,316.37,2026-05-24,2026-07-07,Yes,,Approved,,Return flight to the Orrindale office
 FIN-348,Parker Moreau,Client meals,709.54,2026-08-02,2026-08-23,Yes,,Declined,Over the client meals limit of $500.,Working dinner with Corvale stakeholders
-FIN-349,Riley Chen,Client meals,256.71,2026-06-02,2026-07-05,Yes,,Approved,,Lunch with the Adatum procurement team
+FIN-349,Riley Chen,Client meals,256.71,2026-06-02,2026-07-05,Yes,,Approved,,Lunch with the Kestrelby procurement team
 FIN-350,Drew Novak,Client meals,266.14,2026-07-20,2026-09-05,Yes,,Approved,,Working dinner with Corvale stakeholders
 FIN-351,Avery Brooks,Client meals,524.26,2026-07-13,2026-08-18,Yes,,Declined,Exceeds policy maximum for this category.,"Client dinner, Orrindale account kickoff"
 FIN-352,Skyler Haddad,Home office equipment,327.71,2026-10-08,2026-11-06,Yes,,Declined,Over the home office equipment limit of $300.,Ergonomic chair
@@ -276,7 +276,7 @@ FIN-374,Riley Chen,Client meals,52.43,2026-08-19,2026-09-02,Yes,,Approved,,Worki
 FIN-375,Skyler Haddad,Client meals,1006.02,2026-11-06,2026-11-08,Yes,,Declined,Exceeds policy maximum for this category. We can't cover the wine on this bill.,"Lunch with the Brackenly procurement team, bar tab included"
 FIN-376,Reese Romero,Client meals,618.13,2026-11-21,2026-11-23,Yes,,Declined,Too high for client meals under current policy. Alcohol isn't reimbursable.,"Lunch with the Orrindale procurement team, bar tab included"
 FIN-377,Noor Rahman,Client meals,164.61,2026-08-21,2026-09-12,Yes,,Approved,,Working dinner with Corvale stakeholders
-FIN-378,Drew Novak,Client meals,415.67,2026-06-13,2026-07-27,Yes,,Approved,,"Client dinner, Adatum account kickoff"
+FIN-378,Drew Novak,Client meals,415.67,2026-06-13,2026-07-27,Yes,,Approved,,"Client dinner, Kestrelby account kickoff"
 FIN-379,Casey Nguyen,Software,170.06,2026-09-02,2026-09-30,Yes,,Approved,,"Screen recording tool, 12 months"
 FIN-380,Skyler Haddad,Software,114.46,2026-08-10,2026-08-24,Yes,,Approved,,"Screen recording tool, 12 months"
 FIN-381,Emerson Park,Training,426.94,2026-07-28,2026-08-07,Yes,,Approved,,Cloud architecture course
@@ -294,17 +294,17 @@ FIN-392,Reese Romero,Home office equipment,440.67,2026-08-24,2026-09-23,Yes,,Dec
 FIN-393,Jamie Rossi,Client meals,255.16,2026-07-11,2026-08-22,No,,Declined,No receipt attached.,Working dinner with Quillmere stakeholders
 FIN-394,Morgan Diaz,Client meals,356,2026-06-20,2026-07-30,Yes,,Approved,,"Client dinner, Halbrook account kickoff"
 FIN-395,Dakota Mensah,Training,1057.54,2026-09-23,2026-10-12,Yes,PA-7124,Approved,,Conference ticket: Brackenly summit
-FIN-396,Drew Novak,Lodging,855.97,2026-06-18,2026-07-01,Yes,,Approved,,"Hotel, 3 nights, Adatum onsite workshop"
+FIN-396,Drew Novak,Lodging,855.97,2026-06-18,2026-07-01,Yes,,Approved,,"Hotel, 3 nights, Kestrelby onsite workshop"
 FIN-397,Dakota Mensah,Lodging,525.55,2026-11-01,2026-11-17,Yes,,Approved,,"Hotel, 2 nights, Pellingham onsite workshop"
 FIN-398,Quinn Harper,Home office equipment,224.93,2026-10-15,2026-10-31,No,,Declined,This looks like a personal purchase.,Ergonomic chair (also using it for gaming at home)
 FIN-399,Elliot Brandt,Home office equipment,317.44,2026-09-03,2026-09-08,Yes,,Declined,Exceeds policy maximum for this category.,Standing desk converter
 FIN-400,Reese Romero,Training,1879.72,2026-09-26,2026-10-24,Yes,,Declined,"Training over $1,000 needs a pre-approval reference.",Cloud architecture course
 FIN-401,Sasha Ivanova,Client meals,71.99,2026-08-19,2026-08-23,Yes,,Declined,Bar charges are outside policy.,"Lunch with the Quillmere procurement team, including wine for the table"
 FIN-402,Reese Romero,Software,160.9,2026-09-27,2026-10-30,Yes,,Approved,,"Screen recording tool, 12 months"
-FIN-403,Taylor Okafor,Lodging,597.02,2026-08-17,2026-09-17,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-403,Taylor Okafor,Lodging,597.02,2026-08-17,2026-09-17,Yes,,Approved,,Lodging during Kestrelby implementation week
 FIN-404,Alex Kim,Client meals,158.61,2026-06-24,2026-07-07,Yes,,Declined,Bar charges are outside policy.,"Working dinner with Quillmere stakeholders, including wine for the table"
 FIN-405,Noor Rahman,Software,104.54,2026-08-12,2026-08-31,Yes,,Approved,,PDF editor licence
-FIN-406,Drew Novak,Airfare,940.79,2026-08-29,2026-11-13,No,,Declined,Declined: $940.79 is above the $900 cap for airfare. No receipt attached. Too late: outside the 60-day submission window.,Flight to the Adatum customer summit
+FIN-406,Drew Novak,Airfare,940.79,2026-08-29,2026-11-13,No,,Declined,Declined: $940.79 is above the $900 cap for airfare. No receipt attached. Too late: outside the 60-day submission window.,Flight to the Kestrelby customer summit
 FIN-407,Sasha Ivanova,Home office equipment,53.72,2026-09-18,2026-09-25,Yes,,Declined,Not a business expense.,Webcam and microphone (also using it for gaming at home)
 FIN-408,Casey Nguyen,Software,160.6,2026-08-02,2026-08-24,Yes,,Approved,,PDF editor licence
 FIN-409,Kai Tanaka,Client meals,630.21,2026-10-20,2026-11-13,Yes,,Declined,Exceeds policy maximum for this category.,Dinner with Halbrook to review the renewal
@@ -317,10 +317,10 @@ FIN-415,Tomas Herrera,Client meals,212.88,2026-09-13,2026-10-07,Yes,,Approved,,D
 FIN-416,Casey Nguyen,Training,2168.41,2026-09-28,2026-11-05,Yes,PA-6327,Declined,Too high for training under current policy.,Conference ticket: Tamsworth summit
 FIN-417,Parker Moreau,Software,170.79,2026-07-05,2026-07-28,Yes,,Approved,,Annual diagram tool licence
 FIN-418,Sasha Ivanova,Home office equipment,148.57,2026-09-04,2026-10-07,Yes,,Approved,,Standing desk converter
-FIN-419,Casey Nguyen,Training,1155.07,2026-08-15,2026-11-20,Yes,,Declined,"Past the submission deadline. Training over $1,000 needs a pre-approval reference.",Conference ticket: Adatum summit
-FIN-420,Kai Tanaka,Client meals,94.4,2026-08-28,2026-09-02,Yes,,Approved,,"Client dinner, Adatum account kickoff"
+FIN-419,Casey Nguyen,Training,1155.07,2026-08-15,2026-11-20,Yes,,Declined,"Past the submission deadline. Training over $1,000 needs a pre-approval reference.",Conference ticket: Kestrelby summit
+FIN-420,Kai Tanaka,Client meals,94.4,2026-08-28,2026-09-02,Yes,,Approved,,"Client dinner, Kestrelby account kickoff"
 FIN-421,Hayden Cole,Airfare,706.9,2026-09-14,2026-10-19,Yes,,Approved,,Flights for the Orrindale onsite
-FIN-422,Morgan Diaz,Airfare,960.83,2026-09-06,2026-11-12,Yes,,Declined,Too high for airfare under current policy. Submitted 67 days after the expense; the window is 60 days.,Flights for the Adatum onsite
+FIN-422,Morgan Diaz,Airfare,960.83,2026-09-06,2026-11-12,Yes,,Declined,Too high for airfare under current policy. Submitted 67 days after the expense; the window is 60 days.,Flights for the Kestrelby onsite
 FIN-423,Taylor Okafor,Lodging,452.32,2026-08-14,2026-09-16,Yes,,Approved,,"Hotel, 1 nights, Orrindale onsite workshop"
 FIN-424,Alex Kim,Lodging,404.78,2026-07-27,2026-08-27,Yes,,Approved,,"Hotel for the Brackenly quarterly review, 4 nights"
 FIN-425,Sam Patel,Training,334.97,2026-09-06,2026-10-01,Yes,,Approved,,Cloud architecture course
@@ -330,7 +330,7 @@ FIN-428,Tomas Herrera,Client meals,285.53,2026-09-20,2026-11-03,Yes,,Approved,,D
 FIN-429,Jamie Rossi,Airfare,477.73,2026-07-06,2026-08-27,Yes,,Approved,,Flights for the Brackenly onsite
 FIN-430,Hayden Cole,Client meals,534.23,2026-06-17,2026-07-09,Yes,,Declined,Exceeds policy maximum for this category.,"Client dinner, Corvale account kickoff"
 FIN-431,Dakota Mensah,Airfare,1089.93,2026-10-12,2026-11-09,Yes,,Declined,Too high for airfare under current policy. Policy covers economy seats only.,Flight to the Tamsworth customer summit
-FIN-432,Jamie Rossi,Client meals,266.07,2026-08-22,2026-09-24,Yes,,Declined,We can't cover the wine on this bill.,Working dinner with Adatum stakeholders
+FIN-432,Jamie Rossi,Client meals,266.07,2026-08-22,2026-09-24,Yes,,Declined,We can't cover the wine on this bill.,Working dinner with Kestrelby stakeholders
 FIN-433,Rowan Silva,Client meals,225.35,2026-08-05,2026-10-04,Yes,,Approved,,Dinner with Corvale to review the renewal
 FIN-434,Reese Romero,Software,50.41,2026-11-19,2026-11-20,Yes,,Approved,,Annual diagram tool licence
 FIN-435,Noor Rahman,Airfare,537.95,2026-06-12,2026-07-30,Yes,,Approved,,Flight to the Pellingham customer summit
@@ -341,13 +341,13 @@ FIN-439,Reese Romero,Client meals,458.97,2026-11-17,2026-11-27,Yes,,Declined,Out
 FIN-440,Jordan Lee,Software,90.9,2026-08-03,2026-09-29,Yes,,Approved,,PDF editor licence
 FIN-441,Parker Moreau,Lodging,500.81,2026-07-28,2026-08-30,Yes,,Approved,,"Hotel for the Brackenly quarterly review, 4 nights"
 FIN-442,Reese Romero,Client meals,1038.02,2026-10-04,2026-10-18,Yes,,Declined,Too high for client meals under current policy.,"Client dinner, Orrindale account kickoff"
-FIN-443,Parker Moreau,Lodging,584.49,2026-09-09,2026-10-21,No,,Approved,,Lodging during Adatum implementation week
-FIN-444,Quinn Harper,Client meals,915.52,2026-10-07,2026-11-02,Yes,,Declined,We can't cover the wine on this bill.,"Working dinner with Adatum stakeholders, bar tab included"
+FIN-443,Parker Moreau,Lodging,584.49,2026-09-09,2026-10-21,No,,Approved,,Lodging during Kestrelby implementation week
+FIN-444,Quinn Harper,Client meals,915.52,2026-10-07,2026-11-02,Yes,,Declined,We can't cover the wine on this bill.,"Working dinner with Kestrelby stakeholders, bar tab included"
 FIN-445,Tomas Herrera,Lodging,944.88,2026-06-16,2026-07-20,Yes,,Approved,,"Hotel, 2 nights, Tamsworth onsite workshop"
 FIN-446,Quinn Harper,Airfare,680.82,2026-10-15,2026-10-27,Yes,,Approved,,Flights for the Tamsworth onsite
 FIN-447,Dakota Mensah,Client meals,103.28,2026-09-26,2026-10-21,Yes,,Approved,,Dinner with Halbrook to review the renewal
 FIN-448,Elliot Brandt,Airfare,291.68,2026-08-10,2026-08-21,Yes,,Approved,,Return flight to the Corvale office
-FIN-449,Sasha Ivanova,Lodging,963.23,2026-08-23,2026-09-09,Yes,,Approved,,"Hotel for the Adatum quarterly review, 1 nights"
+FIN-449,Sasha Ivanova,Lodging,963.23,2026-08-23,2026-09-09,Yes,,Approved,,"Hotel for the Kestrelby quarterly review, 1 nights"
 FIN-450,Jamie Rossi,Client meals,237.68,2026-08-04,2026-08-11,Yes,,Approved,,"Client dinner, Quillmere account kickoff"
 FIN-451,Elliot Brandt,Home office equipment,176.2,2026-07-18,2026-09-16,Yes,,Approved,,Ergonomic chair
 FIN-452,Riley Chen,Client meals,233.12,2026-11-11,2026-11-25,Yes,,Declined,We can't cover the wine on this bill.,"Lunch with the Pellingham procurement team, bar tab included"
@@ -403,7 +403,7 @@ FIN-501,Reese Romero,Client meals,102.53,2026-11-04,2026-11-27,Yes,,Approved,,Lu
 FIN-502,Lena Fischer,Home office equipment,62.99,2026-08-14,2026-09-30,Yes,,Approved,,Ergonomic chair
 FIN-503,Jordan Lee,Airfare,583.51,2026-10-16,2026-11-01,Yes,,Approved,,Return flight to the Pellingham office
 FIN-504,Quinn Harper,Lodging,312.08,2026-05-19,2026-08-13,No,,Declined,Past the submission deadline.,"Hotel, 1 nights, Tamsworth onsite workshop"
-FIN-505,Lena Fischer,Training,1588,2026-08-26,2026-09-01,Yes,,Declined,Missing pre-approval for this course.,Conference ticket: Adatum summit
+FIN-505,Lena Fischer,Training,1588,2026-08-26,2026-09-01,Yes,,Declined,Missing pre-approval for this course.,Conference ticket: Kestrelby summit
 FIN-506,Casey Nguyen,Lodging,658.19,2026-06-07,2026-07-12,Yes,,Approved,,"Hotel, 1 nights, Orrindale onsite workshop"
 FIN-507,Emerson Park,Software,55.63,2026-11-04,2026-11-18,Yes,,Approved,,Password manager team seat
 FIN-508,Riley Chen,Airfare,225.66,2026-08-20,2026-09-30,Yes,,Approved,,Return flight to the Corvale office
@@ -433,9 +433,9 @@ FIN-531,Riley Chen,Client meals,575.57,2026-07-28,2026-08-17,No,,Declined,Declin
 FIN-532,Kai Tanaka,Training,932.62,2026-06-21,2026-07-15,Yes,,Approved,,Cloud architecture course
 FIN-533,Sasha Ivanova,Client meals,352.44,2026-05-28,2026-07-11,Yes,,Approved,,"Client dinner, Tamsworth account kickoff"
 FIN-534,Rowan Silva,Home office equipment,38.84,2026-06-26,2026-07-08,Yes,,Approved,,Ergonomic chair
-FIN-535,Quinn Harper,Lodging,915.41,2026-09-28,2026-11-12,Yes,,Declined,Please resubmit with more detail.,"Hotel, 3 nights, Adatum onsite workshop"
+FIN-535,Quinn Harper,Lodging,915.41,2026-09-28,2026-11-12,Yes,,Declined,Please resubmit with more detail.,"Hotel, 3 nights, Kestrelby onsite workshop"
 FIN-536,Emerson Park,Client meals,673.19,2026-05-29,2026-07-03,Yes,,Declined,Exceeds policy maximum for this category. Alcohol isn't reimbursable.,"Lunch with the Orrindale procurement team, including wine for the table"
-FIN-537,Jamie Rossi,Client meals,71.7,2026-11-04,2026-11-21,Yes,,Approved,,Dinner with Adatum to review the renewal
+FIN-537,Jamie Rossi,Client meals,71.7,2026-11-04,2026-11-21,Yes,,Approved,,Dinner with Kestrelby to review the renewal
 FIN-538,Morgan Diaz,Client meals,68.82,2026-07-20,2026-08-14,Yes,,Approved,,Working dinner with Quillmere stakeholders
 FIN-539,Noor Rahman,Home office equipment,188.91,2026-07-27,2026-08-12,Yes,,Approved,,Ergonomic chair
 FIN-540,Lena Fischer,Home office equipment,124.11,2026-09-16,2026-10-20,Yes,,Approved,,Standing desk converter
@@ -443,7 +443,7 @@ FIN-541,Quinn Harper,Lodging,956,2026-07-11,2026-09-12,Yes,,Declined,Too late: o
 FIN-542,Parker Moreau,Client meals,364.78,2026-08-12,2026-10-14,Yes,,Declined,Submitted 63 days after the expense; the window is 60 days.,"Client dinner, Quillmere account kickoff"
 FIN-543,Emerson Park,Training,679.24,2026-09-19,2026-11-04,Yes,,Approved,,"Leadership workshop, two days"
 FIN-544,Noor Rahman,Home office equipment,132.42,2026-07-16,2026-09-26,Yes,,Approved,,Docking station and cables
-FIN-545,Drew Novak,Training,596.13,2026-09-16,2026-10-05,Yes,,Approved,,Conference ticket: Adatum summit
+FIN-545,Drew Novak,Training,596.13,2026-09-16,2026-10-05,Yes,,Approved,,Conference ticket: Kestrelby summit
 FIN-546,Parker Moreau,Software,148.38,2026-06-27,2026-07-11,Yes,,Approved,,Password manager team seat
 FIN-547,Parker Moreau,Airfare,557.28,2026-07-11,2026-09-02,Yes,,Approved,,Return flight to the Quillmere office
 FIN-548,Rowan Silva,Client meals,180.46,2026-10-12,2026-10-13,Yes,,Approved,,Working dinner with Tamsworth stakeholders
@@ -453,9 +453,9 @@ FIN-551,Emerson Park,Client meals,59.14,2026-08-13,2026-08-28,Yes,,Approved,,Lun
 FIN-552,Morgan Diaz,Lodging,373.55,2026-10-22,2026-11-24,Yes,,Approved,,"Hotel for the Corvale quarterly review, 1 nights"
 FIN-553,Noor Rahman,Home office equipment,51.92,2026-08-01,2026-08-16,Yes,,Approved,,External monitor for home office
 FIN-554,Lena Fischer,Training,1886.52,2026-09-17,2026-10-31,Yes,PA-9916,Approved,,Conference ticket: Pellingham summit
-FIN-555,Taylor Okafor,Client meals,834.55,2026-07-09,2026-08-04,Yes,,Approved,,"Dinner with Adatum to review the renewal, bar tab included"
+FIN-555,Taylor Okafor,Client meals,834.55,2026-07-09,2026-08-04,Yes,,Approved,,"Dinner with Kestrelby to review the renewal, bar tab included"
 FIN-556,Jordan Lee,Training,195.57,2026-10-28,2026-11-16,Yes,,Approved,,Cloud architecture course
-FIN-557,Jamie Rossi,Lodging,219.45,2026-10-06,2026-11-08,Yes,,Approved,,"Hotel, 2 nights, Adatum onsite workshop"
+FIN-557,Jamie Rossi,Lodging,219.45,2026-10-06,2026-11-08,Yes,,Approved,,"Hotel, 2 nights, Kestrelby onsite workshop"
 FIN-558,Drew Novak,Training,1145.47,2026-09-26,2026-10-10,Yes,,Declined,Missing pre-approval for this course.,Conference ticket: Brackenly summit
 FIN-559,Jordan Lee,Home office equipment,181.87,2026-11-06,2026-11-15,Yes,,Approved,,Webcam and microphone
 FIN-560,Tomas Herrera,Training,1226.92,2026-07-29,2026-08-20,Yes,PA-3786,Approved,,Cloud architecture course
@@ -497,7 +497,7 @@ FIN-595,Morgan Diaz,Home office equipment,333.79,2026-11-12,2026-11-18,Yes,,Decl
 FIN-596,Dakota Mensah,Client meals,429.62,2026-06-09,2026-07-14,Yes,,Approved,,Dinner with Orrindale to review the renewal
 FIN-597,Kai Tanaka,Lodging,1224.06,2026-08-24,2026-10-11,Yes,,Declined,Over the lodging limit of $1200.,"Hotel, 2 nights, Corvale onsite workshop"
 FIN-598,Parker Moreau,Client meals,430.21,2026-09-26,2026-10-22,Yes,,Approved,,Working dinner with Orrindale stakeholders
-FIN-599,Riley Chen,Airfare,711.6,2026-07-24,2026-07-27,Yes,,Approved,,Return flight to the Adatum office
+FIN-599,Riley Chen,Airfare,711.6,2026-07-24,2026-07-27,Yes,,Approved,,Return flight to the Kestrelby office
 FIN-600,Kai Tanaka,Client meals,609.41,2026-05-31,2026-09-24,Yes,,Declined,Declined: $609.41 is above the $500 cap for client meals. Submitted 116 days after the expense; the window is 60 days.,Dinner with Brackenly to review the renewal
 FIN-601,Elliot Brandt,Training,569.75,2026-07-29,2026-08-02,Yes,,Approved,,Cloud architecture course
 FIN-602,Riley Chen,Airfare,1302.34,2026-10-04,2026-10-10,Yes,,Declined,Declined: $1302.34 is above the $900 cap for airfare.,Flight to the Quillmere customer summit
@@ -505,14 +505,14 @@ FIN-603,Rowan Silva,Training,1033.65,2026-09-02,2026-09-16,Yes,,Declined,No PA r
 FIN-604,Emerson Park,Training,1263.23,2026-08-11,2026-11-17,Yes,PA-7140,Declined,Submitted 98 days after the expense; the window is 60 days.,Cloud architecture course
 FIN-605,Sasha Ivanova,Training,921.51,2026-07-19,2026-07-31,Yes,,Approved,,"Leadership workshop, two days"
 FIN-606,Reese Romero,Lodging,731.97,2026-07-10,2026-08-12,No,,Declined,No receipt attached.,"Hotel, 1 nights, Orrindale onsite workshop"
-FIN-607,Tomas Herrera,Training,1235.31,2026-08-05,2026-10-04,Yes,PA-2398,Approved,,Conference ticket: Adatum summit
+FIN-607,Tomas Herrera,Training,1235.31,2026-08-05,2026-10-04,Yes,PA-2398,Approved,,Conference ticket: Kestrelby summit
 FIN-608,Reese Romero,Airfare,264.93,2026-07-09,2026-08-20,Yes,,Approved,,Return flight to the Pellingham office
-FIN-609,Noor Rahman,Client meals,723.64,2026-10-10,2026-10-21,Yes,,Declined,Exceeds policy maximum for this category.,Lunch with the Adatum procurement team
+FIN-609,Noor Rahman,Client meals,723.64,2026-10-10,2026-10-21,Yes,,Declined,Exceeds policy maximum for this category.,Lunch with the Kestrelby procurement team
 FIN-610,Sam Patel,Airfare,331.61,2026-08-07,2026-08-08,No,,Declined,Please attach the receipt and resubmit.,Return flight to the Orrindale office
 FIN-611,Alex Kim,Client meals,228.29,2026-08-28,2026-10-07,Yes,,Declined,Alcohol isn't reimbursable.,"Dinner with Quillmere to review the renewal, including wine for the table"
 FIN-612,Elliot Brandt,Client meals,477.27,2026-09-25,2026-10-31,Yes,,Declined,We can't cover the wine on this bill.,"Working dinner with Pellingham stakeholders, bar tab included"
 FIN-613,Drew Novak,Client meals,433.34,2026-06-19,2026-09-14,No,,Declined,Receipt needed for anything over $25.,"Client dinner, Orrindale account kickoff"
-FIN-614,Noor Rahman,Lodging,581.06,2026-09-03,2026-09-18,Yes,,Approved,,"Hotel for the Adatum quarterly review, 3 nights"
+FIN-614,Noor Rahman,Lodging,581.06,2026-09-03,2026-09-18,Yes,,Approved,,"Hotel for the Kestrelby quarterly review, 3 nights"
 FIN-615,Riley Chen,Lodging,528.57,2026-09-18,2026-09-22,Yes,,Approved,,Lodging during Halbrook implementation week
 FIN-616,Tomas Herrera,Training,273.45,2026-08-15,2026-09-01,Yes,,Approved,,Conference ticket: Corvale summit
 FIN-617,Avery Brooks,Client meals,255.93,2026-05-16,2026-07-22,Yes,,Declined,Submitted 67 days after the expense; the window is 60 days.,Working dinner with Corvale stakeholders
@@ -536,7 +536,7 @@ FIN-634,Lena Fischer,Home office equipment,115.3,2026-09-29,2026-10-25,Yes,,Appr
 FIN-635,Jordan Lee,Lodging,703.88,2026-10-18,2026-10-21,Yes,,Approved,,"Hotel for the Quillmere quarterly review, 1 nights"
 FIN-636,Morgan Diaz,Client meals,77.38,2026-07-09,2026-07-24,Yes,,Approved,,Dinner with Halbrook to review the renewal
 FIN-637,Alex Kim,Airfare,555.03,2026-10-22,2026-10-27,Yes,,Approved,,Return flight to the Orrindale office
-FIN-638,Morgan Diaz,Airfare,485.37,2026-11-19,2026-11-22,Yes,,Approved,,Flight to the Adatum customer summit
+FIN-638,Morgan Diaz,Airfare,485.37,2026-11-19,2026-11-22,Yes,,Approved,,Flight to the Kestrelby customer summit
 FIN-639,Dakota Mensah,Software,72.72,2026-08-27,2026-10-05,Yes,,Approved,,PDF editor licence
 FIN-640,Avery Brooks,Airfare,241.3,2026-07-10,2026-07-26,Yes,,Approved,,Flight to the Orrindale customer summit
 FIN-641,Alex Kim,Home office equipment,186.7,2026-07-31,2026-08-29,Yes,,Approved,,Standing desk converter
@@ -562,12 +562,12 @@ FIN-660,Noor Rahman,Client meals,316.42,2026-10-06,2026-10-16,Yes,,Approved,,Lun
 FIN-661,Sasha Ivanova,Client meals,77.82,2026-09-28,2026-11-03,Yes,,Declined,No receipt attached.,Lunch with the Pellingham procurement team
 FIN-662,Casey Nguyen,Home office equipment,143.19,2026-10-03,2026-10-13,Yes,,Approved,,Webcam and microphone
 FIN-663,Rowan Silva,Software,160.8,2026-10-28,2026-11-19,Yes,,Approved,,Annual diagram tool licence
-FIN-664,Casey Nguyen,Client meals,662.55,2026-08-06,2026-08-09,Yes,,Declined,Too high for client meals under current policy.,Working dinner with Adatum stakeholders
+FIN-664,Casey Nguyen,Client meals,662.55,2026-08-06,2026-08-09,Yes,,Declined,Too high for client meals under current policy.,Working dinner with Kestrelby stakeholders
 FIN-665,Hayden Cole,Training,1270.39,2026-07-22,2026-08-06,Yes,,Declined,Missing pre-approval for this course.,Cloud architecture course
 FIN-666,Elliot Brandt,Home office equipment,269.9,2026-10-03,2026-10-05,No,,Declined,No receipt attached. Personal-use items aren't covered.,Docking station and cables
 FIN-667,Morgan Diaz,Training,857.58,2026-10-02,2026-10-15,Yes,,Approved,,Data analysis certification
 FIN-668,Parker Moreau,Client meals,252.36,2026-10-31,2026-11-05,Yes,,Approved,,Lunch with the Brackenly procurement team
-FIN-669,Sasha Ivanova,Lodging,567.19,2026-09-07,2026-09-19,Yes,,Declined,No receipt attached.,"Hotel, 1 nights, Adatum onsite workshop"
+FIN-669,Sasha Ivanova,Lodging,567.19,2026-09-07,2026-09-19,Yes,,Declined,No receipt attached.,"Hotel, 1 nights, Kestrelby onsite workshop"
 FIN-670,Avery Brooks,Airfare,151.35,2026-08-30,2026-09-30,Yes,,Approved,,Return flight to the Corvale office
 FIN-671,Riley Chen,Training,924.23,2026-09-25,2026-10-16,Yes,PA-7182,Approved,,Cloud architecture course
 FIN-672,Jordan Lee,Airfare,259.83,2026-06-15,2026-07-15,Yes,,Approved,,Return flight to the Brackenly office
@@ -609,7 +609,7 @@ FIN-707,Quinn Harper,Lodging,586.14,2026-09-28,2026-10-04,Yes,,Approved,,"Hotel,
 FIN-708,Emerson Park,Home office equipment,426.92,2026-08-02,2026-09-09,Yes,,Declined,Too high for home office equipment under current policy.,External monitor for home office
 FIN-709,Sasha Ivanova,Home office equipment,405.78,2026-08-17,2026-09-15,Yes,,Declined,Exceeds policy maximum for this category.,External monitor for home office
 FIN-710,Tomas Herrera,Client meals,978.89,2026-10-08,2026-11-09,Yes,,Declined,Declined: $978.89 is above the $500 cap for client meals.,Dinner with Quillmere to review the renewal
-FIN-711,Reese Romero,Client meals,84.64,2026-07-02,2026-07-11,Yes,,Approved,,"Client dinner, Adatum account kickoff"
+FIN-711,Reese Romero,Client meals,84.64,2026-07-02,2026-07-11,Yes,,Approved,,"Client dinner, Kestrelby account kickoff"
 FIN-712,Kai Tanaka,Training,423.58,2026-08-20,2026-10-29,Yes,,Declined,Too late: outside the 60-day submission window.,Data analysis certification
 FIN-713,Quinn Harper,Home office equipment,347.95,2026-08-25,2026-09-13,Yes,,Declined,Exceeds policy maximum for this category.,Webcam and microphone
 FIN-714,Quinn Harper,Lodging,283.67,2026-09-25,2026-10-28,Yes,,Approved,,"Hotel, 2 nights, Quillmere onsite workshop"
@@ -639,15 +639,15 @@ FIN-737,Reese Romero,Software,149.67,2026-07-07,2026-07-12,Yes,,Approved,,Annual
 FIN-738,Avery Brooks,Client meals,87.68,2026-08-26,2026-08-27,Yes,,Approved,,"Working dinner with Corvale stakeholders, including wine for the table"
 FIN-739,Skyler Haddad,Home office equipment,336.6,2026-09-22,2026-10-27,Yes,,Declined,Exceeds policy maximum for this category.,External monitor for home office
 FIN-740,Dakota Mensah,Training,1423.9,2026-08-25,2026-09-17,Yes,,Declined,No PA reference on a training request this size.,"Leadership workshop, two days"
-FIN-741,Casey Nguyen,Client meals,452.3,2026-05-22,2026-07-08,Yes,,Declined,Bar charges are outside policy.,"Lunch with the Adatum procurement team, including wine for the table"
+FIN-741,Casey Nguyen,Client meals,452.3,2026-05-22,2026-07-08,Yes,,Declined,Bar charges are outside policy.,"Lunch with the Kestrelby procurement team, including wine for the table"
 FIN-742,Sasha Ivanova,Client meals,44.96,2026-08-24,2026-10-10,Yes,,Approved,,Dinner with Orrindale to review the renewal
 FIN-743,Casey Nguyen,Home office equipment,327.69,2026-06-23,2026-07-09,Yes,,Declined,Over the home office equipment limit of $300.,Docking station and cables
-FIN-744,Reese Romero,Training,177.41,2026-06-22,2026-08-03,Yes,PA-4441,Approved,,Conference ticket: Adatum summit
+FIN-744,Reese Romero,Training,177.41,2026-06-22,2026-08-03,Yes,PA-4441,Approved,,Conference ticket: Kestrelby summit
 FIN-745,Kai Tanaka,Client meals,102.17,2026-06-03,2026-07-26,Yes,,Approved,,Lunch with the Orrindale procurement team
 FIN-746,Taylor Okafor,Client meals,293.63,2026-11-06,2026-11-16,Yes,,Approved,,"Client dinner, Orrindale account kickoff"
 FIN-747,Parker Moreau,Home office equipment,691.62,2026-06-06,2026-07-15,Yes,,Declined,Too high for home office equipment under current policy.,Docking station and cables
 FIN-748,Parker Moreau,Training,618.88,2026-10-18,2026-11-21,Yes,,Approved,,"Leadership workshop, two days"
-FIN-749,Sam Patel,Client meals,238.86,2026-06-20,2026-08-09,Yes,,Approved,,Working dinner with Adatum stakeholders
+FIN-749,Sam Patel,Client meals,238.86,2026-06-20,2026-08-09,Yes,,Approved,,Working dinner with Kestrelby stakeholders
 FIN-750,Avery Brooks,Training,1065.76,2026-08-26,2026-09-30,Yes,PA-2677,Approved,,Data analysis certification
 FIN-751,Drew Novak,Home office equipment,284.46,2026-08-06,2026-08-13,Yes,,Declined,No receipt attached.,Webcam and microphone
 FIN-752,Casey Nguyen,Airfare,236.59,2026-10-04,2026-11-05,Yes,,Approved,,Return flight to the Pellingham office
@@ -690,19 +690,19 @@ FIN-788,Lena Fischer,Training,1285.44,2026-08-24,2026-09-29,Yes,,Approved,,"Lead
 FIN-789,Taylor Okafor,Lodging,778.72,2026-08-05,2026-08-18,Yes,,Approved,,Lodging during Brackenly implementation week
 FIN-790,Parker Moreau,Home office equipment,23.19,2026-07-18,2026-08-09,Yes,,Approved,,Ergonomic chair
 FIN-791,Noor Rahman,Client meals,453.74,2026-08-04,2026-08-22,Yes,,Approved,,"Client dinner, Corvale account kickoff"
-FIN-792,Lena Fischer,Training,1887.18,2026-08-10,2026-09-08,No,PA-7697,Declined,Receipt needed for anything over $25.,Conference ticket: Adatum summit
+FIN-792,Lena Fischer,Training,1887.18,2026-08-10,2026-09-08,No,PA-7697,Declined,Receipt needed for anything over $25.,Conference ticket: Kestrelby summit
 FIN-793,Casey Nguyen,Training,710.6,2026-08-20,2026-10-15,Yes,,Approved,,"Leadership workshop, two days"
 FIN-794,Reese Romero,Training,956.66,2026-07-03,2026-08-31,Yes,,Approved,,Cloud architecture course
 FIN-795,Tomas Herrera,Airfare,479.99,2026-10-05,2026-11-12,No,,Declined,Please attach the receipt and resubmit.,Return flight to the Corvale office
 FIN-796,Kai Tanaka,Training,844.41,2026-05-30,2026-08-13,Yes,PA-4890,Approved,,Data analysis certification
 FIN-797,Morgan Diaz,Client meals,76.01,2026-08-30,2026-10-01,Yes,,Approved,,Working dinner with Corvale stakeholders
-FIN-798,Dakota Mensah,Lodging,1032.09,2026-09-03,2026-09-13,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-798,Dakota Mensah,Lodging,1032.09,2026-09-03,2026-09-13,Yes,,Approved,,Lodging during Kestrelby implementation week
 FIN-799,Taylor Okafor,Training,1057.62,2026-09-02,2026-09-17,Yes,PA-5059,Approved,,Conference ticket: Brackenly summit
 FIN-800,Reese Romero,Home office equipment,265.33,2026-09-15,2026-10-03,No,,Declined,No receipt attached.,Webcam and microphone
 FIN-801,Rowan Silva,Client meals,414.67,2026-06-13,2026-08-17,Yes,,Declined,Too late: outside the 60-day submission window.,Working dinner with Halbrook stakeholders
 FIN-802,Noor Rahman,Client meals,96.32,2026-04-20,2026-07-11,Yes,,Declined,Past the submission deadline.,Dinner with Tamsworth to review the renewal
 FIN-803,Alex Kim,Lodging,712.02,2026-10-03,2026-11-27,Yes,,Approved,,Lodging during Corvale implementation week
-FIN-804,Riley Chen,Lodging,443.48,2026-07-03,2026-09-08,Yes,,Declined,Submitted 67 days after the expense; the window is 60 days.,Lodging during Adatum implementation week
+FIN-804,Riley Chen,Lodging,443.48,2026-07-03,2026-09-08,Yes,,Declined,Submitted 67 days after the expense; the window is 60 days.,Lodging during Kestrelby implementation week
 FIN-805,Dakota Mensah,Software,106.58,2026-10-01,2026-10-05,Yes,,Approved,,"Screen recording tool, 12 months"
 FIN-806,Skyler Haddad,Home office equipment,263.56,2026-08-27,2026-08-30,Yes,,Declined,This looks like a personal purchase.,Standing desk converter
 FIN-807,Rowan Silva,Client meals,238.14,2026-09-09,2026-10-01,Yes,,Approved,,"Client dinner, Tamsworth account kickoff"
@@ -729,7 +729,7 @@ FIN-827,Sam Patel,Training,1416.14,2026-10-30,2026-11-02,Yes,PA-9176,Approved,,C
 FIN-828,Jamie Rossi,Client meals,640.41,2026-11-01,2026-11-14,Yes,,Declined,Exceeds policy maximum for this category. Bar charges are outside policy.,Working dinner with Brackenly stakeholders
 FIN-829,Parker Moreau,Airfare,639.18,2026-09-18,2026-10-04,Yes,,Approved,,Flight to the Quillmere customer summit
 FIN-830,Alex Kim,Airfare,451.06,2026-09-15,2026-09-30,Yes,,Approved,,Return flight to the Quillmere office
-FIN-831,Tomas Herrera,Lodging,698.6,2026-06-11,2026-07-17,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-831,Tomas Herrera,Lodging,698.6,2026-06-11,2026-07-17,Yes,,Approved,,Lodging during Kestrelby implementation week
 FIN-832,Avery Brooks,Lodging,1560.83,2026-06-21,2026-07-21,No,,Declined,Please attach the receipt and resubmit.,"Hotel for the Brackenly quarterly review, 1 nights"
 FIN-833,Casey Nguyen,Airfare,715.55,2026-07-07,2026-08-11,Yes,,Declined,Economy only under the travel policy.,"Flights for the Brackenly onsite, business class"
 FIN-834,Quinn Harper,Client meals,40.88,2026-10-08,2026-10-11,Yes,,Approved,,Lunch with the Orrindale procurement team
@@ -737,18 +737,18 @@ FIN-835,Hayden Cole,Home office equipment,294.06,2026-09-18,2026-10-23,Yes,,Appr
 FIN-836,Dakota Mensah,Home office equipment,129.09,2026-09-25,2026-10-13,Yes,,Approved,,Webcam and microphone
 FIN-837,Skyler Haddad,Home office equipment,35.74,2026-09-05,2026-09-19,Yes,,Approved,,Webcam and microphone
 FIN-838,Riley Chen,Client meals,265.88,2026-07-21,2026-08-11,Yes,,Approved,,Lunch with the Quillmere procurement team
-FIN-839,Jamie Rossi,Client meals,265.12,2026-06-15,2026-07-16,Yes,,Approved,,Lunch with the Adatum procurement team
+FIN-839,Jamie Rossi,Client meals,265.12,2026-06-15,2026-07-16,Yes,,Approved,,Lunch with the Kestrelby procurement team
 FIN-840,Casey Nguyen,Lodging,783.11,2026-06-16,2026-07-26,Yes,,Approved,,Lodging during Brackenly implementation week
 FIN-841,Reese Romero,Training,520.23,2026-07-25,2026-09-07,Yes,,Approved,,Conference ticket: Corvale summit
 FIN-842,Rowan Silva,Software,99.86,2026-07-28,2026-08-21,Yes,,Approved,,Annual diagram tool licence
 FIN-843,Sam Patel,Home office equipment,110.67,2026-08-08,2026-08-13,Yes,,Approved,,Standing desk converter
 FIN-844,Jordan Lee,Software,127.23,2026-08-15,2026-08-20,Yes,,Approved,,Annual diagram tool licence
 FIN-845,Emerson Park,Home office equipment,442.6,2026-07-25,2026-09-03,No,,Declined,Please attach the receipt and resubmit.,Standing desk converter
-FIN-846,Sam Patel,Training,1171.07,2026-08-03,2026-09-14,Yes,,Declined,No PA reference on a training request this size.,Conference ticket: Adatum summit
+FIN-846,Sam Patel,Training,1171.07,2026-08-03,2026-09-14,Yes,,Declined,No PA reference on a training request this size.,Conference ticket: Kestrelby summit
 FIN-847,Jordan Lee,Airfare,545.5,2026-06-22,2026-07-16,Yes,,Approved,,Flights for the Pellingham onsite
-FIN-848,Parker Moreau,Airfare,797.45,2026-06-12,2026-07-12,Yes,,Declined,Upgraded fare isn't covered.,"Flight to the Adatum customer summit, upgraded seat"
+FIN-848,Parker Moreau,Airfare,797.45,2026-06-12,2026-07-12,Yes,,Declined,Upgraded fare isn't covered.,"Flight to the Kestrelby customer summit, upgraded seat"
 FIN-849,Taylor Okafor,Client meals,470.94,2026-08-22,2026-09-20,Yes,,Approved,,"Client dinner, Pellingham account kickoff"
-FIN-850,Alex Kim,Client meals,326.76,2026-09-16,2026-10-04,Yes,,Approved,,Working dinner with Adatum stakeholders
+FIN-850,Alex Kim,Client meals,326.76,2026-09-16,2026-10-04,Yes,,Approved,,Working dinner with Kestrelby stakeholders
 FIN-851,Taylor Okafor,Training,534.21,2026-09-11,2026-11-10,Yes,,Approved,,Conference ticket: Brackenly summit
 FIN-852,Sasha Ivanova,Client meals,435.24,2026-08-03,2026-09-27,Yes,,Approved,,Lunch with the Orrindale procurement team
 FIN-853,Quinn Harper,Airfare,347.94,2026-10-14,2026-11-05,Yes,,Approved,,Flights for the Tamsworth onsite
@@ -795,14 +795,14 @@ FIN-893,Kai Tanaka,Training,1666.89,2026-10-23,2026-11-28,Yes,PA-5365,Approved,,
 FIN-894,Elliot Brandt,Lodging,838.25,2026-07-23,2026-07-29,Yes,,Approved,,Lodging during Brackenly implementation week
 FIN-895,Casey Nguyen,Client meals,749.77,2026-06-02,2026-07-25,Yes,,Declined,Too high for client meals under current policy.,Dinner with Pellingham to review the renewal
 FIN-896,Avery Brooks,Client meals,275.62,2026-06-19,2026-08-06,Yes,,Approved,,"Client dinner, Brackenly account kickoff"
-FIN-897,Taylor Okafor,Client meals,195.36,2026-08-27,2026-10-10,Yes,,Approved,,"Client dinner, Adatum account kickoff"
+FIN-897,Taylor Okafor,Client meals,195.36,2026-08-27,2026-10-10,Yes,,Approved,,"Client dinner, Kestrelby account kickoff"
 FIN-898,Dakota Mensah,Training,1470.72,2026-10-01,2026-11-11,Yes,PA-7324,Approved,,Cloud architecture course
 FIN-899,Rowan Silva,Lodging,334.46,2026-07-09,2026-08-23,Yes,,Approved,,"Hotel for the Tamsworth quarterly review, 3 nights"
 FIN-900,Skyler Haddad,Client meals,454.75,2026-08-29,2026-09-14,Yes,,Approved,,Lunch with the Brackenly procurement team
 FIN-901,Jamie Rossi,Home office equipment,305.79,2026-07-02,2026-08-12,Yes,,Declined,Over the home office equipment limit of $300.,Docking station and cables
 FIN-902,Alex Kim,Software,129.37,2026-09-16,2026-09-17,Yes,,Approved,,"Screen recording tool, 12 months"
 FIN-903,Hayden Cole,Home office equipment,106.32,2026-10-03,2026-11-15,Yes,,Approved,,External monitor for home office
-FIN-904,Tomas Herrera,Lodging,307.92,2026-08-13,2026-09-07,Yes,,Approved,,"Hotel for the Adatum quarterly review, 1 nights"
+FIN-904,Tomas Herrera,Lodging,307.92,2026-08-13,2026-09-07,Yes,,Approved,,"Hotel for the Kestrelby quarterly review, 1 nights"
 FIN-905,Reese Romero,Home office equipment,499.72,2026-07-13,2026-08-02,Yes,,Declined,Declined: $499.72 is above the $300 cap for home office equipment. This looks like a personal purchase.,External monitor for home office (also using it for gaming at home)
 FIN-906,Quinn Harper,Lodging,706.32,2026-07-02,2026-07-10,Yes,,Approved,,Lodging during Pellingham implementation week
 FIN-907,Dakota Mensah,Airfare,355.21,2026-07-25,2026-09-25,Yes,,Declined,Too late: outside the 60-day submission window.,Flight to the Orrindale customer summit
@@ -843,7 +843,7 @@ FIN-941,Rowan Silva,Client meals,48.82,2026-10-01,2026-10-05,Yes,,Approved,,Lunc
 FIN-942,Tomas Herrera,Lodging,636.33,2026-10-12,2026-10-14,Yes,,Approved,,"Hotel, 2 nights, Tamsworth onsite workshop"
 FIN-943,Drew Novak,Home office equipment,53.02,2026-08-04,2026-08-28,Yes,,Approved,,External monitor for home office
 FIN-944,Reese Romero,Lodging,670.26,2026-09-03,2026-09-05,Yes,,Approved,,"Hotel for the Brackenly quarterly review, 4 nights"
-FIN-945,Dakota Mensah,Airfare,475.33,2026-03-27,2026-07-04,Yes,,Declined,Too late: outside the 60-day submission window.,Flights for the Adatum onsite
+FIN-945,Dakota Mensah,Airfare,475.33,2026-03-27,2026-07-04,Yes,,Declined,Too late: outside the 60-day submission window.,Flights for the Kestrelby onsite
 FIN-946,Lena Fischer,Training,1234.47,2026-10-10,2026-10-28,Yes,PA-8537,Approved,,Data analysis certification
 FIN-947,Rowan Silva,Client meals,202.87,2026-07-24,2026-08-24,Yes,,Approved,,Lunch with the Corvale procurement team
 FIN-948,Noor Rahman,Airfare,351.15,2026-07-03,2026-07-25,Yes,,Approved,,Return flight to the Brackenly office
@@ -856,7 +856,7 @@ FIN-954,Jamie Rossi,Client meals,209.04,2026-07-08,2026-10-16,Yes,,Declined,Alco
 FIN-955,Sam Patel,Training,2183.3,2026-07-30,2026-08-31,Yes,,Declined,Over the training limit of $2000.,"Leadership workshop, two days"
 FIN-956,Alex Kim,Lodging,199.21,2026-06-08,2026-07-21,No,,Declined,No receipt attached.,"Hotel, 1 nights, Quillmere onsite workshop"
 FIN-957,Riley Chen,Software,53.22,2026-08-29,2026-10-11,Yes,,Approved,,Annual diagram tool licence
-FIN-958,Jamie Rossi,Client meals,643.96,2026-09-24,2026-10-19,Yes,,Declined,Over the client meals limit of $500.,Lunch with the Adatum procurement team
+FIN-958,Jamie Rossi,Client meals,643.96,2026-09-24,2026-10-19,Yes,,Declined,Over the client meals limit of $500.,Lunch with the Kestrelby procurement team
 FIN-959,Drew Novak,Software,289.28,2026-10-12,2026-11-12,Yes,,Declined,Exceeds policy maximum for this category.,PDF editor licence
 FIN-960,Sam Patel,Lodging,572.69,2026-10-30,2026-11-16,Yes,,Approved,,"Hotel for the Brackenly quarterly review, 1 nights"
 FIN-961,Casey Nguyen,Client meals,399.93,2026-09-24,2026-10-04,Yes,,Approved,,Lunch with the Orrindale procurement team
@@ -904,22 +904,22 @@ FIN-1002,Avery Brooks,Airfare,291.96,2026-07-18,2026-08-20,No,,Declined,Receipt 
 FIN-1003,Noor Rahman,Client meals,88.45,2026-07-14,2026-08-10,Yes,,Approved,,Lunch with the Orrindale procurement team
 FIN-1004,Reese Romero,Client meals,402.1,2026-08-16,2026-08-21,Yes,,Approved,,Dinner with Brackenly to review the renewal
 FIN-1005,Sasha Ivanova,Training,1351.43,2026-08-31,2026-09-25,Yes,,Declined,No PA reference on a training request this size.,Conference ticket: Tamsworth summit
-FIN-1006,Sasha Ivanova,Lodging,1118.45,2026-07-20,2026-07-29,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-1006,Sasha Ivanova,Lodging,1118.45,2026-07-20,2026-07-29,Yes,,Approved,,Lodging during Kestrelby implementation week
 FIN-1007,Drew Novak,Client meals,196.33,2026-10-12,2026-10-28,Yes,,Approved,,Working dinner with Brackenly stakeholders
-FIN-1008,Hayden Cole,Client meals,974.34,2026-08-25,2026-10-09,Yes,,Declined,Over the client meals limit of $500.,Lunch with the Adatum procurement team
+FIN-1008,Hayden Cole,Client meals,974.34,2026-08-25,2026-10-09,Yes,,Declined,Over the client meals limit of $500.,Lunch with the Kestrelby procurement team
 FIN-1009,Riley Chen,Client meals,623.2,2026-07-10,2026-08-21,Yes,,Declined,Exceeds policy maximum for this category.,Dinner with Orrindale to review the renewal
 FIN-1010,Skyler Haddad,Client meals,287.21,2026-08-24,2026-09-01,Yes,,Approved,,"Client dinner, Tamsworth account kickoff"
 FIN-1011,Sam Patel,Training,829.77,2026-06-14,2026-07-01,Yes,,Approved,,"Leadership workshop, two days"
 FIN-1012,Noor Rahman,Home office equipment,538.06,2026-08-28,2026-10-12,Yes,,Declined,Over the home office equipment limit of $300.,Standing desk converter
 FIN-1013,Emerson Park,Home office equipment,141.91,2026-06-23,2026-07-13,Yes,,Approved,,Webcam and microphone
-FIN-1014,Skyler Haddad,Client meals,600.38,2026-08-16,2026-11-08,Yes,,Declined,Over the client meals limit of $500. Past the submission deadline.,Lunch with the Adatum procurement team
-FIN-1015,Emerson Park,Lodging,742.32,2026-09-12,2026-09-17,Yes,,Approved,,"Hotel, 3 nights, Adatum onsite workshop"
+FIN-1014,Skyler Haddad,Client meals,600.38,2026-08-16,2026-11-08,Yes,,Declined,Over the client meals limit of $500. Past the submission deadline.,Lunch with the Kestrelby procurement team
+FIN-1015,Emerson Park,Lodging,742.32,2026-09-12,2026-09-17,Yes,,Approved,,"Hotel, 3 nights, Kestrelby onsite workshop"
 FIN-1016,Hayden Cole,Client meals,376.2,2026-08-29,2026-09-20,Yes,,Declined,Bar charges are outside policy.,"Dinner with Halbrook to review the renewal, bar tab included"
 FIN-1017,Avery Brooks,Airfare,539.06,2026-07-01,2026-08-01,Yes,,Approved,,Flight to the Tamsworth customer summit
 FIN-1018,Alex Kim,Training,1170.79,2026-07-13,2026-07-19,Yes,PA-8950,Approved,,Cloud architecture course
 FIN-1019,Dakota Mensah,Client meals,473.53,2026-07-27,2026-07-29,Yes,,Declined,Alcohol isn't reimbursable.,"Working dinner with Orrindale stakeholders, including wine for the table"
 FIN-1020,Skyler Haddad,Home office equipment,154.93,2026-07-19,2026-08-19,Yes,,Approved,,Standing desk converter
-FIN-1021,Jamie Rossi,Client meals,554.59,2026-06-05,2026-07-12,Yes,,Declined,Too high for client meals under current policy.,"Client dinner, Adatum account kickoff"
+FIN-1021,Jamie Rossi,Client meals,554.59,2026-06-05,2026-07-12,Yes,,Declined,Too high for client meals under current policy.,"Client dinner, Kestrelby account kickoff"
 FIN-1022,Emerson Park,Training,549.91,2026-07-18,2026-09-01,Yes,PA-3302,Approved,,"Leadership workshop, two days"
 FIN-1023,Emerson Park,Airfare,764.63,2026-09-01,2026-09-05,Yes,,Approved,,Flight to the Corvale customer summit
 FIN-1024,Drew Novak,Software,41.92,2026-09-20,2026-10-29,Yes,,Approved,,"Screen recording tool, 12 months"
@@ -936,7 +936,7 @@ FIN-1034,Taylor Okafor,Airfare,245.54,2026-09-25,2026-10-02,Yes,,Approved,,Fligh
 FIN-1035,Elliot Brandt,Software,151.44,2026-06-11,2026-07-21,Yes,,Approved,,Annual diagram tool licence
 FIN-1036,Parker Moreau,Home office equipment,135.21,2026-08-22,2026-09-06,Yes,,Approved,,Docking station and cables
 FIN-1037,Reese Romero,Client meals,186.46,2026-07-29,2026-10-24,Yes,,Declined,Submitted 87 days after the expense; the window is 60 days.,"Client dinner, Tamsworth account kickoff"
-FIN-1038,Rowan Silva,Lodging,200.76,2026-09-09,2026-10-06,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-1038,Rowan Silva,Lodging,200.76,2026-09-09,2026-10-06,Yes,,Approved,,Lodging during Kestrelby implementation week
 FIN-1039,Avery Brooks,Home office equipment,62.83,2026-08-02,2026-08-12,Yes,,Approved,,Docking station and cables
 FIN-1040,Riley Chen,Lodging,878.83,2026-05-12,2026-07-03,Yes,,Approved,,"Hotel, 1 nights, Orrindale onsite workshop"
 FIN-1041,Emerson Park,Airfare,683.69,2026-10-04,2026-11-18,Yes,,Approved,,Return flight to the Pellingham office
@@ -954,7 +954,7 @@ FIN-1052,Riley Chen,Client meals,831.28,2026-09-28,2026-11-06,Yes,,Declined,Over
 FIN-1053,Sasha Ivanova,Lodging,559.84,2026-07-04,2026-07-12,Yes,,Approved,,Lodging during Orrindale implementation week
 FIN-1054,Elliot Brandt,Home office equipment,634.73,2026-08-01,2026-08-06,Yes,,Declined,Over the home office equipment limit of $300.,Standing desk converter
 FIN-1055,Drew Novak,Lodging,442.62,2026-06-11,2026-08-09,Yes,,Approved,,"Hotel for the Corvale quarterly review, 4 nights"
-FIN-1056,Kai Tanaka,Airfare,715.08,2026-09-09,2026-10-16,Yes,,Approved,,Flight to the Adatum customer summit
+FIN-1056,Kai Tanaka,Airfare,715.08,2026-09-09,2026-10-16,Yes,,Approved,,Flight to the Kestrelby customer summit
 FIN-1057,Avery Brooks,Airfare,398.4,2026-08-28,2026-09-04,Yes,,Approved,,Flights for the Orrindale onsite
 FIN-1058,Parker Moreau,Client meals,479.16,2026-08-26,2026-08-31,Yes,,Declined,Alcohol isn't reimbursable.,"Dinner with Corvale to review the renewal, including wine for the table"
 FIN-1059,Kai Tanaka,Software,394.96,2026-06-29,2026-08-21,Yes,,Declined,Exceeds policy maximum for this category.,Password manager team seat
@@ -967,7 +967,7 @@ FIN-1065,Sam Patel,Client meals,711.87,2026-08-09,2026-10-26,Yes,,Declined,Too l
 FIN-1066,Noor Rahman,Lodging,1498.93,2026-10-22,2026-11-02,Yes,,Declined,Too high for lodging under current policy.,Lodging during Orrindale implementation week
 FIN-1067,Jamie Rossi,Lodging,457.34,2026-07-09,2026-08-13,Yes,,Approved,,"Hotel, 1 nights, Pellingham onsite workshop"
 FIN-1068,Jamie Rossi,Home office equipment,171.8,2026-11-06,2026-11-27,Yes,,Approved,,Ergonomic chair
-FIN-1069,Noor Rahman,Lodging,742.56,2026-10-10,2026-10-15,Yes,,Approved,,Lodging during Adatum implementation week
+FIN-1069,Noor Rahman,Lodging,742.56,2026-10-10,2026-10-15,Yes,,Approved,,Lodging during Kestrelby implementation week
 FIN-1070,Alex Kim,Home office equipment,246.25,2026-10-28,2026-11-15,No,,Declined,Please attach the receipt and resubmit.,Standing desk converter
 FIN-1071,Riley Chen,Client meals,521.49,2026-07-04,2026-07-07,Yes,,Declined,Declined: $521.49 is above the $500 cap for client meals.,"Client dinner, Halbrook account kickoff"
 FIN-1072,Morgan Diaz,Lodging,1608.62,2026-09-02,2026-09-24,Yes,,Declined,Declined: $1608.62 is above the $1200 cap for lodging.,"Hotel for the Brackenly quarterly review, 1 nights"
@@ -983,7 +983,7 @@ FIN-1081,Dakota Mensah,Home office equipment,215.73,2026-08-11,2026-08-13,Yes,,A
 FIN-1082,Sam Patel,Lodging,407.54,2026-08-15,2026-09-15,Yes,,Approved,,"Hotel for the Quillmere quarterly review, 4 nights"
 FIN-1083,Morgan Diaz,Client meals,223.21,2026-09-06,2026-10-27,Yes,,Approved,,"Dinner with Quillmere to review the renewal, including wine for the table"
 FIN-1084,Avery Brooks,Airfare,162.85,2026-05-05,2026-07-14,Yes,,Declined,Submitted 70 days after the expense; the window is 60 days.,Flights for the Brackenly onsite
-FIN-1085,Tomas Herrera,Client meals,121.5,2026-07-16,2026-08-03,Yes,,Approved,,Dinner with Adatum to review the renewal
+FIN-1085,Tomas Herrera,Client meals,121.5,2026-07-16,2026-08-03,Yes,,Approved,,Dinner with Kestrelby to review the renewal
 FIN-1086,Riley Chen,Lodging,1086.92,2026-09-15,2026-10-04,Yes,,Approved,,Lodging during Corvale implementation week
 FIN-1087,Riley Chen,Training,1219.33,2026-09-10,2026-11-07,Yes,,Declined,No PA reference on a training request this size.,"Leadership workshop, two days"
 FIN-1088,Casey Nguyen,Client meals,660.63,2026-07-19,2026-08-16,Yes,,Declined,Exceeds policy maximum for this category.,Working dinner with Tamsworth stakeholders
@@ -996,7 +996,7 @@ FIN-1094,Sam Patel,Training,393.96,2026-05-29,2026-09-04,Yes,,Declined,Past the 
 FIN-1095,Kai Tanaka,Training,1111.31,2026-11-03,2026-11-17,Yes,PA-3148,Declined,Please resubmit with more detail.,Data analysis certification
 FIN-1096,Quinn Harper,Home office equipment,121.36,2026-08-24,2026-09-18,Yes,,Approved,,External monitor for home office
 FIN-1097,Dakota Mensah,Training,1606.7,2026-09-20,2026-10-14,Yes,PA-1681,Approved,,Data analysis certification
-FIN-1098,Rowan Silva,Client meals,377.74,2026-06-07,2026-07-23,Yes,,Declined,We can't cover the wine on this bill.,Lunch with the Adatum procurement team
+FIN-1098,Rowan Silva,Client meals,377.74,2026-06-07,2026-07-23,Yes,,Declined,We can't cover the wine on this bill.,Lunch with the Kestrelby procurement team
 FIN-1099,Lena Fischer,Software,127.13,2026-08-11,2026-09-01,Yes,,Approved,,"Screen recording tool, 12 months"
 FIN-1100,Emerson Park,Home office equipment,228.8,2026-06-29,2026-07-31,Yes,,Approved,,Ergonomic chair
 FIN-1101,Kai Tanaka,Client meals,927.53,2026-09-19,2026-10-21,Yes,,Approved,,"Client dinner, Tamsworth account kickoff (resubmitted)"
@@ -1007,8 +1007,8 @@ FIN-1105,Casey Nguyen,Home office equipment,343.46,2026-10-29,2026-11-22,Yes,,Ap
 FIN-1106,Morgan Diaz,Training,349.41,2026-09-18,2026-10-10,Yes,PA-8904,Approved,,Conference ticket: Quillmere summit (resubmitted)
 FIN-1107,Parker Moreau,Software,39.7,2026-06-13,2026-09-21,Yes,,Approved,,"Screen recording tool, 12 months (resubmitted)"
 FIN-1108,Alex Kim,Client meals,228.29,2026-08-28,2026-10-09,Yes,,Approved,,"Dinner with Quillmere to review the renewal, including wine for the table (resubmitted)"
-FIN-1109,Hayden Cole,Client meals,974.34,2026-08-25,2026-10-17,Yes,,Approved,,Lunch with the Adatum procurement team (resubmitted)
-FIN-1110,Alex Kim,Client meals,1073.03,2026-08-01,2026-08-25,Yes,,Approved,,Dinner with Adatum to review the renewal (resubmitted)
+FIN-1109,Hayden Cole,Client meals,974.34,2026-08-25,2026-10-17,Yes,,Approved,,Lunch with the Kestrelby procurement team (resubmitted)
+FIN-1110,Alex Kim,Client meals,1073.03,2026-08-01,2026-08-25,Yes,,Approved,,Dinner with Kestrelby to review the renewal (resubmitted)
 FIN-1111,Kai Tanaka,Client meals,609.41,2026-05-31,2026-09-29,Yes,,Approved,,Dinner with Brackenly to review the renewal (resubmitted)
 FIN-1112,Dakota Mensah,Client meals,473.53,2026-07-27,2026-08-07,Yes,,Approved,,"Working dinner with Orrindale stakeholders, including wine for the table (resubmitted)"
 FIN-1113,Sasha Ivanova,Airfare,594.73,2026-08-14,2026-08-31,Yes,,Approved,,Flights for the Quillmere onsite (resubmitted)
@@ -1027,9 +1027,9 @@ FIN-1125,Jamie Rossi,Client meals,562.76,2026-11-10,2026-11-19,Yes,,Approved,,"W
 FIN-1126,Elliot Brandt,Client meals,640,2026-10-24,2026-11-03,Yes,,Declined,Declined: $640.00 is above the $500 cap for client meals.,Dinner with Brackenly to review the renewal
 FIN-1127,Jordan Lee,Software,120,2026-08-28,2026-11-10,Yes,,Declined,Past the submission deadline.,Annual diagram tool licence
 FIN-1128,Riley Chen,Home office equipment,410,2026-10-15,2026-10-20,Yes,,Declined,Declined: $410.00 is above the $300 cap for home office equipment.,Docking station and cables
-FIN-1129,Avery Brooks,Training,1320,2026-09-24,2026-10-02,Yes,,Declined,Missing pre-approval for this course.,Conference ticket: Adatum summit
+FIN-1129,Avery Brooks,Training,1320,2026-09-24,2026-10-02,Yes,,Declined,Missing pre-approval for this course.,Conference ticket: Kestrelby summit
 FIN-1130,Parker Moreau,Client meals,820,2026-11-06,2026-11-12,No,,Declined,Declined: $820.00 is above the $500 cap for client meals. No receipt attached.,Lunch with the Halbrook procurement team
-FIN-1131,Tomas Herrera,Lodging,760,2026-11-10,2026-11-14,Yes,,Declined,No receipt attached.,"Hotel for the Adatum quarterly review, 3 nights"
+FIN-1131,Tomas Herrera,Lodging,760,2026-11-10,2026-11-14,Yes,,Declined,No receipt attached.,"Hotel for the Kestrelby quarterly review, 3 nights"
 FIN-1132,Jordan Lee,Client meals,310,2026-11-15,2026-11-18,Yes,,Declined,Alcohol isn't reimbursable.,"Dinner with Halbrook to review the renewal, bar tab included"
 FIN-1133,Tomas Herrera,Software,650,2026-10-24,2026-11-02,Yes,,Declined,Too high for software under current policy.,"Screen recording tool, 12 months"
 FIN-1134,Lena Fischer,Airfare,1180,2026-10-25,2026-11-06,Yes,,Declined,Exceeds policy maximum for this category.,Flight to the Quillmere customer summit

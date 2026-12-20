@@ -109,7 +109,7 @@ DESCRIPTIONS = {
     "Training": ["Cloud architecture course", "Conference ticket: {c} summit", "Data analysis certification",
                  "Leadership workshop, two days"],
 }
-CLIENTS = ["Orrindale", "Quillmere", "Tamsworth", "Corvale", "Halbrook", "Brackenly", "Adatum", "Pellingham"]
+CLIENTS = ["Orrindale", "Quillmere", "Tamsworth", "Corvale", "Halbrook", "Brackenly", "Kestrelby", "Pellingham"]
 
 HIDDEN_HINTS = {
     "alcohol": [", including wine for the table", ", bar tab included", ""],
