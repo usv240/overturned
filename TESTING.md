@@ -24,7 +24,7 @@ Install link: https://developer.atlassian.com/console/install/7e4ee02b-1b7f-492c
 
 1. On Home, under **Try it on the sample desk**, press **Replay** on S1. This reverses one refused client meals request, with the approver's note.
 2. Press **Open**. The proposed rule change reads "Client meals limit: $500 to $750", with three lines checked by code.
-3. Press **Confirm rule**. The batch is built into four lanes, each request with its reason: **Now a yes**, **Needs a person** (the decline note gives another reason to refuse), **Not owed** and **Already handled**. On the quick desk expect 19 in Now a yes ($12,117.30 owed), 4 in Needs a person, 3 in Already handled and about 40 in Not owed. The batch reads only refused requests in the category the rule changed, client meals. The How it works panel and the site re-decide every refused request on the desk, so their Not owed count is larger (129 on the quick desk, 375 on the full 1,034-request desk); the owed requests are the same.
+3. Press **Confirm rule**. The batch is built into four lanes, each request with its reason: **Now a yes**, **Needs a person** (the decline note gives another reason to refuse), **Not owed** and **Already handled**. On the quick desk the finding line reads "19 earlier requests meet the updated policy, $12,117.30 in all.", and you can expect 19 in Now a yes, 4 in Needs a person, 3 in Already handled and about 40 in Not owed. The batch reads only requests in the category the rule changed, client meals. The How it works panel and the site read the same way, so the site's full 1,034-request desk shows 118 in Not owed; the owed requests are the same.
 4. Press **Approve and reopen** (the button names the count), then **Reopen and notify** in the confirm dialog. The owed requests move to Redress review, each is linked to the reversed request, and each requester gets one portal comment.
 5. To see what a requester sees: open one reopened request in Jira and use its **View request in portal** link. The comment names the policy change.
 6. **Records** now lists the batch: who approved it, the policy versions, and every request with its outcome. Copy it as CSV or JSON.
@@ -56,6 +56,8 @@ On **Setup**, under **Use your own desk**, press **Choose a service project** an
 ## 8. MCP (optional)
 
 A site or organization admin turns on the app's tools once in **Atlassian Administration: Apps, Sites, your site, Connected apps, Overturned**. Then add `https://mcp.atlassian.com/forge/7e4ee02b-1b7f-492c-8081-08848afc96ac` to any MCP client that takes a remote server, sign in when it asks, and choose your site. The Developers tab in the app lists the five tools and runs each one live.
+
+We ran this on 20 Dec 2026 from a plain terminal outside Atlassian against our development site, with the official MCP TypeScript SDK: the client listed the five tools and `find-refused-on-rule` returned the 12 client meals refusals checked against the desk's original rules, 10 of them within the current rule. On a development install Atlassian adds `_development` to each tool name.
 
 ## Public site
 

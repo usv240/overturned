@@ -137,6 +137,16 @@ function describeChange(c, policy = {}) {
       return JSON.stringify(c);
   }
 }
+function touchedCategories(changes, policy) {
+  const cats = /* @__PURE__ */ new Set();
+  for (const c of changes) {
+    if (c.rule === "category_limit") cats.add(c.category);
+    else if (c.rule === "training_preapproval_over") cats.add(referenceCategory(policy));
+    else if (c.rule === "field_rule" && findFieldRule(policy, c.id)?.category) cats.add(findFieldRule(policy, c.id).category);
+    else return null;
+  }
+  return [...cats];
+}
 const EXPLAINS = {
   over_limit: /\b(cap|caps|limit|limits|above|over|exceeds?|exceeding|maximum)\b|\$\s?\d/i,
   no_limit: /\b(no limit|not covered|category)\b/i,
@@ -341,7 +351,9 @@ function previewRedecision(desk, input) {
   const asOf = parseDate(input.asOf, "asOf") ?? (/* @__PURE__ */ new Date()).toISOString().slice(0, 10);
   const byKey = new Map(desk.requests.map((r) => [r.key, r]));
   const reversed = typeof input.reversed === "string" && input.reversed.trim() ? input.reversed.trim() : null;
-  const { rows, counts } = redecideLanes(desk.requests, desk.policy_v1, change, { key: reversed, reversed_on: asOf }, OPTIONS);
+  const cats = touchedCategories(change.changes, desk.policy_v1);
+  const inScope = cats ? desk.requests.filter((r) => cats.includes(r.category)) : desk.requests;
+  const { rows, counts } = redecideLanes(inScope, desk.policy_v1, change, { key: reversed, reversed_on: asOf }, OPTIONS);
   const sample = (lane) => rows.filter((x) => x.lane === lane).slice(0, 5).map((x) => {
     const r = byKey.get(x.key);
     return { key: r.key, requester: r.requester, category: r.category, amount: Number(r.amount), submitted: r.submitted, reason: x.reason };
