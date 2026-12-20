@@ -1,0 +1,27 @@
+Run on 20 Dec 2026 from a terminal outside Atlassian, with the official MCP TypeScript SDK (mcp-client.mjs in the repository). Rows after the fourth are left out and each row is shown on one line; every other field is as returned.
+
+$ node mcp-client.mjs overturned 7e4ee02b-1b7f-492c-8081-08848afc96ac find-refused-on-rule '{"rule":"category_limit","category":"Client meals"}'
+Server: https://mcp.atlassian.com/forge/7e4ee02b-1b7f-492c-8081-08848afc96ac
+Tools:
+  find-refused-on-rule_development
+  preview-redecision_development
+  get-batch_development
+  explain-request_development
+  remediation-summary_development
+
+Calling find-refused-on-rule_development with {"rule":"category_limit","category":"Client meals"}
+{
+  "rule": "category_limit",
+  "category": "Client meals",
+  "checkedAgainst": "policy version 1, the desk's original rules",
+  "currentPolicyVersion": 3,
+  "matched": 12,
+  "withinCurrentRule": 10,
+  "note": "These are requests still refused today. Within the current rule does not mean owed: the date the change applied and the decline note decide that, in a batch. Requests already reopened are no longer refused, so they are not listed; use remediation-summary or get-batch for them."
+}
+first rows:
+  OVT-22: $566.90, $566.90 is over the $500.00 client meals limit; within the current rule
+  OVT-47: $1,038.97, $1,038.97 is over the $500.00 client meals limit
+  OVT-64: $618.13, $618.13 is over the $500.00 client meals limit; within the current rule
+  OVT-83: $591.30, $591.30 is over the $500.00 client meals limit; within the current rule
+  ... 8 more

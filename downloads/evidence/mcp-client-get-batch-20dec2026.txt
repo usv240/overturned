@@ -1,0 +1,119 @@
+Run on 20 Dec 2026 at 14:59 EST from a terminal outside Atlassian, with mcp-client.mjs (official MCP TypeScript SDK) and BRIEF=1, against the development install on our development site, so tool names end in _development.
+Printed as the script prints it, with one change: the Atlassian account id in the hearing entry is replaced by a placeholder. BRIEF=1 shortens strings over 90 characters and lists the first three items of long arrays. Requester names are the site's sample users.
+Command: BRIEF=1 node mcp-client.mjs overturned 7e4ee02b-1b7f-492c-8081-08848afc96ac get-batch '{"batch":"latest"}'
+
+Server: https://mcp.atlassian.com/forge/7e4ee02b-1b7f-492c-8081-08848afc96ac
+Tools:
+  find-refused-on-rule_development
+  preview-redecision_development
+  get-batch_development
+  explain-request_development
+  remediation-summary_development
+
+Calling get-batch_development with {"batch":"latest"}
+{
+  "id": "B-2",
+  "state": "applied",
+  "change": "Client meals limit: $500 to $750",
+  "effectiveFrom": "2026-09-01",
+  "reversedRequest": "OVT-232",
+  "counts": {
+    "Now a yes": 19,
+    "Needs a person": 4,
+    "Not owed": 40,
+    "Already handled": 3
+  },
+  "approved": true,
+  "approvedAt": "2026-12-08T18:28:42.972Z",
+  "applied": {
+    "done": 19,
+    "failed": 0,
+    "skipped": 0,
+    "total": 19
+  },
+  "hearing": [
+    {
+      "at": "2026-12-08T19:04:14.872Z",
+      "by": "[Atlassian account id, removed here]",
+      "source": "rovo",
+      "stance": "conclusion",
+      "suggestedHolds": [],
+      "text": "Recommendation: approve as it stands (already applied). Why: The batch correctly applies t..."
+    }
+  ],
+  "rows": {
+    "owed": [
+      {
+        "key": "OVT-27",
+        "link": "https://one-atlas-jvax.atlassian.net/browse/OVT-27",
+        "summary": "Client meals: Dinner with Northwind to review the renewal",
+        "requester": "Alana Grant",
+        "category": "Client meals",
+        "amount": 614.83,
+        "submitted": "2026-10-24",
+        "reason": "refused because $614.83 is over the $500.00 client meals limit; meets the updated policy",
+        "outcome": "done"
+      },
+      {
+        "key": "OVT-39",
+        "link": "https://one-atlas-jvax.atlassian.net/browse/OVT-39",
+        "summary": "Client meals: Client dinner, Northwind account kickoff",
+        "requester": "Johny Appleseed",
+        "category": "Client meals",
+        "amount": 597.17,
+        "submitted": "2026-11-18",
+        "reason": "refused because $597.17 is over the $500.00 client meals limit; meets the updated policy",
+        "outcome": "done"
+      },
+      {
+        "key": "OVT-63",
+        "link": "https://one-atlas-jvax.atlassian.net/browse/OVT-63",
+        "summary": "Client meals: Client dinner, Northwind account kickoff",
+        "requester": "Alana Grant",
+        "category": "Client meals",
+        "amount": 598.22,
+        "submitted": "2026-10-15",
+        "reason": "refused because $598.22 is over the $500.00 client meals limit; meets the updated policy",
+        "outcome": "done"
+      },
+      "... 16 more"
+    ],
+    "held": [
+      {
+        "key": "OVT-64",
+        "link": "https://one-atlas-jvax.atlassian.net/browse/OVT-64",
+        "summary": "Client meals: Lunch with the Northwind procurement team, bar tab included",
+        "requester": "Adam Miro",
+        "category": "Client meals",
+        "amount": 618.13,
+        "submitted": "2026-11-23",
+        "reason": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\"",
+        "heldBecause": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\""
+      },
+      {
+        "key": "OVT-85",
+        "link": "https://one-atlas-jvax.atlassian.net/browse/OVT-85",
+        "summary": "Client meals: Working dinner with Litware stakeholders",
+        "requester": "Adam Miro",
+        "category": "Client meals",
+        "amount": 579.58,
+        "submitted": "2026-11-02",
+        "reason": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\"",
+        "heldBecause": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\""
+      },
+      {
+        "key": "OVT-107",
+        "link": "https://one-atlas-jvax.atlassian.net/browse/OVT-107",
+        "summary": "Client meals: Client dinner, Contoso account kickoff",
+        "requester": "Duncan Idaho",
+        "category": "Client meals",
+        "amount": 692.51,
+        "submitted": "2026-11-28",
+        "reason": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\"",
+        "heldBecause": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\""
+      },
+      "... 1 more"
+    ]
+  },
+  "review": "https://one-atlas-jvax.atlassian.net/jira/apps/7e4ee02b-1b7f-492c-8081-08848afc96ac/ee83bc..."
+}
