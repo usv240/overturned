@@ -5,9 +5,9 @@ Overturned re-decides requests only on rules their own form fields can show.
 | Rule id | Plain words | The field it reads | `to` means | Example change |
 |---|---|---|---|---|
 | `category_limit` | "client meals limit", "cap on lodging" | Amount, per category | new limit in dollars | `{"rule":"category_limit","category":"Client meals","to":750,"effectiveFrom":"2026-09-01"}` |
-| `receipt_required_over` | "receipt needed over" | Amount and Receipt | new threshold in dollars | `{"rule":"receipt_required_over","to":75,"effectiveFrom":"2026-10-01"}` |
+| `receipt_required_over` | "receipt threshold", "receipt needed over" | Amount and Receipt | new threshold in dollars | `{"rule":"receipt_required_over","to":75,"effectiveFrom":"2026-10-01"}` |
 | `submission_window_days` | "submission window", "late claims" | Expense date and Submitted on | new window in days | `{"rule":"submission_window_days","to":90,"effectiveFrom":"2026-08-01"}` |
-| `training_preapproval_over` | "training pre-approval", "reference needed over" | Amount, category Training, and Pre-approval reference | new threshold in dollars | `{"rule":"training_preapproval_over","to":1500,"effectiveFrom":"2026-07-01"}` |
+| `training_preapproval_over` | "training pre-approval threshold", "reference needed over" | Amount, category Training, and Pre-approval reference | new threshold in dollars | `{"rule":"training_preapproval_over","to":1500,"effectiveFrom":"2026-07-01"}` |
 
 ## Rules a desk sets itself
 

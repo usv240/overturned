@@ -122,11 +122,12 @@ function describeChange(c, policy = {}) {
     case "category_limit":
       return `${c.category} limit: ${usdRule(c.from)} to ${usdRule(c.to)}`;
     case "receipt_required_over":
-      return `${L.receipt[0].toUpperCase()}${L.receipt.slice(1)} needed over: ${usdRule(c.from)} to ${usdRule(c.to)}`;
+      return `${L.receipt[0].toUpperCase()}${L.receipt.slice(1)} threshold: ${usdRule(c.from)} to ${usdRule(c.to)}`;
     case "submission_window_days":
       return `Submission ${L.window}: ${c.from} to ${c.to} days`;
+    // "pre-approval reference" names the document; the threshold is the pre-approval's.
     case "training_preapproval_over":
-      return `${referenceCategory(policy)} ${L.reference} needed over: ${usdRule(c.from)} to ${usdRule(c.to)}`;
+      return `${referenceCategory(policy)} ${L.reference.replace(/\s+reference$/i, "")} threshold: ${usdRule(c.from)} to ${usdRule(c.to)}`;
     case "field_rule": {
       const fr = findFieldRule(policy, c.id);
       if (!fr) return `${c.id}: ${c.from} to ${c.to}`;
