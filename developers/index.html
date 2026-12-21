@@ -87,6 +87,7 @@
       </figure>
       <ul class="plain">
         <li><a href="../downloads/evidence/mcp-client-get-batch-20dec2026.txt">The get-batch transcript</a>, as the terminal printed it, with the account id replaced by a placeholder.</li>
+        <li><a href="../downloads/evidence/mcp-client-get-batch-production-21dec2026.txt">The production get-batch transcript</a>, 21 Dec 2026: the same call against the production install on a clean Jira site, with 19 of 19 reopened.</li>
         <li><a href="../downloads/evidence/mcp-client-20dec2026.txt">The find-refused-on-rule transcript</a>: the 12 client meals requests still refused on that site for going over the original $500 limit, with the tool's note that a batch decides who is owed.</li>
         <li><a href="../downloads/mcp-client.mjs" download>mcp-client.mjs</a>, the client. In a new folder run <code>npm i @modelcontextprotocol/sdk</code>, save the file there, then from bash run <code>BRIEF=1 node mcp-client.mjs overturned 7e4ee02b-1b7f-492c-8081-08848afc96ac get-batch '{"batch":"latest"}'</code>. The first run writes a sign-in link to <code>auth-url-overturned.txt</code>; open it, choose your site and accept.</li>
       </ul>

@@ -1,0 +1,110 @@
+Run on 21 Dec 2026 at 02:44 EST from a terminal outside Atlassian, with mcp-client.mjs (official MCP TypeScript SDK) and BRIEF=1, against the production install (version 3.17.0) on a clean Jira site whose sample desk was built by Setup, so tool names carry no suffix.
+Printed as the script prints it, after the sign-in line. The answer holds no account ids. BRIEF=1 shortens strings over 90 characters and lists the first three items of long arrays. Requester names are the sample desk's names, marked (sample).
+Command: BRIEF=1 node mcp-client.mjs ovprod 7e4ee02b-1b7f-492c-8081-08848afc96ac get-batch '{"batch":"latest"}'
+
+Server: https://mcp.atlassian.com/forge/7e4ee02b-1b7f-492c-8081-08848afc96ac
+Tools:
+  find-refused-on-rule
+  preview-redecision
+  get-batch
+  explain-request
+  remediation-summary
+
+Calling get-batch with {"batch":"latest"}
+{
+  "id": "B-1",
+  "state": "applied",
+  "change": "Client meals limit: $500 to $750",
+  "effectiveFrom": "2026-09-01",
+  "reversedRequest": "OVT-232",
+  "counts": {
+    "Now a yes": 19,
+    "Needs a person": 4,
+    "Not owed": 42,
+    "Already handled": 3
+  },
+  "approved": true,
+  "approvedAt": "2026-12-21T07:42:10.950Z",
+  "applied": {
+    "done": 19,
+    "failed": 0,
+    "skipped": 0,
+    "total": 19
+  },
+  "hearing": [],
+  "rows": {
+    "owed": [
+      {
+        "key": "OVT-27",
+        "link": "https://drawdown-clean-test.atlassian.net/browse/OVT-27",
+        "summary": "Client meals: Dinner with Orrindale to review the renewal",
+        "requester": "Taylor Okafor (sample)",
+        "category": "Client meals",
+        "amount": 614.83,
+        "submitted": "2026-10-24",
+        "reason": "refused because $614.83 is over the $500.00 client meals limit; meets the updated policy",
+        "outcome": "done"
+      },
+      {
+        "key": "OVT-39",
+        "link": "https://drawdown-clean-test.atlassian.net/browse/OVT-39",
+        "summary": "Client meals: Client dinner, Orrindale account kickoff",
+        "requester": "Parker Moreau (sample)",
+        "category": "Client meals",
+        "amount": 597.17,
+        "submitted": "2026-11-18",
+        "reason": "refused because $597.17 is over the $500.00 client meals limit; meets the updated policy",
+        "outcome": "done"
+      },
+      {
+        "key": "OVT-63",
+        "link": "https://drawdown-clean-test.atlassian.net/browse/OVT-63",
+        "summary": "Client meals: Client dinner, Orrindale account kickoff",
+        "requester": "Taylor Okafor (sample)",
+        "category": "Client meals",
+        "amount": 598.22,
+        "submitted": "2026-10-15",
+        "reason": "refused because $598.22 is over the $500.00 client meals limit; meets the updated policy",
+        "outcome": "done"
+      },
+      "... 16 more"
+    ],
+    "held": [
+      {
+        "key": "OVT-64",
+        "link": "https://drawdown-clean-test.atlassian.net/browse/OVT-64",
+        "summary": "Client meals: Lunch with the Orrindale procurement team, bar tab included",
+        "requester": "Reese Romero (sample)",
+        "category": "Client meals",
+        "amount": 618.13,
+        "submitted": "2026-11-23",
+        "reason": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\"",
+        "heldBecause": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\""
+      },
+      {
+        "key": "OVT-85",
+        "link": "https://drawdown-clean-test.atlassian.net/browse/OVT-85",
+        "summary": "Client meals: Working dinner with Brackenly stakeholders",
+        "requester": "Reese Romero (sample)",
+        "category": "Client meals",
+        "amount": 579.58,
+        "submitted": "2026-11-02",
+        "reason": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\"",
+        "heldBecause": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\""
+      },
+      {
+        "key": "OVT-107",
+        "link": "https://drawdown-clean-test.atlassian.net/browse/OVT-107",
+        "summary": "Client meals: Client dinner, Quillmere account kickoff",
+        "requester": "Riley Chen (sample)",
+        "category": "Client meals",
+        "amount": 692.51,
+        "submitted": "2026-11-28",
+        "reason": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\"",
+        "heldBecause": "held for a person: the decline note also says \"Alcohol isn't reimbursable.\""
+      },
+      "... 1 more"
+    ]
+  },
+  "review": "https://drawdown-clean-test.atlassian.net/jira/apps/7e4ee02b-1b7f-492c-8081-08848afc96ac/2..."
+}
