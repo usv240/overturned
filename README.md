@@ -113,10 +113,11 @@ The [method page](https://usv240.github.io/overturned/method/) explains how the 
 
 ## What is in this repository
 
-This repository publishes the public site (GitHub Pages) and the files it links to.
+This repository holds the Forge app's source and the public site (GitHub Pages) with the files it links to.
 
 | Path | What it is |
 |---|---|
+| `app/` | The Forge app: manifest, backend, Custom UI, skills and measurement scripts. See [app/README.md](app/README.md) |
 | `index.html`, `sandbox/`, `developers/`, `method/`, `assets/` | The built site: home, sandbox, developers and method pages |
 | `TESTING.md` | Testing instructions and the install link |
 | `downloads/overturned-engine.js` | The re-decision engine the Forge app runs, as one ES module |
@@ -129,7 +130,7 @@ All sample data is constructed. No real people or expenses. The site sets no coo
 
 ## License
 
-The engine file (`downloads/overturned-engine.js`) is released under the MIT licence, as its header states.
+MIT. See [LICENSE](LICENSE).
 
 ## Credits
 

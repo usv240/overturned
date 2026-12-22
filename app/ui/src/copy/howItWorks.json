@@ -1,0 +1,48 @@
+{
+  "scenario": "S1",
+  "reversed": {
+    "key": "FIN-1126",
+    "summary": "Dinner with Brackenly to review the renewal",
+    "amount": 640,
+    "on": "2026-12-02",
+    "note": "Reversing this one. The approval checklist still had the old $500 meals limit; the travel policy moved client meals to $750 on 1 September 2026. Approved."
+  },
+  "changes": [
+    {
+      "rule": "category_limit",
+      "category": "Client meals",
+      "from": 500,
+      "to": 750
+    }
+  ],
+  "effectiveFrom": "2026-09-01",
+  "change": "Client meals limit: $500 to $750",
+  "counts": {
+    "owed": 19,
+    "held": 4,
+    "notOwed": 42,
+    "handled": 3
+  },
+  "owed": [
+    {
+      "key": "FIN-213",
+      "summary": "Dinner with Orrindale to review the renewal",
+      "amount": 614.83,
+      "reason": "refused because $614.83 is over the $500.00 client meals limit; meets the updated policy"
+    },
+    {
+      "key": "FIN-283",
+      "summary": "Client dinner, Orrindale account kickoff",
+      "amount": 597.17,
+      "reason": "refused because $597.17 is over the $500.00 client meals limit; meets the updated policy"
+    },
+    {
+      "key": "FIN-372",
+      "summary": "Client dinner, Orrindale account kickoff",
+      "amount": 598.22,
+      "reason": "refused because $598.22 is over the $500.00 client meals limit; meets the updated policy"
+    }
+  ],
+  "comment": "Your request FIN-213 has been reopened under the updated policy: Client meals limit: $500 to $750, effective 1 September 2026. The team that handles your request will complete it. You do not need to do anything.",
+  "matchesLabels": true
+}

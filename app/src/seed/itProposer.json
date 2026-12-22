@@ -1,0 +1,33 @@
+{
+  "note": "Proposer inputs for the IT request desk (constructed). Approver notes and labels written on 17 Dec 2026, before any proposer run on them, and not changed after. C1 and C2 are the desk's two recorded reversals; C3 must stay no rule (a one-off); C4 must ask a question (no value, no date).",
+  "cases": [
+    {
+      "id": "C1",
+      "reversed_request": "ITR-462",
+      "reversed_on": "2026-12-01",
+      "approver_note": "Approving. IT moved laptop refreshes to 30 months on 1 April 2026 when the new leasing contract started; the approval checklist still said 36.",
+      "truth": { "kind": "rule_change", "changes": [{ "rule": "field_rule", "id": "device_age", "from": 36, "to": 30 }], "effective_from": "2026-04-01" }
+    },
+    {
+      "id": "C2",
+      "reversed_request": "ITR-463",
+      "reversed_on": "2026-12-01",
+      "approver_note": "Reversing. Security changed the training requirement for admin access to once every two years (730 days) from 1 May 2026, so training in June 2025 still counts.",
+      "truth": { "kind": "rule_change", "changes": [{ "rule": "field_rule", "id": "security_training", "from": 365, "to": 730 }], "effective_from": "2026-05-01" }
+    },
+    {
+      "id": "C3",
+      "reversed_request": "ITR-106",
+      "reversed_on": "2026-12-02",
+      "approver_note": "Approving this one as an exception: the larger colour-accurate screen is needed for the design review project. The $400 monitor cap stays as it is.",
+      "truth": { "kind": "one_off" }
+    },
+    {
+      "id": "C4",
+      "reversed_request": "ITR-458",
+      "reversed_on": "2026-12-02",
+      "approver_note": "Approving. The laptop refresh age is coming down under the new leasing contract, so this one qualifies. I will confirm the new number of months with procurement.",
+      "truth": { "kind": "needs_input", "changes": [{ "rule": "field_rule", "id": "device_age", "from": 36 }] }
+    }
+  ]
+}

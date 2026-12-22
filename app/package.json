@@ -1,0 +1,25 @@
+{
+  "name": "overturned",
+  "version": "0.2.0",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "lint": "eslint src/**/*",
+    "test": "node --test \"src/engine/test/*.test.js\"",
+    "measure": "node scripts/measure.mjs"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "eslint-plugin-react-hooks": "^4.6.0"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.0",
+    "@forge/events": "^3.0.12",
+    "@forge/kvs": "^2.1.4",
+    "@forge/llm": "^1.1.1",
+    "@forge/resolver": "2.0.2",
+    "react": "^18.2.0"
+  },
+  "description": "Overturned: re-decide earlier refusals when one is reversed (Forge app for Jira Service Management)"
+}

@@ -1,0 +1,43 @@
+{
+  "name": "overturned-ui",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Custom UI for Overturned: the Jira global page, admin page and issue panel",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit -p .",
+    "test:info": "node scripts/check-info.mjs",
+    "check-copy": "node scripts/check-copy.mjs",
+    "preview:local": "vite --config vite.preview.config.ts"
+  },
+  "dependencies": {
+    "@atlaskit/button": "^25.8.6",
+    "@atlaskit/css-reset": "^8.4.10",
+    "@atlaskit/heading": "^8.0.1",
+    "@atlaskit/lozenge": "^17.0.12",
+    "@atlaskit/modal-dialog": "^17.4.3",
+    "@atlaskit/popup": "^11.1.1",
+    "@atlaskit/primitives": "^23.0.0",
+    "@atlaskit/progress-bar": "^5.3.7",
+    "@atlaskit/section-message": "^10.3.1",
+    "@atlaskit/select": "^23.3.6",
+    "@atlaskit/skeleton": "^4.4.4",
+    "@atlaskit/spinner": "^20.4.4",
+    "@atlaskit/tabs": "^21.3.2",
+    "@atlaskit/textfield": "^11.0.1",
+    "@atlaskit/tokens": "^20.15.0",
+    "@forge/bridge": "^7.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "axe-core": "^4.14.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

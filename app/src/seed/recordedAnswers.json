@@ -1,0 +1,93 @@
+{
+ "FIN-1126": {
+  "scenario": "S1",
+  "decision": "rule_change",
+  "changes": [
+   {
+    "rule": "category_limit",
+    "category": "Client meals",
+    "from": 500,
+    "to": 750
+   }
+  ],
+  "effective_from": "2026-09-01",
+  "why": "The approver said \"the travel policy moved client meals to $750 on 1 September 2026\" and that the checklist \"still had the old $500 meals limit\", so the written client meals limit changed and the checklist was out of date.",
+  "question": null
+ },
+ "FIN-1127": {
+  "scenario": "S2",
+  "decision": "rule_change",
+  "changes": [
+   {
+    "rule": "submission_window_days",
+    "from": 60,
+    "to": 90
+   }
+  ],
+  "effective_from": "2026-10-01",
+  "why": "The approver says \"Since the October policy refresh (1 October 2026) expenses can be submitted up to 90 days after the expense date; this was refused under the old 60-day window,\" which states the submission window changed from 60 to 90 days.",
+  "question": null
+ },
+ "FIN-1128": {
+  "scenario": "S3",
+  "decision": "needs_input",
+  "changes": [],
+  "effective_from": null,
+  "why": "The approver says \"The home office cap went up this year\", which implies the field-based category_limit for Home office equipment changed, but the note gives neither the new cap nor the date it applies from.",
+  "question": "What is the new Home office equipment category limit in USD, and from what date does it apply?"
+ },
+ "FIN-1129": {
+  "scenario": "S4",
+  "decision": "rule_change",
+  "changes": [
+   {
+    "rule": "training_preapproval_over",
+    "from": 1000,
+    "to": 1500
+   }
+  ],
+  "effective_from": "2026-08-01",
+  "why": "The approver says \"Pre-approval is only needed above $1,500 now, per the L&D policy effective 1 August 2026,\" which states a new concrete value for the training pre-approval threshold.",
+  "question": null
+ },
+ "FIN-1130": {
+  "scenario": "S5",
+  "decision": "no_rule",
+  "changes": [],
+  "effective_from": null,
+  "why": "The approver calls this a one-off exception ('Approving as a one-off exception: the CFO signed off on this client dinner. Policy unchanged.'), so no written rule changed.",
+  "question": null
+ },
+ "FIN-1131": {
+  "scenario": "S6",
+  "decision": "no_rule",
+  "changes": [],
+  "effective_from": null,
+  "why": "This was a mistake on this one request: the approver says \"Refused by mistake, the receipt was attached all along. Approving.\", which states no policy change.",
+  "question": null
+ },
+ "FIN-1132": {
+  "scenario": "S7",
+  "decision": "no_rule",
+  "changes": [],
+  "effective_from": null,
+  "why": "The approver's note, \"Wine with a client dinner is allowed now when the client is at the table,\" is about alcohol, which no field (category, amount, expense_date, submitted, receipt, preapproval_ref) can express, so this isn't a rule change in the four rule keys.",
+  "question": null
+ },
+ "FIN-1133": {
+  "scenario": "S8",
+  "decision": "no_rule",
+  "changes": [],
+  "effective_from": null,
+  "why": "The approver says \"This was filed as Software but it's a course, so Training. Under Training it's well within limits,\" which means the request was filed under the wrong category and no written policy value changed.",
+  "question": null
+ },
+ "FIN-1134": {
+  "scenario": "S9",
+  "decision": "no_rule",
+  "changes": [],
+  "effective_from": null,
+  "why": "The approver only says \"Approved after a call with the traveller\", which is a one-off approval for this request. It states no policy value that changed or was out of date.",
+  "question": null
+ }
+}

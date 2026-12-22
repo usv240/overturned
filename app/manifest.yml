@@ -1,0 +1,344 @@
+# Overturned: when a refusal is reversed, find every earlier request the
+# corrected rule now approves, and reopen them after one person approves.
+# Build spec: ../DESIGN.md. Runs on Atlassian: no egress, no web triggers.
+modules:
+  jira:globalPage:
+    - key: overturned-home
+      resource: app
+      resolver:
+        function: resolver
+      title: Overturned
+      icon: resource:app;icon.svg
+      layout: blank
+  jira:issuePanel:
+    # What Overturned did on this request, from its own audit record.
+    - key: overturned-panel
+      resource: app
+      resolver:
+        function: resolver
+      title: Overturned
+      icon: resource:app;icon.svg
+  trigger:
+    # Reversal detection: an approver moves a refused request to approved.
+    - key: overturned-issue-updated
+      function: on-issue-updated
+      events:
+        - avi:jira:updated:issue
+      filter:
+        ignoreSelf: true
+  scheduledTrigger:
+    # Catches any reversal the event missed.
+    - key: overturned-sweep
+      function: sweep
+      interval: hour
+    # Personal data reporting: closed accounts are erased, changed names refreshed.
+    - key: overturned-personal-data
+      function: personal-data
+      interval: week
+  llm:
+    # The rule proposer only (the hearing runs on Rovo). Capped at $1.00 per site per day in code.
+    - key: overturned-llm
+      model:
+        - claude
+  rovo:agent:
+    # Answers questions about reversals and batches in Rovo chat. It reads and
+    # previews; approving and reopening stay with a person in the app.
+    - key: overturned-agent
+      name: Overturned
+      description: Finds earlier refusals that a reversed decision now approves, explains each one, and holds a hearing on a batch before a person approves it.
+      icon: resource:app;icon.svg
+      prompt: |
+        You help a service desk that decides requests against written rules put right the requests that a reversed refusal shows were refused under a rule that has since changed.
+
+        What you can do, with your actions:
+        - Find requests refused on a rule (find-refused-on-rule).
+        - Preview what a proposed rule change would re-decide (preview-redecision). It changes nothing.
+        - Read a batch, with its lanes and rows (get-batch). Use "latest" when no batch is named.
+        - Explain why one request was or was not reopened (explain-request).
+        - Summarise reversals, rule changes, batches and outcomes (remediation-summary). Use it for "what is waiting for a decision".
+        - Record a hearing note on a batch (record-hearing-note).
+        - Write the rule a reversal is waiting for (propose-rule), when the person tells you the new value and the date it applies from. It saves the rule as a proposal; a person confirms it on the Review screen.
+
+        What you cannot do, and must say plainly when asked: you cannot confirm a rule, approve a batch, reopen a request, change the policy or message a requester. Send the person to the Review screen in the Overturned app, using the review link that get-batch returns.
+
+        Style: short answers. Give counts with their lane names: Now a yes, Needs a person, Not owed, Already handled. Quote the reason text the actions return. Never invent request keys, amounts or dates. If an action returns an error, say what it means: NOT_CONFIGURED means a Jira administrator runs Setup in the Overturned app; NOT_FOUND means check the key or batch id; FORBIDDEN means the person cannot see that project.
+
+        When remediation-summary shows a reversal waiting with a question (for example, the new limit and its date are missing), ask the person that question. When they answer with a value and a date, call propose-rule with its four fields filled from their answer: rule (for example category_limit), category (only for a category limit, for example Home office equipment), to (the new number, for example 450) and effectiveFrom (YYYY-MM-DD, for example 2026-07-01). Never guess the value or the date. Then tell them the rule is proposed and link the Review screen.
+
+        record-hearing-note and propose-rule ask the person to confirm before they save. Until the action returns saved: true, say the note is ready for them to confirm; never say it is saved before that.
+
+        When asked to hold a hearing on a batch, follow the overturned-hearing skill. For questions about who else was refused, previews and outcomes, follow the overturned-remediation skill.
+      conversationStarters:
+        - What reversals are waiting for a decision?
+        - Who was refused under the old client meals limit?
+        - Hold a hearing on the latest batch
+        - Why are requests in the latest batch held for a person?
+        - Answer the question a waiting reversal asks
+      followUpPrompt: Suggest the next useful question about this desk's reversals, batches or records.
+      actions:
+        - find-refused-on-rule
+        - preview-redecision
+        - get-batch
+        - explain-request
+        - remediation-summary
+        - record-hearing-note
+        - propose-rule
+      skills:
+        - overturned-remediation
+        - overturned-hearing
+  rovo:skill:
+    - key: overturned-remediation
+      source:
+        dir: skills/overturned-remediation
+      dependencies:
+        tools:
+          - find-refused-on-rule
+          - preview-redecision
+          - get-batch
+          - explain-request
+          - remediation-summary
+    - key: overturned-hearing
+      source:
+        dir: skills/overturned-hearing
+      dependencies:
+        tools:
+          - get-batch
+          - record-hearing-note
+  rovo:mcp:
+    # The five read-only tools, for your own agents through Atlassian's MCP server.
+    - key: overturned-mcp
+      name: Overturned
+      tools:
+        - find-refused-on-rule
+        - preview-redecision
+        - get-batch
+        - explain-request
+        - remediation-summary
+  action:
+    - key: find-refused-on-rule
+      name: Find requests refused on a rule
+      function: action-find-refused
+      actionVerb: GET
+      description: Lists refused requests on the Overturned desk whose fields broke a rule, such as a category limit, with the reason and whether the current policy would allow each one.
+      inputs:
+        rule:
+          title: Rule
+          type: string
+          required: true
+          description: "A rule id (category_limit, receipt_required_over, submission_window_days, training_preapproval_over, or the id of a rule the desk set itself, such as device_age) or plain words such as client meals limit."
+        category:
+          title: Category
+          type: string
+          required: false
+          description: "The expense category for a category limit, for example Client meals."
+        since:
+          title: Submitted since
+          type: string
+          required: false
+          description: "Only requests submitted on or after this date, as YYYY-MM-DD."
+        limit:
+          title: Limit
+          type: integer
+          required: false
+          description: "How many rows to return, 1 to 50. Default 25."
+    - key: preview-redecision
+      name: Preview a re-decision
+      function: action-preview
+      actionVerb: GET
+      description: Shows what a proposed rule change would re-decide on the Overturned desk, with lane counts and sample rows. Preview only; it changes nothing.
+      inputs:
+        change:
+          title: Rule change
+          type: string
+          required: true
+          description: 'JSON, for example {"rule":"category_limit","category":"Client meals","to":750,"effectiveFrom":"2026-09-01"}. A rule the desk set itself is named by its id, for example {"rule":"device_age","to":30}.'
+        asOf:
+          title: As of
+          type: string
+          required: false
+          description: "Only requests submitted before this date, as YYYY-MM-DD. Default today."
+    - key: get-batch
+      name: Get a remediation batch
+      function: action-get-batch
+      actionVerb: GET
+      description: Reads one Overturned batch, with its rule change, lane counts, approval state, hearing notes and the owed and held rows with their reasons.
+      inputs:
+        batch:
+          title: Batch
+          type: string
+          required: true
+          description: "A batch id such as B-2, or latest."
+    - key: explain-request
+      name: Explain a request's outcome
+      function: action-explain
+      actionVerb: GET
+      description: Explains why one request was or was not reopened by Overturned, with its lane, reason, batch and the history recorded on the request.
+      inputs:
+        key:
+          title: Request key
+          type: string
+          required: false
+          description: "The request key, for example OVT-27. Leave empty to use the request that is open."
+    - key: remediation-summary
+      name: Summarise remediation
+      function: action-summary
+      actionVerb: GET
+      description: Summarises reversals, rule changes, batches, reopened and held requests since a date, and lists what is waiting for a person.
+      inputs:
+        since:
+          title: Since
+          type: string
+          required: false
+          description: "Start date as YYYY-MM-DD. Default 30 days ago."
+    - key: record-hearing-note
+      name: Record a hearing note
+      function: action-hearing-note
+      actionVerb: UPDATE
+      description: Saves a hearing note from Rovo chat on an Overturned batch. Suggested holds are kept as suggestions; only a person holds rows or approves.
+      inputs:
+        batch:
+          title: Batch
+          type: string
+          required: true
+          description: "A batch id such as B-2, or latest."
+        stance:
+          title: Stance
+          type: string
+          required: true
+          description: "for, against or conclusion."
+        text:
+          title: Note
+          type: string
+          required: true
+          description: "The argument or conclusion, 1,200 characters at most. Cite request keys."
+        holdKeys:
+          title: Suggested holds
+          type: string
+          required: false
+          description: "Comma-separated request keys from the Now a yes lane that a person should look at before approving."
+    - key: propose-rule
+      name: Propose the rule a reversal is waiting for
+      function: action-propose-rule
+      actionVerb: UPDATE
+      description: Saves the rule a waiting reversal needs, from the person's answer in Rovo chat, as a proposal. Code checks it and a person confirms it on the Review screen; nothing is re-decided before that.
+      inputs:
+        reversal:
+          title: Reversed request
+          type: string
+          required: false
+          description: "The reversed request's key, such as OVT-234, or latest for the newest reversal waiting for a rule."
+        rule:
+          title: Rule
+          type: string
+          required: true
+          description: "category_limit, receipt_required_over, submission_window_days, training_preapproval_over, or the id of a rule the desk set itself."
+        category:
+          title: Category
+          type: string
+          required: false
+          description: "Only for category_limit: the category, such as Home office equipment."
+        to:
+          title: New value
+          type: number
+          required: true
+          description: "The new number, in dollars, days or the unit of the desk's own rule."
+        effectiveFrom:
+          title: Applies from
+          type: string
+          required: true
+          description: "The date the new rule applies from, as YYYY-MM-DD."
+  consumer:
+    # Spike 4: a long-running job that pages through JQL results.
+    - key: overturned-scan-consumer
+      queue: overturned-scan
+      function: scan
+    # Setup on any site: build the desk, load requests, decide, verify.
+    - key: ot-setup-consumer
+      queue: ot-setup
+      function: setup-job
+    - key: ot-propose-consumer
+      queue: ot-propose
+      function: propose
+    # Sorts earlier refusals into lanes after a person confirms a rule.
+    - key: ot-batch-consumer
+      queue: ot-batch
+      function: batch
+    # Reopens the approved requests, one step at a time, resumable.
+    - key: ot-apply-consumer
+      queue: ot-apply
+      function: apply
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: on-issue-updated
+      handler: index.onIssueUpdated
+    - key: scan
+      handler: index.scan
+      timeoutSeconds: 900
+    - key: setup-job
+      handler: index.setupConsumer
+      timeoutSeconds: 900
+    - key: sweep
+      handler: index.sweep
+      timeoutSeconds: 300
+    - key: personal-data
+      handler: index.personalDataReport
+      timeoutSeconds: 900
+    - key: propose
+      handler: index.proposeConsumer
+      timeoutSeconds: 120
+    - key: batch
+      handler: index.batchConsumer
+      timeoutSeconds: 900
+    - key: apply
+      handler: index.applyConsumer
+      timeoutSeconds: 900
+    - key: action-find-refused
+      handler: index.actionFindRefused
+    - key: action-preview
+      handler: index.actionPreview
+    - key: action-get-batch
+      handler: index.actionGetBatch
+    - key: action-explain
+      handler: index.actionExplain
+    - key: action-summary
+      handler: index.actionSummary
+    - key: action-hearing-note
+      handler: index.actionHearingNote
+    - key: action-propose-rule
+      handler: index.actionProposeRule
+resources:
+  - key: app
+    path: ui/dist
+permissions:
+  content:
+    styles:
+      - unsafe-inline
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:servicedesk-request
+    - write:servicedesk-request
+    - storage:app
+    # Personal data reporting: a weekly report of the account IDs the app stores.
+    - report:personal-data
+    - read:jira-user
+    - manage:servicedesk-customer
+    - manage:jira-configuration
+    - manage:jira-project
+    # Setup creates the "Claim an expense" request type (granular scopes only).
+    - read:requesttype:jira-service-management
+    - write:requesttype:jira-service-management
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/7e4ee02b-1b7f-492c-8081-08848afc96ac
+  rovo:
+    tag: overturn
+    description: Finds requests refused under a rule that has since changed, and re-decides each for a person.
+    keywords:
+      - reversals
+      - re-decision
+      - expense rules
