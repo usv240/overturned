@@ -6,7 +6,7 @@ A Jira Service Management app on Atlassian Forge, built for Codegeist 2026 (Busi
 
 - **Site and sandbox (no install):** https://usv240.github.io/overturned/
 - **Testing guide and install link:** [TESTING.md](TESTING.md)
-- **Demo video:** https://youtu.be/VhAHUqSMfpM
+- **Demo video:** https://youtu.be/C6t6aF37Lac
 - **Devpost:** https://codegeist2026.devpost.com/
 
 ## What it is
